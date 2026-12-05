@@ -1,0 +1,19 @@
+{
+  "changes": [
+    "new R5 paths and session",
+    "reduced limits explicit only for pilot",
+    "finite_json inlined; no legacy utility import needed"
+  ],
+  "reviewed": [
+    "Popen/wait4 CPU/RSS hook",
+    "Oracle first rounded archive and canonical duplicates",
+    "unchanged official subprocess/CPU/memory limits",
+    "Mains type detection including ADP1",
+    "0.5s sampling and max2s gap",
+    "first environmentally-valid attempt regardless of fitness"
+  ],
+  "cautions": [
+    "Parent observer consumes wall equally",
+    "sampled power cannot observe all subintervals"
+  ]
+}

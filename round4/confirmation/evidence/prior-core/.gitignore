@@ -1,0 +1,20 @@
+# Hanya berkas handoff yang ditampilkan pada penambahan Git baru.
+/*
+!/.gitignore
+!/README.md
+!/solver.py
+!/fallback_solver.py
+!/requirements.txt
+!/soka-kit/
+!/soka-kit/**
+!/Journals/
+!/Journals/**
+!/evidence/
+!/evidence/**
+!/tools/
+!/tools/**
+
+**/__pycache__/
+*.pyc
+*.pyo
+!/candidate_solver.py

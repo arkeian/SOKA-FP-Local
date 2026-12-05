@@ -1,0 +1,21 @@
+{
+  "version": "8.5.7",
+  "checked_sources_classes_and_dependencies": {
+    ".study-archive/cloudsim/SokaCheck.java": "68d0c8b26cb4dc6b27f7eddde9b328b9df99d3cf396d47f2db1ce89f48dbb916",
+    ".study-archive/cloudsim/classes/SokaCheck$PreciseDatacenter.class": "07f339de5cd4cb2932d26a10b0cd66d4938cc4918e1b2ef0aa45e111461ab649",
+    ".study-archive/cloudsim/classes/SokaCheck$PreciseScheduler.class": "c41f5404a463d9ba78cca939bb880a8848dd947f8983df706588f67ecc6f53dd",
+    ".study-archive/cloudsim/classes/SokaCheck.class": "ac231a04e6033002e606d87844a1a4c00172a1f7fcc1e9a72347b91e7edb0145",
+    ".study-archive/cloudsim/dependencies.json": "051c9f8e5a43ad2bf5f5d219d8585adb986c4cb56200d37aa5f2fcabd8c9f4c9",
+    ".study-archive/cloudsim/lib/cloudsimplus-8.5.7.jar": "875bccc26c06899eedc8417e0a38584e7d188f22bebf296350ac457135b5f851",
+    ".study-archive/cloudsim/lib/commons-math3-3.6.1.jar": "1e56d7b058d28b65abd256b8458e3885b674c1d588fa43cd7d1cbb9c7ef2b308",
+    ".study-archive/cloudsim/lib/commons-lang3-3.17.0.jar": "6ee731df5c8e5a2976a1ca023b6bb320ea8d3539fbe64c8a1d5cb765127c33b4",
+    ".study-archive/cloudsim/lib/commons-collections4-4.4.jar": "1df8b9430b5c8ed143d7815e403e33ef5371b2400aadbe9bda0883762e0846d1",
+    ".study-archive/cloudsim/lib/gson-2.12.1.jar": "ebee13d5fb7477cd7f1cc010e0c356df8ca80709715248da97f79e35ccb4fbec",
+    ".study-archive/cloudsim/lib/logback-core-1.5.18.jar": "85139e7b57b464f8e5e36326dd81317648bed199ccc4f98cd42585f8d7571027",
+    ".study-archive/cloudsim/lib/logback-classic-1.5.18.jar": "3e1533d0321f8815eef46750aee0111b41554f9a4644c3c4d2d404744b09f60f",
+    ".study-archive/cloudsim/lib/slf4j-api-2.0.17.jar": "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832",
+    ".study-archive/cloudsim/lib/annotations-26.0.2.jar": "2037be378980d3ba9333e97955f3b2cde392aa124d04ca73ce2eee6657199297",
+    ".study-archive/cloudsim/sources.jar": "8d3efcacfc661b2f1e018e279761fc4ae1e5584a770b2022d20930568688966c"
+  },
+  "review": "Existing Java source and Python timing/objective crosscheck reviewed; preserve precision settings and tolerance; offline fixed samples only"
+}

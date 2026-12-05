@@ -1,0 +1,17 @@
+{
+  "verified_epoch": 1796401332.964637,
+  "name": "Queue Search dengan Penyaringan Nominal",
+  "sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+  "bytes": 9176,
+  "category": "Heuristic",
+  "acceptance": "strict rounded actual improvement; first tie retained",
+  "pool": 16,
+  "paid_top": 3,
+  "paid_random": 1,
+  "calibration": false,
+  "guard": ".85*max(process CPU,elapsed wall*cpu_limit/wall_limit)",
+  "interface": "soka_sdk.run(solve), solve(problem,evaluate,rng)",
+  "recheck": "all48previoushandoff hashes+1514members+516coverage verified; source/oracle/harness/instance/scoring read anew",
+  "host": "Linux-7.3.4-200.fc44.x86_64-x86_64-with-glibc2.43",
+  "new_quality_claims": "none; require same-session paired measurements"
+}
