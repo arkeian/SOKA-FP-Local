@@ -1,0 +1,70 @@
+{
+  "passed": 9,
+  "total": 9,
+  "cases": [
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-004.json",
+      "max_finish_error_s": 2.3885705502380006e-06,
+      "max_start_error_s": 2.359909217375389e-06,
+      "passed": true
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-003.json",
+      "max_finish_error_s": 8.182587748706283e-06,
+      "max_start_error_s": 8.176320989150554e-06,
+      "passed": true
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-000.json",
+      "max_finish_error_s": 1.0485825669093174e-05,
+      "max_start_error_s": 9.846739658314618e-06,
+      "passed": true
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-G-N.json",
+      "max_finish_error_s": 3.685999899971648e-06,
+      "max_start_error_s": 3.647000312412274e-06,
+      "passed": true
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-G-T.json",
+      "max_finish_error_s": 2.7260000479145674e-06,
+      "max_start_error_s": 2.705000042624306e-06,
+      "passed": true
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-R-N.json",
+      "max_finish_error_s": 4.698000111602596e-06,
+      "max_start_error_s": 4.493999995247577e-06,
+      "passed": true
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-R-T.json",
+      "max_finish_error_s": 7.0079913712106645e-06,
+      "max_start_error_s": 6.876012776046991e-06,
+      "passed": true
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-S-N.json",
+      "max_finish_error_s": 6.285998097155243e-06,
+      "max_start_error_s": 5.958001565886661e-06,
+      "passed": true
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-S-T.json",
+      "max_finish_error_s": 7.1160029619932175e-06,
+      "max_start_error_s": 7.091999577824026e-06,
+      "passed": true
+    }
+  ],
+  "scope": "Independent timing with pinned8.5.7 precision adapter; shared official objective composition."
+}

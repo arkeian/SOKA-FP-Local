@@ -1,0 +1,88 @@
+{
+  "role": "causal",
+  "runs": 12,
+  "methods": [
+    {
+      "method": "r4_a",
+      "runs": 6,
+      "failures": 0,
+      "mean_FE_fraction": 0.6911,
+      "mean_wall_s": 42.140499999999996,
+      "mean_child_CPU_s": 6.187077166666667,
+      "peak_RSS_kib": 45692,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 1102.6208040129234
+    },
+    {
+      "method": "r4_f",
+      "runs": 6,
+      "failures": 0,
+      "mean_FE_fraction": 0.6936333333333333,
+      "mean_wall_s": 41.91916666666667,
+      "mean_child_CPU_s": 5.627819666666666,
+      "peak_RSS_kib": 45692,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 1221.1952538872515
+    }
+  ],
+  "comparisons": [
+    {
+      "method": "r4_a",
+      "control": "r4_f",
+      "workloads": 2,
+      "improvement_pct": -0.04508723631377887,
+      "low_pct": -0.09019480121634782,
+      "high_pct": 0.0,
+      "wins": 0,
+      "ties": 1,
+      "losses": 1,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 3
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": 0.0009015415014711312,
+          "improvement_pct": -0.09019480121634782,
+          "paired_runs": 3
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_f",
+      "control": "r4_a",
+      "workloads": 2,
+      "improvement_pct": 0.045066916886471464,
+      "low_pct": 0.0,
+      "high_pct": 0.09011352350295487,
+      "wins": 1,
+      "ties": 1,
+      "losses": 0,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 3
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": -0.0009015415014711389,
+          "improvement_pct": 0.09011352350295487,
+          "paired_runs": 3
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "epoch": 1796377680.9610927,
+  "files": {
+    "round4/experiments/analyze.py": "19ede1d09705f70cef2b351cf2939cc1baf3d5d0bbcab45d81706671d81437fe",
+    "round4/experiments/build-manifest.json": "62603ba098e4cb9f012d01d3ae3e614353a8c71f274a1484b10c3fbed43d580d",
+    "round4/experiments/build.py": "818607bf8464d1b5de1459d3300a3d4ae21e286fbd0eacdf0dbc23641ba40342",
+    "round4/experiments/data-manifest.json": "c76aa455b77062d1944c453f2b8064de57923ef7a0207eb1cf19d52436a34143",
+    "round4/experiments/harness.py": "3b610f9c8f829c796592da03ce12bd29ffb720661bed0eaa8f49f138a4394717",
+    "round4/experiments/prior-handoff-preservation.json": "cb81266627b448927ab54171eb0685d1424b06f0fb200ae9fd143dd7c6fb543e",
+    "round4/experiments/protocol.json": "e431f6c03a9e34b5cc862c133d4dd86b42808344e94f8bf58c9dc17827ed9e3e",
+    "round4/experiments/run.py": "a96676ecaf5c39d14b9b25e7436890488273e7eab2b4860720c67c83bc539e42",
+    "round4/experiments/session.json": "94866b6c99b50c5f62a294bf59c902c2683833f81948b767e7d7675994fef718",
+    "round4/experiments/setup.py": "ce1eb0430fcdc6f0f3beb4efa1c9a6eb029fe2897fc75364216bef87e8e210ed",
+    "round4/experiments/start.py": "e1a3b0ce512811236f72eaafc7b7bddbb120ccfb5296d89b935f9e5823e054e1",
+    "round4/experiments/study.py": "b8871e599cd52cce09687d55b750e59462e2f38ed10ea223bd21442517292585",
+    "round4/solvers/r4_a.py": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+    "round4/solvers/r4_b.py": "62a62a9da50485c2d6420552dc860c225f9a20f99156acf220f55ce97ef3a08b",
+    "round4/solvers/r4_c.py": "3a5e7d6da11db98d3db6a989ec890bd62f4ab9f41e23a5ef2537b8f4dba18ea9",
+    "round4/solvers/r4_d.py": "c27fe1015a4971727df62c9d302d5f04bca01ae78dc818b1b4c539e96d34c950",
+    "round4/solvers/r4_e.py": "3322280d83cc547176ef2228d565dd2eb9b99f0325c25c39f5822ada3eb408ad",
+    "round4/solvers/r4_f.py": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+    "round4/solvers/r4_g.py": "bb015a9c66e3d3a7293b2288f8f21e697a1f25271b0358239e57d6214b8fd1c9",
+    "round4/solvers/r4_x.py": "41f9be55b52b3c7e7ff1890ce04340a96d7fac4a835c8a241c7f22bce304eabd",
+    "round4/src/additions.py": "e0c79ddb96ee4ec8dbb656d83ae1e2855d8be02518cf4ccd48e8bcc69f1fd164",
+    "round4/tests/test_qsns.py": "1c0b9208cf8ba310b40678e3646c4c242c5ff97d112cda425dc575d280fae26b"
+  },
+  "rule": "Sources/data/protocol/tests frozen before first quality run; no optimizer mutation from selection/final outcomes."
+}

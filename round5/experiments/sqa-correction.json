@@ -1,0 +1,18 @@
+{
+  "epoch": 1796403492.116088,
+  "reason": "User requests correction rather than exclusion; PIMC update audit identified adjacent synchronous Metropolis error",
+  "old_source": "round5/src/kernels.py",
+  "old_source_sha256": "e3208d2f349e69501e9b3ae7de2a6cd27917ea925084c198047bf6f982b59511",
+  "new_source": "round5/src/kernels_v2.py",
+  "new_source_sha256": "691a4a67ec2eab9258180f5253655b06367e5bf65a734f0f7321cc98de55d88e",
+  "solver": "round5/solvers/sqa_fixed.py",
+  "solver_sha256": "b473fa46bed2044391958ecb8ebbd558c021731796627ce3cc747b41327a661d",
+  "changes": [
+    "even/odd nonadjacent replica sub-sweeps for evenP",
+    "sequential replica groups for oddP",
+    "all J,h,T,Gamma,PT,steps,samples,decoder,initialization,archive and guards unchanged"
+  ],
+  "old_results": "retained as diagnostics, never merged as corrected SQA",
+  "screen_rule": "same predeclared gate and top3 ranking, recomputed with corrected SQA rows",
+  "final_assessment": "still sealed fresh and unused"
+}

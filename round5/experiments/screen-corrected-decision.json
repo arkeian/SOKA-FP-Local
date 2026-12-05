@@ -1,0 +1,252 @@
+{
+  "epoch": 1796404008.783369,
+  "survivors": [
+    "tesb",
+    "simcim",
+    "dsb"
+  ],
+  "matched_classical": "random",
+  "table": [
+    {
+      "method": "dsb",
+      "eligible": true,
+      "ratio_to_A": 1.0896138761117562,
+      "initial_gain_workloads": 6,
+      "mean_child_CPU_s": 0.35079916666666666,
+      "comparison": {
+        "method": "dsb",
+        "control": "A",
+        "workloads": 6,
+        "improvement_pct": -8.96138761117562,
+        "low_pct": -13.63784945430433,
+        "high_pct": -5.04365044816435,
+        "wins": 0,
+        "ties": 0,
+        "losses": 6,
+        "per_workload": [
+          {
+            "base_id": "r5-screen-000",
+            "log_ratio": 0.07281330938521353,
+            "improvement_pct": -7.552972686468129,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-001",
+            "log_ratio": 0.17442883378683677,
+            "improvement_pct": -19.05660112955101,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-002",
+            "log_ratio": 0.05305667334042673,
+            "improvement_pct": -5.448940486296605,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-003",
+            "log_ratio": 0.040141107033893716,
+            "improvement_pct": -4.095765027595966,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-004",
+            "log_ratio": 0.1299591341404123,
+            "improvement_pct": -13.878184507473357,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-005",
+            "log_ratio": 0.04454129061236921,
+            "improvement_pct": -4.554814714243971,
+            "paired_runs": 2
+          }
+        ],
+        "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+      },
+      "screen_cohort": "initial valid screen"
+    },
+    {
+      "method": "tesb",
+      "eligible": true,
+      "ratio_to_A": 1.0420015669963882,
+      "initial_gain_workloads": 6,
+      "mean_child_CPU_s": 0.48156725,
+      "comparison": {
+        "method": "tesb",
+        "control": "A",
+        "workloads": 6,
+        "improvement_pct": -4.200156699638824,
+        "low_pct": -8.724021341164168,
+        "high_pct": -0.3354456341074123,
+        "wins": 1,
+        "ties": 0,
+        "losses": 5,
+        "per_workload": [
+          {
+            "base_id": "r5-screen-000",
+            "log_ratio": 0.031420653780244515,
+            "improvement_pct": -3.191949343627276,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-001",
+            "log_ratio": 0.018548771213983573,
+            "improvement_pct": -1.8721868260239471,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-002",
+            "log_ratio": -0.03346220330149009,
+            "improvement_pct": 3.2908536594903337,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-003",
+            "log_ratio": 0.055707360382132816,
+            "improvement_pct": -5.728823403541483,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-004",
+            "log_ratio": 0.13205954732283054,
+            "improvement_pct": -14.117627123586596,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-005",
+            "log_ratio": 0.0425865535943976,
+            "improvement_pct": -4.350637169231075,
+            "paired_runs": 2
+          }
+        ],
+        "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+      },
+      "screen_cohort": "initial valid screen"
+    },
+    {
+      "method": "simcim",
+      "eligible": true,
+      "ratio_to_A": 1.0507280427282655,
+      "initial_gain_workloads": 6,
+      "mean_child_CPU_s": 0.36920175,
+      "comparison": {
+        "method": "simcim",
+        "control": "A",
+        "workloads": 6,
+        "improvement_pct": -5.072804272826548,
+        "low_pct": -11.866006557600217,
+        "high_pct": 0.9002605002688124,
+        "wins": 1,
+        "ties": 0,
+        "losses": 5,
+        "per_workload": [
+          {
+            "base_id": "r5-screen-000",
+            "log_ratio": 0.024682419595434626,
+            "improvement_pct": -2.4989552233436907,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-001",
+            "log_ratio": 0.1833946074955465,
+            "improvement_pct": -20.128835195177164,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-002",
+            "log_ratio": -0.07154150017414376,
+            "improvement_pct": 6.904235811108583,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-003",
+            "log_ratio": 0.062440908325111955,
+            "improvement_pct": -6.443155801585099,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-004",
+            "log_ratio": 0.06971519966738464,
+            "improvement_pct": -7.2202774059562325,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-005",
+            "log_ratio": 0.028208152632507838,
+            "improvement_pct": -2.86097699708594,
+            "paired_runs": 2
+          }
+        ],
+        "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+      },
+      "screen_cohort": "initial valid screen"
+    },
+    {
+      "method": "sqa_fixed",
+      "eligible": true,
+      "ratio_to_A": 1.153010543144166,
+      "initial_gain_workloads": 6,
+      "mean_child_CPU_s": 1.2960088333333333,
+      "comparison": {
+        "method": "sqa_fixed",
+        "control": "A",
+        "workloads": 6,
+        "improvement_pct": -15.301054314416596,
+        "low_pct": -26.608553647911105,
+        "high_pct": -7.567482554630243,
+        "wins": 0,
+        "ties": 0,
+        "losses": 6,
+        "per_workload": [
+          {
+            "base_id": "r5-screen-000",
+            "log_ratio": 0.06660922880596225,
+            "improvement_pct": -6.887770993502773,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-001",
+            "log_ratio": 0.19483146281829544,
+            "improvement_pct": -21.510617866052506,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-002",
+            "log_ratio": 0.35212645593808756,
+            "improvement_pct": -42.2088343864242,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-003",
+            "log_ratio": 0.05408617917306523,
+            "improvement_pct": -5.557556686485232,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-004",
+            "log_ratio": 0.11028230498899719,
+            "improvement_pct": -11.659324581296415,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-005",
+            "log_ratio": 0.07632268032997336,
+            "improvement_pct": -7.93107903349759,
+            "paired_runs": 2
+          }
+        ],
+        "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+      },
+      "screen_cohort": "corrected paired screen"
+    }
+  ],
+  "corrected_SQA_probes": true,
+  "original_SQA": "invalid synchronous-replica port; all its rows retained as engineering diagnostics",
+  "correction": "even/odd updates; exact stationarity and actual sweep tests pass; no parameter changes",
+  "screen_ranking_frozen_before_standalone_fixed_source_runs": true,
+  "source_hashes": {
+    "tesb": "7873e5ab7b5f1c46b1cd220f70c634d124116fbe292cb0cee1381831b595126e",
+    "simcim": "e49b342cc473b0d3e67d623dfa40b58abf38cbdd561d7cb2770f035d057e351b",
+    "dsb": "61d82a5840cfb0a792470deb0210b6ef6604e55ae71bd7eda44264558e580d7c"
+  }
+}

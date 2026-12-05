@@ -1,0 +1,297 @@
+{
+  "role": "controller",
+  "created_epoch": 1796384278.5463207,
+  "jobs": [
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-000.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "677c442bc100d4f047eddde1d9d4793c0a3a1f530347742661f8223930188754"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-000.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "677c442bc100d4f047eddde1d9d4793c0a3a1f530347742661f8223930188754"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-000.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "677c442bc100d4f047eddde1d9d4793c0a3a1f530347742661f8223930188754"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-001.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "7d35e031a5929859c9f044c75dd2954d8bbb3cf705896de1bbfa59b44adb8faf"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-001.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "7d35e031a5929859c9f044c75dd2954d8bbb3cf705896de1bbfa59b44adb8faf"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-001.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "7d35e031a5929859c9f044c75dd2954d8bbb3cf705896de1bbfa59b44adb8faf"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-002.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "4bad1d8f10d8241c65e3e334bd8004c24d3d5011e0342c4a7b0e3d395230c384"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-002.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "4bad1d8f10d8241c65e3e334bd8004c24d3d5011e0342c4a7b0e3d395230c384"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-002.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "4bad1d8f10d8241c65e3e334bd8004c24d3d5011e0342c4a7b0e3d395230c384"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-003.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "6db49736e8456b61829f968e7584868517d06294e4bdd253e4c70430d4101fa8"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-003.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "6db49736e8456b61829f968e7584868517d06294e4bdd253e4c70430d4101fa8"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-003.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "6db49736e8456b61829f968e7584868517d06294e4bdd253e4c70430d4101fa8"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-004.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "1a325ca2fc02e48f01a9a9b1895fb45abc0c8c2c97cb1c2bbac86533650ce749"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-004.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "1a325ca2fc02e48f01a9a9b1895fb45abc0c8c2c97cb1c2bbac86533650ce749"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-004.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "1a325ca2fc02e48f01a9a9b1895fb45abc0c8c2c97cb1c2bbac86533650ce749"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-005.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "39c23bec19717a3a0989d646380ddeb90a1ad94fa7bc77f13eb69a0ef763efc4"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-005.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "39c23bec19717a3a0989d646380ddeb90a1ad94fa7bc77f13eb69a0ef763efc4"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-005.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "39c23bec19717a3a0989d646380ddeb90a1ad94fa7bc77f13eb69a0ef763efc4"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-006.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "6d909373f5527f66e6df92d3e304084d84a4d6eac8ff3b6e9f4107c9ab40be3a"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-006.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "6d909373f5527f66e6df92d3e304084d84a4d6eac8ff3b6e9f4107c9ab40be3a"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-006.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "6d909373f5527f66e6df92d3e304084d84a4d6eac8ff3b6e9f4107c9ab40be3a"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-007.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "705b9f0fff9d3f1919ca27959f7808a566966bbb30c9339e7793a003b4ce0661"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-007.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "705b9f0fff9d3f1919ca27959f7808a566966bbb30c9339e7793a003b4ce0661"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-007.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "705b9f0fff9d3f1919ca27959f7808a566966bbb30c9339e7793a003b4ce0661"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-008.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "671384d1aad49e140571f4090bf5b3d4511677f13b752d6e93c7e4f057f82fcf"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-008.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "671384d1aad49e140571f4090bf5b3d4511677f13b752d6e93c7e4f057f82fcf"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-008.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "671384d1aad49e140571f4090bf5b3d4511677f13b752d6e93c7e4f057f82fcf"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-009.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "380f339f046835c17e28320b1a05131eb1fdccc542a6b8340025c85dda7a3e46"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-009.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "380f339f046835c17e28320b1a05131eb1fdccc542a6b8340025c85dda7a3e46"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-009.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "380f339f046835c17e28320b1a05131eb1fdccc542a6b8340025c85dda7a3e46"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-010.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "6e8d39f7824ac31f6067246ca2db86d3e496eb7efcd5f9714259dd8fc41f2471"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-010.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "6e8d39f7824ac31f6067246ca2db86d3e496eb7efcd5f9714259dd8fc41f2471"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-010.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "6e8d39f7824ac31f6067246ca2db86d3e496eb7efcd5f9714259dd8fc41f2471"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-011.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "9dc776f214b190027f89e7f72aa43eee21e7a8e725942b5a79f0017688f1f8db"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-011.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "9dc776f214b190027f89e7f72aa43eee21e7a8e725942b5a79f0017688f1f8db"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-011.json",
+      "seed": 110001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "9dc776f214b190027f89e7f72aa43eee21e7a8e725942b5a79f0017688f1f8db"
+    }
+  ],
+  "runner_sha256": "a96676ecaf5c39d14b9b25e7436890488273e7eab2b4860720c67c83bc539e42",
+  "harness_adapter_sha256": "3b610f9c8f829c796592da03ce12bd29ffb720661bed0eaa8f49f138a4394717",
+  "rule": "First environmentally valid attempt per job is retained, regardless of fitness/status. Invalid environmental attempts retained separately. Original limits."
+}

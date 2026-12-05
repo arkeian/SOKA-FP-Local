@@ -1,0 +1,623 @@
+                                    communications physics                                                                                                                             Article
+                                    A Nature Portfolio journal
+
+
+
+
+                                                                                                                                                   https://doi.org/10.1038/s42005-026-02538-2
+
+
+                                    Tabu-Enhanced Simulated Bifurcation for
+                                    combinatorial optimization
+                                                                                                                                                                                Check for updates
+                                                        1,9
+                                    Xian-Zhe Tao             , Qing-Guo Zeng1,9, Zu-Jia Huang2,3, Bo-Wei Zuo1, Yong-Qing Liu4, Jiapei Zhuang                         5
+                                                                                                                                                                          ,
+                                                         6
+                                    Hideki Okawa                & Man-Hong Yung 1,2,7,8
+
+
+                                    Simulated Bifurcation (SB) algorithms, inspired by quantum annealing, can efﬁciently solve large-scale
+                                    combinatorial optimization problems on classical hardware, often outperforming traditional
+                                    approaches such as simulated annealing. However, their tendency to be trapped in local optima limits
+                                    global solution quality. In this work, we introduce Tabu-Enhanced Simulated Bifurcation (TESB), an
+1234567890():,;   1234567890():,;
+                                    improved SB variant that incorporates a Tabu Search-inspired mechanism. By leveraging a dynamic
+                                    penalty guided by early search history, TESB can naturally avoid revisiting suboptimal regions. On
+                                    Max-Cut benchmarks, TESB achieves up to a three-order-of-magnitude reduction in Time-to-
+                                    Solution compared to standard SB. When applied to particle track reconstruction in high-energy
+                                    physics, TESB identiﬁes lower-energy conﬁgurations on problems exceeding 100,000 spin variables,
+                                    demonstrating enhanced scalability and performance across a wide range of combinatorial tasks.
+
+
+                                    Combinatorial optimization problems lie at the heart of numerous real-           inspired devices over the actual quantum annealers, particularly in handling
+                                    world applications, including logistics1,2, ﬁnance3,4, bioinformatics5,6, and    problems with dense interaction graphs27.
+                                    engineering7. These problems involve identifying optimal solutions from an            At the same time, various quantum-annealing-inspired algorithms
+                                    exponentially large search space, and are inherently challenging due to their    that emulate quantum evolution on off-the-shelf CMOS hardware have
+                                    Non-deterministic Polynomial (NP)-hard nature8. A signiﬁcant number of           driven signiﬁcant progress in the ﬁeld of combinatorial optimization28–31.
+                                    combinatorial optimization problems can be formulated as ﬁnding the              Among these, Simulated Bifurcation (SB) algorithms stand out as a pro-
+                                    ground state of the Ising model9, a task that can naturally be encoded using a   minent quantum-inspired approach due to their demonstrated efﬁciency
+                                    set of qubits. In this context, the D-Wave quantum annealer, which employs       and scalability, particularly when implemented for parallel processing on
+                                    superconducting qubits, represents a promising approach for future               GPU architectures32,33. The initial version of SB, referred to as adiabatic SB
+                                    developments in the ﬁeld10–14. However, the computational advantage of           (aSB)32, is susceptible to inaccuracies caused by the continuous relaxation of
+                                    quantum annealing remains constrained by the limited scale and con-              discrete variables. To address this issue, Goto et al. introduced inelastic walls
+                                    nectivity of current hardware15. Moreover, experimental studies have shown       and discretization mechanisms, leading to two improved variants: ballistic
+                                    that its performance deteriorates signiﬁcantly on problems with dense            SB (bSB) and discrete SB (dSB)33. Extensive comparative experiments with
+                                    interaction graphs, primarily due to physical noise and architectural            Simulated Annealing (SA) have demonstrated that bSB and dSB offer
+                                    limitations16.                                                                   superior performance, particularly in solving large-scale optimization
+                                          Quantum annealing has inspired the development of various special-         problems33,34. These algorithms have since been successfully applied to real-
+                                    purpose processors designed to solve the Ising model efﬁciently. Examples        world applications such as MIMO detection35 and track reconstruction in
+                                    include coherent Ising machines (CIMs), implemented using pulsed                 high-energy physics36.
+                                    lasers17–20; oscillator-based Ising machines21,22; FPGA-based digital                 Although the SB algorithms perform exceptionally well on regular or
+                                    annealers23; memristor-based Hopﬁeld neural networks24; and stochastic           sparse graphs, they exhibit reduced effectiveness on skewed graphs with
+                                    computing hardware based on MRAM25,26. Recent benchmarking studies               highly uneven degree distributions34, where they are prone to being
+                                    have highlighted the superior performance of these classical and quantum-        trapped in local minima32,33. To address this limitation, researchers have
+
+
+                                    1
+                                     Shenzhen Institute for Quantum Science and Engineering, Southern University of Science and Technology, Shenzhen, China. 2International Quantum Academy,
+                                    Shenzhen, China. 3College of Computer Science and Software Engineering, Shenzhen University, Shenzhen, China. 4Lomonosov Moscow State University,
+                                    Moscow, Russia. 5Department of Physics, Southern University of Science and Technology, Shenzhen, China. 6Institute of High Energy Physics, Chinese Academy
+                                    of Sciences, Beijing, China. 7Guangdong Provincial Key Laboratory of Quantum Science and Engineering, Southern University of Science and Technology,
+                                    Shenzhen, China. 8Shenzhen Key Laboratory of Quantum Science and Engineering, Southern University of Science and Technology, Shenzhen, China. 9These
+                                    authors contributed equally: Xian-Zhe Tao, Qing-Guo Zeng.    e-mail: jpzhuangphy@gmail.com; okawa@ihep.ac.cn; yung@sustech.edu.cn
+
+
+                                    Communications Physics | (2026)9:100                                                                                                                            1
+https://doi.org/10.1038/s42005-026-02538-2                                                                                                                                            Article
+
+explored various enhancements to the SB algorithms. One such                                                                                                                           !
+approach introduces thermal ﬂuctuations into the algorithms37, resulting                                       a0 X
+                                                                                                                  N
+                                                                                                                          a  aðtÞ XN
+                                                                                                                                                1X N X N                     XN
+                                                                                              H dSB ðx; tÞ ¼         y2i þ 0           x2i  c0           J ij xi sgnðxj Þ þ     hi x i :
+                                                                                                               2 i¼1         2                  2 i¼1 j¼1
+in a variant known as heated SB. This variant maintains a higher                                                                   i¼1                                       i¼1
+
+instantaneous temperature throughout the evolution process, thereby                                                                                                                        ð3Þ
+providing additional kinetic energy to escape from local optima. How-
+ever, its improvements remain limited—particularly for dSB. Another                           In this formulation, the ﬁrst term corresponds to the kinetic energy, with yi
+promising direction involves integrating traditional optimization stra-                      denoting the generalized momentum. The subsequent terms account for the
+tegies with recently developed methods. For instance, the Tabu-                              potential energy, wherein xi signiﬁes the generalized coordinates, and takes
+Enhanced Hybrid Quantum Optimization (TEHQO) framework38                                     values in the interval [ − 1, 1], often referred to as a soft spin. The parameters
+                                                                                                                                                               rﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+combines quantum annealing with tabu search by leveraging information                        c0 and a0 are constants, typically set as a0 = 1 and c0 ¼ 1 P 2N1P 2 33.
+from previously visited solutions to dynamically modify the Ising cou-                                                                                                    2    J þ2
+                                                                                                                                                                              ij ij
+                                                                                                                                                                                          h
+                                                                                                                                                                                         i i
+
+pling matrix. This mechanism helps the annealer avoid certain local                          The value of c0 is generally chosen to be small to ensure that the potential
+minima. However, it often results in a fully connected coupling matrix,                      remains convex at the beginning. The parameter a(t) varies linearly with
+which poses signiﬁcant challenges for current hardware architectures.                        time, increasing from 0 to a0. As a(t) increases, the total potential energy
+Although a theoretical analysis of convergence is provided39, the practical                  transitions from being predominantly governed by a simple quadratic term
+effectiveness remains relatively limited. For heated SB and a TEHQO-                         in the initial state to being dominated by the Ising term in the ﬁnal state.
+inspired approach, we provide a brief comparative analysis in                                Consequently, bifurcations occur and the signs si ¼ sgnðxi Þ yield a solution
+Tables S1 and S2 of Supplementary Note 1 and Fig. S1 of Supplemen-                           to the Ising problem.
+tary Note 2.
+     In this paper, we propose an enhanced variant of the SB algorithms                           The iterative evolution equations for the algorithms are obtained by
+inspired by tabu search and demonstrate its superior performance over the                    applying the Hamiltonian equations to the systems. The only difference
+original formulations. Our approach introduces a penalty term into the                       between bSB and dSB lies in the use of a sign function.
+Hamiltonian of the SB algorithms, constructed based on suboptimal solu-
+tions obtained during preliminary iterations. This additional term functions                                  ∂H
+                                                                                                       xi ¼        ¼ a0 y i ;
+analogously to the tabu list in tabu search40, discouraging the system from                                    ∂yi
+                                                                                                                                                         !
+revisiting previously identiﬁed local minima.                                                                ∂H                        XN
+                                                                                                       yi ¼      ¼ ½a0  aðtÞxi þ c0     J ij xj þ hi ; ! bSB                           ð4Þ
+     We evaluate the proposed method on the G-set41 Max-Cut benchmark                                         ∂xi                       j¼1
+dataset. The experimental results demonstrate substantial improvements in                                                                                     !
+                                                                                                             ∂H                        XN
+computational efﬁciency. Speciﬁcally, in the Max-Cut tests, the Time-to-                               yi ¼      ¼ ½a0  aðtÞxi þ c0     J ij sgnðxj Þ þ hi : ! dSB
+                                                                                                              ∂xi
+Solution (TTS) metric42 is reduced by up to three orders of magnitude for the                                                           j¼1
+
+best-performing instances compared to the original SB algorithms. Fur-
+thermore, we apply the proposed method to track reconstruction problems                            To solve these equations, we utilize the symplectic Euler method. At the
+in high-energy physics, where Ising models can involve more than                             beginning of computation, the system is randomly initialized near the ori-
+100,000 spin variables. Our approach achieves lower energy solutions than                    gin, as it corresponds to the minimum point of the simple quadratic term in
+those reported in previous work36, while requiring less computation time,                    the initial state. In order to restrict the values of xi to the range of [ − 1, 1], an
+thereby demonstrating its effectiveness in addressing highly complex                         inelastic wall is introduced at the boundaries xi = ± 1. This boundary con-
+optimization tasks.                                                                          dition is implemented numerically by applying the following rule at each
+                                                                                             step:
+Results and discussion                                                                                                    8
+Ising problem and SB algorithms                                                                                           < xi ¼ xi
+                                                                                                                          >                     yi ¼ yi ; if jxi j ≤ 1;
+In this section, a brief review of the Ising problem9 and the SB algorithms32,33                                                                                                           ð5Þ
+                                                                                                                          >
+                                                                                                                          :
+is presented. Combinatorial optimization problems, which are often NP-                                                          xi ¼ sgnðxi Þ   yi ¼ 0 ; if jxi j > 1:
+hard, aim to identify the optimal solution from a ﬁnite set of possibilities.
+These problems can be represented using the Ising model, thereby trans-                       This means that when a particle hits the boundary, it is projected back to the
+forming them into energy minimization tasks. In this context, the SB                         boundary position and its momentum in that direction is absorbed,
+algorithms have emerged as one of the most promising approaches for                          mimicking an inelastic collision.
+approximating solutions.                                                                           Alongside algorithmic progress, the SB framework has spurred efﬁ-
+        The objective of Ising problem is to search the spin conﬁguration                    cient FPGA-based emulators that harness its intrinsic parallelism for scal-
+fsi gNi¼1 2 f1; 1gN that minimizes the Ising energy given by:                               able combinatorial optimization. Volpe et al.43 present an open-source
+                                                                                             VHDL implementation of SB, demonstrating scalability with problem size.
+                                     1X N X N               XN                               Zou et al.44 achieve up to a 10.9-times speedup over SA via hardware-
+                        EIsing ¼              J ij si sj      hi si ;               ð1Þ    software co-design on a general Ising solver. Orlando et al.45 also provide an
+                                     2 i¼1 j¼1              i¼1                              open-source FPGA architecture for discrete SB with conﬁgurable paralle-
+                                                                                             lization, validated on Max-Cut and knapsack instances. Beyond hardware,
+ where Jij denotes the interactions between different spins and it possesses                 Kanao and Goto46 extend SB to higher-order polynomial optimization,
+the property of symmetry, such that Jij = Jji and Jii = 0. hi represents the local           showing superior performance over both second-order reformulations and
+external ﬁeld on spin i.                                                                     simulated annealing, thereby broadening its applicability beyond quadratic
+     As an algorithm inspired by quantum annealing, the SB algorithms                        problems.
+similarly require encoding the Ising problem into a Hamiltonian and then
+evolving it according to classical equations of motion to ﬁnd its low-energy                 Tabu-Enhanced Simulated Bifurcation
+states. The Hamiltonians of bSB and dSB are deﬁned as below:                                 Overview. For approximation solvers such as the SB algorithms, the trap
+                                                                                             of local optima often signiﬁcantly limits their performance. In tabu
+                                                                                    !        search, the algorithm maintains a tabu list to record information about
+                     X
+                   a0 N               X
+                              a  aðtÞ N             X N
+                                                    1 N   X                XN
+  H bSB ðx; tÞ ¼         y2i þ 0           x2i  c0           J ij xi xj þ     hi xi ; ð2Þ   previously visited local minima and avoids revisiting them in subsequent
+                   2 i¼1         2                  2 i¼1 j¼1
+                                       i¼1                                 i¼1               searches, thereby escaping these local traps. Inspired by this procedure,
+
+
+Communications Physics | (2026)9:100                                                                                                                                                           2
+https://doi.org/10.1038/s42005-026-02538-2                                                                                                                               Article
+
+we introduce a mechanism into the SB algorithms. Speciﬁcally, we begin                dSB):
+by performing low-cost computations to rapidly gather information on
+some approximate solutions, such as through a rough iteration process.                                                                    c0 β X                   2
+Subsequently, by incorporating an additional term into the potential                                     H T ðx; tÞ ¼ H bSB ðx; kdtÞ þ                  jx þ sðlÞ j ;              ð6Þ
+                                                                                                                                           b kj
+                                                                                                                                         2jM
+function, we effectively elevate the energy at the local minimal points as                                                                       ðlÞ
+                                                                                                                                                s 2M bk
+depicted in Fig. 1a–c. As a result, the equations of motion for this newly
+constructed Hamiltonian system are less likely to be trapped in these local            where β denotes the intensity coefﬁcient of the penalty term. The equation
+minima. The entire process is illustrated in Fig. 1d. In standard SB, all             can be expanded as follows:
+trials can be executed in parallel on the GPU. Similarly, in Tabu-
+Enhanced SB (TESB), the warming up phase runs multiple trials in                                                                                                                   !
+                                                                                                    a NX          a  aðtÞ XN 2                  X N
+                                                                                                                                                1 N   X                 XN
+parallel to construct a shared tabu list, and the subsequent checking phase             H T ðx; tÞ ¼ 0      y2i þ 0                  x i  c0              J ij xi xj þ     hx
+                                                                                                                                                                         i¼1 i i
+                                                                                                     2 i¼1            2         i¼1             2 i¼1 j¼1
+trials are also executed in parallel using the same tabu list. In detail, the                                      0                                     1
+use of the tabu list is inspired by the stochastic mini-batch strategy widely                                   XB                X ðlÞ
+                                                                                                        c0 β N        b k jxi þ                     b k jC
+adopted in machine learning optimization, such as in stochastic gradient                            þ              @ jM     2
+                                                                                                                                         2si xi þ jM     A:
+                                                                                                         b k j i¼1
+                                                                                                       2jM
+descent (SGD)47–49. Speciﬁcally, at each iteration, only a small random                                                          ðlÞ
+                                                                                                                                s 2M bk
+subset of entries from the tabu list is sampled to construct the penalty                                                                                                           ð7Þ
+term, rather than using the entire list. This approach aims to enhance the
+capability of the algorithms to escape from the local minima, thereby
+improving the overall solution quality.                                               Let a0 ðtÞ ¼ aðtÞ  c0 β, then:
+      Regarding convergence, the original SB dynamics form a dissipative
+system with monotonically decreasing total energy, and have been shown to                                                                                                  !
+                                                                                                     a NX                X
+                                                                                                               a  a0 ðtÞ N              X N
+                                                                                                                                       1 N   X                XN
+converge to local minima of the Ising energy landscape under suitable                    H T ðx; tÞ ¼ 0    y2 þ 0             x2i  c0           J ij xi xj þ     hi x i
+                                                                                                      2 i¼1 i     2                    2
+conditions on the scheduling of a(t)32,33,50. Our tabu-enhanced formulation                                               i¼1            i¼1 j¼1              i¼1
+
+                                                                                                               X X ðlÞ
+                                                                                                                                                                                   ð8Þ
+introduces a state-dependent penalty term that reshapes the landscape but                                 c0 β N                  c βN
+                                                                                                     þ                     si xi þ 0   :
+does not add explicit time dependence beyond a(t). Consequently, the                                      b
+                                                                                                         jM k j i¼1 ðlÞ              2
+                                                                                                                    s 2Mbk
+modiﬁed dynamics retain the dissipative nature of the original system, and
+convergence to a local minimum of the tabu-modiﬁed landscape is similarly                                                                                   P
+                                                                                            Note the three terms introduced by the penalty in Eq. (7), c02β x2i is
+expected.                                                                                                 0                       c0 βN
+                                                                                      absorbed by using a ðtÞ to replace a(t), and 2 is independent of xi, yi. Thus
+                                                                                      this penalty term will introduce a extra term Ti into the equation of motion:
+Penalty term construction. Now we present the details of our Hamil-
+tonian construction. For convenience, we deﬁne the set of known minima                                                0                     1
+points as M ¼ fsð1Þ ; sð2Þ ; :::g. Then we randomly generate n subsets of M,
+                   b k jM
+                        b k  M; k ¼ t 2 ½1; ng, where n is the iteration                                         ∂ B c0 β X ðlÞ C               c β X ðlÞ
+denoted as S ¼ fM                                                                                     T i ðtÞ ¼     @               si x i A ¼  0             si :               ð9Þ
+                                          dt                                                                           b kj
+                                                                                                                  ∂xi jM                          b kj
+                                                                                                                                                 jM
+number. A modiﬁed bSB Hamiltonian, incorporating an additional                                                                    bk
+                                                                                                                            sðlÞ 2M                          bk
+                                                                                                                                                       sðlÞ 2M
+penalty term, is reformulated as follows (the construction is identical for
+
+
+
+
+Fig. 1 | Schematic for Tabu-Enhanced Simulated Bifurcation. a An energy               Enhanced Simulated Bifurcation workﬂow. After an Ising problem is provided as
+landscape featuring multiple local minima. b A penalty potential constructed around   input, the warming up phase generates initial approximations, which are subse-
+non-optimal local minima to discourage trapping. c The combined landscape, where      quently reﬁned in the checking phase. The parameter α adjusts the proportion of
+the penalty potential ﬂattens regions near suboptimal minima, facilitating escape     computation cost allocated to each phase. The checking phase requires a tabu list as
+and promoting convergence toward better solutions. d Diagram of the Tabu-             input, so α must be less than 1.
+
+
+Communications Physics | (2026)9:100                                                                                                                                                   3
+https://doi.org/10.1038/s42005-026-02538-2                                                                                                                   Article
+
+Finally, the equations of motion of the Tabu-Enhanced bSB (TEbSB) and                    solutions M, evaluated on Max-Cut problem instances. In Fig. 3, we vary
+Tabu-Enhanced dSB (TEdSB) will become:                                                   the total number of iterations to plot the convergence curves. The solid lines
+                                                                                         represent the average cut value across 100 samples, while the scatter points
+                                                                                        indicate the maximum cut value observed in those samples. The results
+ xi ðtÞ ¼ a0 yi ;
+                                                         !                               show that both TEbSB and TEdSB with the mini-batch strategy achieve
+                                  X
+                                   N
+                                                                                         higher cut values. This observation highlights the importance of the mini-
+                     0
+ yi ðtÞ ¼ ½a0  a ðtÞxi þ c0            J ij xj þ hi       þ T i ðtÞ; ! TEbSB
+                                    j¼1
+                                                                                         batch mechanism in maintaining search diversity and avoiding premature
+                                                               !                         convergence.
+                                  X
+                                   N
+                     0
+ yi ðtÞ ¼ ½a0  a ðtÞxi þ c0            J ij sgnðxj Þ þ hi       þ T i ðtÞ: ! TEdSB          In the tests above, the warming up phase was set to 1000 iterations. To
+                                    j¼1                                                  provide more compelling evidence of the effectiveness of the Tabu-
+                                                                                         Enhanced framework, we further evaluate its performance under different
+                                                                                  ð10Þ
+                                                                                         values of the parameter α, which is the proportion of the checking phase
+     It is important to note that we do not include all identiﬁed suboptimal             within a ﬁxed total iteration count of 10,000. As shown in Fig. 4, the
+solutions in the construction of the function Ti at each iteration. Instead, we          approximation ratio for Max-Cut problems varies with the proportion of
+adopt a stochastic mini-batch strategy within our framework. This is                     the checking phase. When the checking phase proportion is set to zero,
+motivated by the observation that certain local minima may reside in nearly              TEbSB and TEdSB reduce to their baseline counterparts, bSB and dSB,
+opposing directions; incorporating them simultaneously could lead to                     respectively. The results indicate that both algorithms achieve best perfor-
+cancellation of informative directions. If all previously identiﬁed solutions            mance when the checking phase accounts for approximately 90% of the total
+were used to construct Ti, the resulting penalty term would become static,               computation cost. Based on this ﬁnding, the parameter α was ﬁxed at 0.9 in
+making the algorithms overly sensitive to the output of the warming up                   all subsequent experiments.
+phase. By contrast, the mini-batch approach introduces diversity into the
+penalty mechanism by utilizing only a randomly sampled subset of sub-                    Experimental evaluation
+optimal solutions at each iteration. In our experiments, we set the tabu                 We evaluated the performance of the proposed TEbSB and TEdSB methods
+intensity coefﬁcient to β = 1 and the mini-batch size to jM      b k j ¼ 2. An           by comparing them to the original bSB and dSB algorithms. The evaluation
+evaluation of different parameter settings is presented in Fig. S2 of Sup-               was conducted on instances from two benchmark datasets: the Max-Cut
+plementary Note 3. These values were selected based on a preliminary scan                problem G-set41 and the Ising formulation of the track reconstruction
+over a limited range of conﬁgurations and may not represent the optimal                  dataset TrackML51. All experiments were conducted on a system equipped
+choice for all instances. Developing an adaptive strategy for tuning these               with an Intel Xeon E5-2699 v4 CPU (2.20 GHz) and an NVIDIA RTX 4090
+hyperparameters (e.g., through integration with deep unfolding frame-                    GPU. The core optimization routines for both baseline SB algorithms and
+works) constitutes a promising direction for future work.                                our Tabu-Enhanced SB were implemented in CUDA and executed exclu-
+                                                                                         sively on the GPU. The CPU was used only for host-level orchestration (e.g.,
+Performance analysis. First, we examine the Ising energy evolution                       launching kernels, handling I/O), with no computational workload assigned
+during a single run of TEbSB and TEdSB, as shown in Fig. 2. In this test,                to CPU threads during the optimization phase. This ensures a fair and
+we selected an Ising problem with N = 2000 spins. For each algorithm, a                  symmetric hardware conﬁguration across all compared methods.
+sample size of Nsample = 100 was used, and the lowest energy among the
+samples at each iteration was recorded to plot the energy trajectory. The                Results on Max-Cut problems. We ﬁrst provide a visual demonstration
+red line corresponds to the warming up phase, while the green line                       of the effectiveness of our proposed improvements by presenting histo-
+represents the checking phase. The results indicate that both algorithms                 grams and cumulative distribution plots. Subsequently, we evaluate the
+are able to locate lower-energy states after the checking phase than those               computational efﬁciency of the algorithms using the Time-to-Solution
+obtained at the end of the warming up phase, suggesting the effectiveness                (TTS) metric42, which is widely used for performance comparison across
+of the proposed reﬁnement mechanism. It is worth noting that, in                         optimization methods. The TTS is computed using the following for-
+practical applications, any optimization algorithm can be employed for                   mula:
+the warming up phase. However, for the sake of consistent comparison in
+our experiments, we use the SB algorithms throughout this paper.                                                             logð1  0:99Þ
+                                                                                                                  TTS ¼ T                  ;                      ð11Þ
+Investigating the effects of different algorithms during the warming up                                                       logð1  Ps Þ
+stage is an interesting direction for future research.
+     We further demonstrate the advantages of employing a stochastic                      where T represents the actual time taken for the algorithm to sample one
+mini-batch strategy for constructing the tabu term Ti at each update step.               result, and Ps denotes the probability of the algorithm ﬁnding the optimal
+Speciﬁcally, we compare the performance of a mini-batch approach with                    solution. TTS is a performance metric that jointly considers computational
+batch size jMb k j ¼ 2 against that of using the full set of known suboptimal            runtime and the accuracy of the obtained solution. In the Max-Cut
+
+
+Fig. 2 | Comparison of convergence on a 2000-spin
+Ising problem. Performance of TEbSB (a) and
+TEdSB (b) compared to their baseline algorithms on
+a 2000-spin Ising problem. Each run involves
+100 samples over 10,000 iterations, with the ﬁrst
+1000 iterations used for warming up (red) and the
+remaining 9000 for checking (green). The gray lines
+represent the performance of the baseline bSB and
+dSB algorithms, respectively. The lowest energy
+achieved at each iteration is plotted, demonstrating
+improved convergence after the checking phase.
+
+
+
+
+Communications Physics | (2026)9:100                                                                                                                                 4
+https://doi.org/10.1038/s42005-026-02538-2                                                                                                           Article
+
+Fig. 3 | Impact of mini-batch strategy on algo-
+rithm performance. Comparison of TEbSB and
+TEdSB performance with and without the mini-
+batch strategy on Max-Cut instances G22 (a, b) and
+G24 (c, d), each containing 2000 nodes. “mini-
+batch” refers to constructing the tabu term Ti using a
+batch size of jMb k j ¼ 2, whereas “full-batch” denotes
+the use of all suboptimal solutions obtained during
+the warming up phase. Each algorithm was run in
+parallel on 100 independent samples; solid lines
+show the mean ± standard deviation, and unﬁlled
+markers indicate the best cut value achieved.
+
+
+
+
+Fig. 4 | Algorithm performance of varying check-
+ing phase proportion. Performance of TEbSB (a)
+and TEdSB (b) under varying proportions of the
+checking phase (parameter α), with a ﬁxed total
+iteration count of 10,000. Three Max-Cut problem
+instances of different sizes were tested. The y-axis
+represents the ratio between the cut value obtained
+by the algorithms and the known optimal value.
+Solid lines show the mean ± standard deviation over
+100 samples; unﬁlled markers indicate the best cut
+value obtained. It can be observed that setting α = 0.9
+yields superior performance for both algorithms.
+When α = 0, TEbSB and TEdSB reduce to their
+baseline counterparts, bSB and dSB, respectively.
+
+
+
+
+experiments, each instance was evaluated over 1000 independent trials, with        energy physics. Track reconstruction is a critical task in such experi-
+a ﬁxed budget of 10,000 iterations per trial.                                      ments, involving the integration of discrete detector measurements to
+      Figure 5 compares the results among TEbSB/TEdSB and bSB/dSB, using           accurately reconstruct the trajectories of charged particles. It constitutes
+two representative instances: G7 with 800 nodes and G22 with 2000 nodes.           one of the most essential components of data reconstruction and
+The histograms and cumulative lines illustrate the distributions of the obtained   represents one of the most computationally demanding task in the Large
+cut values, showing that TEbSB and TEdSB achieve larger cut values with            Hadron Collider (LHC) experiments52,53. As the number of particles
+signiﬁcantly higher probability. Furthermore, we conducted additional com-         increases with luminosity, the required computational time grows
+parative analysis using the Time-to-Solution (TTS) metric based on the data        exponentially. This escalating demand highlights the urgent need for
+presented in Fig. 5. Table 1 demonstrates that TEbSB and TEdSB require less        innovative approaches to alleviate the computational burden.
+time to reach optimal solutions compared to their baseline counterparts. In             Recent studies have shown that track reconstruction can be for-
+cases where bSB and dSB fail to ﬁnd an optimal solution, TEbSB and TEdSB           mulated as a Quadratic Unconstrained Binary Optimization (QUBO)
+are still able to succeed. These ﬁndings provide evidence for the effectiveness    problem or equivalently mapped to the Ising model, enabling its solution
+and robustness of the proposed framework. We also present additional Time-         via quantum annealing or quantum-inspired algorithms36,54–57. In this
+to-Target analysis (TTT) in Table S3 of Supplementary Note 4.                      context, SB algorithms have been shown to outperform D-Wave Neal, a
+                                                                                   classical simulated-annealing-based solver36, achieving comparable
+Results on Ising model of track reconstruction. We have also applied               reconstruction accuracy at a signiﬁcantly reduced computational cost. We
+the SB algorithms to tackle the problem of track reconstruction in high-           further use Ising formulations of the track reconstruction problem as
+
+
+Communications Physics | (2026)9:100                                                                                                                         5
+https://doi.org/10.1038/s42005-026-02538-2                                                                                                                                      Article
+
+
+
+
+Fig. 5 | Cut value distributions for different Max-Cut instances. Performance of                         value is marked by a red dashed line. Different colors correspond to different
+the algorithms on Max-Cut instances of different sizes: G7 (a–d) with 800 nodes and                      algorithms: panels (a, b) compare bSB and TEbSB, while (c, d) compare dSB and
+G22 (e–h) with 2000 nodes. Results are averaged over 1000 independent samples.                           TEdSB. The results show that TEbSB and TEdSB achieve a higher probability of
+Histograms show the probability distribution of cut values, while solid curves depict                    ﬁnding near-optimal or optimal solutions compared to their baseline counterparts.
+the corresponding cumulative distribution. In the cumulative plots, the optimal cut
+
+
+
+
+Table 1 | Time-to-solution for Max-Cut instances                                                         benchmark instances to evaluate and compare the ability of bSB/dSB and
+                                                                                                         TEbSB/TEdSB to ﬁnd low-energy states.
+                         TTS (s)                                                                               In our evaluation, several large-scale datasets were selected from the
+ Instance                bSB                  TEbSB                dSB               TEdSB               TrackML database, and the Ising model was constructed using the hepqpr-
+ G1 (N = 800)            > 5586               1.818                443.1             75.77               qallse Python package58. The corresponding Ising models involve tens of
+                                                                                                         thousands of spin variables, and the interactions between spins are weighted
+ G2 (N = 800)            > 5247               > 7405               1811              1562
+                                                                                                         —unlike those in the G-set benchmark, which are unweighted. In terms of
+ G3 (N = 800)            37.02                10.64                907.1             239.9               experimental settings, we allocated 4000 total iterations for bSB and dSB,
+ G4 (N = 800)            5254                 1.624                420.3             6.799               and 3000 iterations for TEbSB and TEdSB. The number of iterations was
+ G5 (N = 800)            > 2443               1.083                362.3             109.5               determined based on when convergence was observed in preliminary runs.
+ G6 (N = 800)            > 2146               > 2998               172.7             31.72               Given that the global minimum energy is unknown in these cases, we
+                                                                                                         recorded the actual runtime and the lowest energy found to assess perfor-
+ G7 (N = 800)            > 2141               14.62                64.83             8.531
+                                                                                                         mance. Each algorithm was tested over 100 trials to ensure robustness and
+ G8 (N = 800)            356.1                5.390                445.4             81.17               reliability of the results presented in Table 2. The results show that TEbSB
+ G9 (N = 800)            > 2141               51.70                743.5             260.4               and TEdSB identify lower-energy states with reduced computational cost on
+ G10 (N = 800)           > 2149               > 2955               2260              445.8               large-scale, real-world problems. To enable an iteration-matched compar-
+ G21 (N = 2000)          > 3283               > 5472               > 3489            412.9
+                                                                                                         ison, we present the energy-versus-iteration curves illustrating the transient
+                                                                                                         dynamics in Fig. S3 of Supplementary Note 5.
+ G22 (N = 2000)          > 6213               > 8679               > 6690            462.0
+ G23* (N = 2000)         ( > 6261)            (2901)               (20.29)           (8.903)
+                                                                                                         Conclusions
+ G24 (N = 2000)          > 6213               > 8728               > 6679            153.2               Simulated physical solvers, such as the SB algorithms32,33, have demon-
+ G25 (N = 2000)          > 6197               > 8684               > 6617            2327                strated signiﬁcant potential in solving combinatorial optimization pro-
+ G26 (N = 2000)          > 6234               > 8676               > 6584            2317                blems. These methods typically map discrete problems onto continuous
+                                                                                                         variable spaces and are governed by differential equations. In this work, we
+ G27 (N = 2000)          > 6211               > 8817               336.7             75.89
+                                                                                                         enhance the SB framework by incorporating prior knowledge obtained
+ G28 (N = 2000)          > 6304               > 8775               974.6             106.0               through low-cost computations using the original algorithms. This mod-
+ G29 (N = 2000)          > 6216               > 8823               740.0             404.6               iﬁcation enables more reﬁned local searches, thereby increasing the like-
+ G30 (N = 2000)          > 6256               > 8783               6785              552.2               lihood of identifying optimal or near-optimal solutions.
+ K2000                   > 12759              > 20059              4325.4            4111.3
+                                                                                                               Our numerical experiments on the G-set benchmark dataset show that
+ (N = 2000)                                                                                              the proposed approach can reduce the Time-to-Solution (TTS) by up to
+TTS is computed from 1000 independent runs under a ﬁxed budget of 10,000 iterations per run. A >
+                                                                                                         three orders of magnitude compared to the baseline SB algorithms. More-
+symbol indicates that the target solution was not attained in any run, implying a success probability    over, when applied to track reconstruction in high-energy physics, the
+Ps < 0.001; the reported value thus represents a lower bound on TTS. Boldface denotes the fastest        method ﬁnds lower-energy solutions in large-scale instances with reduced
+method for each instance. The results demonstrate that both TEbSB and TEdSB outperform their
+                                                                                                         computational cost.
+respective baseline algorithms. For G23, none of the methods succeeded in obtaining the known
+best solution value (13,344); therefore, the target was set to 99.9% of the best-known value (13,330),         The tabu mechanism can be viewed as a landscape regularizer that
+and the corresponding data are enclosed in parentheses. All hyperparameters are ﬁxed to the values       penalizes solutions close to recently visited states, thereby encouraging
+speciﬁed in Section Methods.                                                                             escape from local minima. However, this may also suppress high-quality
+
+
+Communications Physics | (2026)9:100                                                                                                                                                    6
+https://doi.org/10.1038/s42005-026-02538-2                                                                                                                                          Article
+
+Table 2 | Results on Ising problems from track reconstruction
+
+                                bSB                                     TEbSB                                    dSB                                     TEdSB
+                                Time             Energy                 Time             Energy                  Time            Energy                  Time             Energy
+                                (s)              (a.u.)                 (s)              (a.u.)                  (s)             (a.u.)                  (s)              (a.u.)
+ ev1004 (N=109498)              8.67             −448998                7.25             −449363                 9.02            −447488                 7.43             −449349
+ ev1014 (N=78812)               5.06             −263353                4.27             −263650                 5.24            −261860                 4.33             −263641
+ ev1023 (N=80113)               5.33             −261244                4.42             −261345                 5.48            −260928                 4.80             −261362
+For each algorithm, we recorded the runtime and the lowest energy found. The bolded values indicate the minimum energy achieved across all methods. As observed, TEbSB and TEdSB identify lower-
+energy solutions with reduced computational cost compared to bSB and dSB.
+
+
+
+
+                                                                                                                  a0 t
+solutions that happen to lie near forbidden regions, particularly in problems                           aðtÞ ¼ αN        ;
+                                                                                                                    iter
+with dense clusters of near-optimal conﬁgurations. Thus, the method’s                                   for i = 1 to N do
+effectiveness depends on the geometric structure of the solution space—a                                Update x and y as in Equation (10);
+dependency that warrants deeper theoretical investigations in future work.                              end for
+      Our approach can be interpreted as integrating the principles of tabu                             end for
+search into the framework of simulated physical solvers. This hybridization                             x(l) = sign(x);
+demonstrates that unconventional optimization methods can beneﬁt from                                   end for
+classical algorithmic strategies, paving the way for the development of more                            Record set X ¼ fxð1Þ ; xð2Þ ; :::; xðN sample Þ g.
+efﬁcient and versatile solvers. Future work may explore further integration
+of heuristic search mechanisms into physical-inspired algorithms, as well as                      Data availability
+their applications to a broader range of real-world optimization tasks.                           Two types of datasets were used in this work. The ﬁrst dataset is a publicly
+                                                                                                  available benchmark suite from the G-set collection, which can be down-
+Methods                                                                                           loaded from https://web.stanford.edu/ỹyye/yyye/Gset/. The second dataset
+The proposed algorithms, referred to as TEbSB and TEdSB, consist of two                           was obtained from the TrackML Particle Identiﬁcation Challenge hosted on
+main phases: the warming up phase and the checking phase. In the warming                          Kaggle at https://kaggle.com/competitions/trackml-particle-identiﬁcation.
+up phase, the standard bSB or dSB dynamics are executed numerically using                         This dataset was subsequently converted into an Ising model representation
+Eq. (4) and Eq. (5), for a total of (1 − α)Niter iterations, where Niter denotes                  using the tool provided at https://github.com/derlin/hepqpr-qallse. Our
+the overall number of iterations. During this phase, a collection of sub-                         numerical experiment results are available at https://doi.org/10.6084/m9.
+optimal solutions is generated and stored in the set M, which will serve as                       ﬁgshare.31146724.
+input for the subsequent checking phase. In the checking phase, Eq. (10)
+replaces Eq. (4) to guide the system’s evolution, and lasts for αNiter iterations.                Code availability
+At each iteration, a subset of solutions is randomly sampled from M, and                          The methods, algorithms, and parameter values used in this study are fully
+used to construct the additional term Ti in Eq. (9).                                              described in the main text. The implementation code has been made pub-
+     The pseudocode is provided in Algorithm 1, with a time step dt = 1, a                        licly available on GitHub at https://github.com/Tao-qubit/Tabu-Enhanced-
+mini-batch size mb = 2 and a set cardinality jMj ¼ 100. The parameters a0                         Simulated-Bifurcation.
+                                                                rﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+and c0 follow the prescriptions in ref.33: a0 = 1 and c0 ¼ 1 P 2N1P 2 .2         J þ2     h
+                                                                                 ij ij    i i     Received: 8 July 2025; Accepted: 30 January 2026;
+However, in the checking phase, due to the presence of the additional term
+Ti, the standard calculation formula for c0 no longer applies. Instead, we
+select the optimal value from the candidates set {0.02, 0.05, 0.08, 0.1}, and use                 References
+α = 0.9 and β = 1 throughout our experiments.                                                     1.    Bartolacci, M. R., LeBlanc, L. J., Kayikci, Y. & Grossman, T. A.
+                                                                                                        Optimization modeling for logistics: options and implementations. J.
+                                                                                                        Bus. Logist. 33, 118 (2012).
+Algorithm 1. Tabu-Enhanced Simulated Bifurcation                                                  2.    Caunhye, A. M., Nie, X. & Pokharel, S. Optimization models in
+     Input: Jij, hi, c0, dt, α, β, Niter, mb;                                                           emergency logistics: A literature review. Socio-Economic Plan. Sci.
+     Output:X ;                                                                                         46, 4 (2012).
+     for l = 1 to m do                                                                            3.    Cornuejols, G. and Tütüncü, R., Optimization methods in ﬁnance, Vol.
+     Randomly generate initial values for x, y;                                                         volume 5 (Cambridge University Press, 2006).
+     for t = 1 to (1 − α)Niter do                                                                 4.    Orús, R., Mugel, S. & Lizaso, E. Quantum computing for ﬁnance:
+                   a0 t
+     aðtÞ ¼ ð1αÞN           ;                                                                          Overview and prospects. Rev. Phys. 4, 100028 (2019).
+                        iter
+     for i = 1 to N do                                                                            5.    Bauer, M., Klau, G. W. & Reinert, K. Accurate multiple sequence-
+     Update x and y as in Equation (4);                                                                 structure alignment of rna sequences using combinatorial
+     end for                                                                                            optimization. BMC Bioinforma. 8, 1 (2007).
+     end for                                                                                      6.    Wang, L., Wang, Y. & Chang, Q. Feature selection methods for big
+     s(l) = sign(x);                                                                                    data bioinformatics: A survey from the search perspective. Methods
+     end for                                                                                            111, 21 (2016).
+     Record set M ¼ fsð1Þ ; sð2Þ ; :::; sðmÞ g;                                                   7.    Odili, J. B., Combinatorial optimization in science and engineering,
+     Randomly generate αNiter subsets of M with mini-batch size                                         Current Science, 2268 (2017).
+mb: fMb 1; Mb 2 ; :::; Mb αN g;                                                                   8.    Papadimitriou, C.H. and Steiglitz, K., Combinatorial optimization:
+                               iter
+     for l = 1 to Nsample do                                                                            algorithms and complexity (Courier Corporation, 1998).
+     Randomly generate initial values for x, y;                                                   9.    Lucas, A. Ising formulations of many np problems. Front. Phys. 2, 5
+     for t = 1 to αNiter do                                                                             (2014).
+
+
+Communications Physics | (2026)9:100                                                                                                                                                          7
+https://doi.org/10.1038/s42005-026-02538-2                                                                                                          Article
+
+10. Boixo, S. et al. Evidence for quantum annealing with more than one            34. Zeng, Q.-G. et al. Performance of quantum annealing inspired
+    hundred qubits. Nat. Phys. 10, 218 (2014).                                        algorithms for combinatorial optimization problems. Commun. Phys.
+11. Bunyk, P. I. et al. Architectural considerations in the design of a               7, 249 (2024).
+    superconducting quantum annealing processor. IEEE Trans. Appl.                35. Takabe, S. Deep unfolded simulated bifurcation for massive MIMO
+    Superconductivity 24, 1 (2014).                                                   signal detection. EICE Trans. Fundam. Electron. Comput. Sci. https://
+12. Johnson, M. W. et al. Quantum annealing with manufactured spins.                  doi.org/10.1587/transfun.2025TAP0001 (2025).
+    Nature 473, 194 (2011).                                                       36. Okawa, H., Zeng, Q.-G., Tao, X.-Z. & Yung, M.-H. Quantum-
+13. Kuramata, M., Katsuki, R. and Nakata, K., Larger sparse quadratic                 annealing-inspired algorithms for track reconstruction at high-energy
+    assignment problem optimization using quantum annealing and a bit-                colliders. Comput. Softw. Big Sci. 8, 16 (2024).
+    ﬂip heuristic algorithm, in 2021 IEEE 8th International Conference on         37. Kanao, T. & Goto, H. Simulated bifurcation assisted by thermal
+    Industrial Engineering and Applications (ICIEA) (IEEE, 2021) pp.                  ﬂuctuation. Commun. Phys. 5, 153 (2022).
+    556–565.                                                                      38. Blanzieri, E., Pastorello, D., Cavecchia, V., Rumyantsev, A. &
+14. Osaba, E., Villar-Rodriguez, E., Oregi, I. and Moreno-Fernandez-de                Maltseva, M. Evaluating the convergence of tabu enhanced hybrid
+    Leceta, A., Focusing on the hybrid quantum computing-tabu search                  quantum optimization. Quantum Inf. Process. 22, 205 (2023).
+    algorithm: new results on the asymmetric salesman problem, in Proc.           39. Pastorello, D., Blanzieri, E. & Cavecchia, V. Learning adiabatic
+    of the Genetic and Evolutionary Computation Conference Companion                  quantum algorithms over optimization problems. Quantum Mach.
+    1476–1482 (2021).                                                                 Intell. 3, 1 (2021).
+15. Hegade, N. N. et al. Shortcuts to adiabaticity in digitized adiabatic         40. Laguna, M. Tabu search, in Handbook of heuristics (Springer, pp.
+    quantum computing. Phys. Rev. Appl. 15, 024038 (2021).                            741–758, 2018).
+16. Hamerly, R. et al. Experimental investigation of performance                  41. G-set, http://web.stanford.edu/yỹ ye/yyye/Gset/.
+    differences between coherent ising machines and a quantum                     42. King, J., Yarkoni, S., Nevisi, M. M., Hilton, J. P. & McGeoch, C. C.
+    annealer. Sci. Adv. 5, eaau0823 (2019).                                           Benchmarking a quantum annealing processor with the time-to-
+17. Inagaki, T. et al. A coherent ising machine for 2000-node optimization            target metric. arXiv preprint arXiv:1508.05087, (2015).
+    problems. Science 354, 603 (2016).                                            43. Volpe, D., Cirillo, G., Zamboni, M., Graziano, M. & Turvani, G.
+18. Marandi, A., Wang, Z., Takata, K., Byer, R. L. & Yamamoto, Y. Network             Improving the exploitability of Simulated Adiabatic Bifurcation
+    of time-multiplexed optical parametric oscillators as a coherent ising            through a ﬂexible and open-source digital architecture. ACM
+    machine. Nat. Photonics 8, 937 (2014).                                            Transactions On Quantum Computing. 6, 1-50 (2025).
+19. McMahon, P. L. et al. A fully programmable 100-spin coherent ising            44. Zou, Y. & Lin, M. Massively simulating adiabatic bifurcations with
+    machine with all-to-all connections. Science 354, 614 (2016).                     FPGA to solve combinatorial optimization. Proceedings Of The 2020
+20. Yamamoto, Y., Leleu, T., Ganguli, S. & Mabuchi, H., Coherent ising                ACM/SIGDA International Symposium On Field-Programmable Gate
+    machines-quantum optics and neural network perspectives, Appl.                    Arrays. pp. 65-75 (2020).
+    Phys. Lett. 117, 160501 (2020).                                               45. Orlando, F. et al. High-Parallel FPGA-Based Discrete Simulated
+21. Chou, J., Bramhavar, S., Ghosh, S. & Herzog, W. Analog coupled                    Bifurcation for Large-Scale Optimization. ArXiv Preprint
+    oscillator based weighted ising machine. Sci. Rep. 9, 14786 (2019).               ArXiv:2510.12407. (2025).
+22. Wang, T. and Roychowdhury, J., Oim: Oscillator-based ising                    46. Kanao, T. & Goto, H. Simulated bifurcation for higher-order cost
+    machines for solving combinatorial optimisation problems, in                      functions. Appl. Phys. Express. 16, 014501 (2022).
+    Unconventional Computation and Natural Computation: 18th                      47. Ruder, S. An overview of gradient descent optimization algorithms.
+    International Conference, UCNC 2019, Tokyo, Japan, June 3–7, 2019,                ArXiv Preprint ArXiv:1609.04747. (2016).
+    Proceedings 18 (Springer,pp. 232–256. 2019).                                  48. Khirirat, S., Feyzmahdavian, H. & Johansson, M. Mini-batch gradient
+23. Aramon, M. et al. Physics-inspired optimization for quadratic                     descent: Faster convergence under data sparsity. 2017 IEEE 56th
+    unconstrained problems using a digital annealer. Front. Phys. 7, 48 (2019).       Annual Conference On Decision And Control (CDC). pp. 2880-2887
+24. Cai, F. et al. Power-efﬁcient combinatorial optimization using intrinsic          (2017).
+    noise in memristor hopﬁeld neural networks. Nat. Electron. 3, 409             49. Jin, S., Li, L. & Liu, J. Random batch methods (RBM) for interacting
+    (2020).                                                                           particle systems. J. Comput. Phys. 400, 108877 (2020).
+25. Borders, W. A. et al. Integer factorization using stochastic magnetic         50. Liu, B., Wang, K., Xiao, D. & Yu, Z. Mathematical mechanism on
+    tunnel junctions. Nature 573, 390 (2019).                                         dynamical system algorithms of the Ising model. ArXiv Preprint
+26. Camsari, K. Y., Sutton, B. M. & Datta, S. P-bits for probabilistic spin           ArXiv:2012.01156. (2020).
+    logic. Appl. Phys. Rev. 6, 011305 (2019).                                     51. Salzburger, A. A. et al. TrackML Particle Tracking Challenge. Kaggle.
+27. Sankar, K. et al. A benchmarking study of quantum algorithms for                  (https://kaggle.com/competitions/trackml-particle-identiﬁcation, 2018).
+    combinatorial optimization. npj Quantum Inf. 10, 64 (2024).                   52. ATLAS Collaboration, ATLAS software and computing HL-LHC
+28. Bowles, J., Dauphin, A., Huembeli, P., Martinez, J. & Acín, A.                    roadmap, Tech. Rep. (Technical report, CERN, Geneva. http://cds.
+    Quadratic unconstrained binary optimization via quantum-inspired                  cern.ch/record/2802918, 2022).
+    annealing. Phys. Rev. Appl. 18, 034016 (2022).                                53. CMS Ofﬂine Software and Computing, CMS Phase-2 Computing
+29. Misra-Spieldenner, A. et al. Mean-ﬁeld approximate optimization                   Model: Update Document, Tech. Rep. https://cds.cern.ch/record/
+    algorithm. PRX Quantum 4, 030335 (2023).                                          2815292 (CERN, Geneva, 2022).
+30. Reifenstein, S., Kako, S., Khoyratee, F., Leleu, T. & Yamamoto, Y.            54. Bapst, F. et al. A pattern recognition algorithm for quantum annealers.
+    Coherent ising machines with optical error correction circuits. Adv.              Comput. Softw. Big Sci. 4, 1 (2020).
+    Quantum Technol. 4, 2100077 (2021).                                           55. Saito, M. et al. Quantum annealing algorithms for track pattern
+31. Tiunov, E. S., Ulanov, A. E. & Lvovsky, A. Annealing by simulating the            recognition. EPJ Web Conf. 245, 10006 (2020).
+    coherent ising machine. Opt. Express 27, 10288 (2019).                        56. Zlokapa, A. et al. Charged particle tracking with quantum annealing-
+32. Goto, H., Tatsumura, K. & Dixon, A. R. Combinatorial optimization by              inspired optimization. Quantum Mach. Intell. 3, 27 (2021).
+    simulating adiabatic bifurcations in nonlinear hamiltonian systems.           57. Chan, W. et al. Application of quantum computing techniques in
+    Sci. Adv. 5, eaav2372 (2019).                                                     particle tracking at LHC. (CERN,2023), https://cds.cern.ch/record/
+33. Goto, H. et al. High-performance combinatorial optimization based on              2869559.
+    classical mechanics. Sci. Adv. 7, eabe7953 (2021).
+
+
+Communications Physics | (2026)9:100                                                                                                                       8
+https://doi.org/10.1038/s42005-026-02538-2                                                                                                             Article
+
+58. Derlin, HEPQPR.Qallse, https://github.com/derlin/hepqpr-qallse,             Reprints and permissions information is available at
+    2019.                                                                       http://www.nature.com/reprints
+
+Acknowledgements                                                                Publisher’s note Springer Nature remains neutral with regard to
+This work was supported by the National Natural Science Foundation of           jurisdictional claims in published maps and institutional afﬁliations.
+China 12188102.
+                                                                                Open Access This article is licensed under a Creative Commons
+Author contributions                                                            Attribution-NonCommercial-NoDerivatives 4.0 International License,
+M.H.Y. and H.O. supervised the project. X.T. and Q.Z. performed the             which permits any non-commercial use, sharing, distribution and
+numerical experiments and wrote the ﬁrst draft of the manuscript. X.T., Q.Z.,   reproduction in any medium or format, as long as you give appropriate
+Z.H., B.Z., Y.L., J.Z., H.O. and M.H.Y. contributed to and participated in      credit to the original author(s) and the source, provide a link to the Creative
+analyzing the results and modifying the manuscript.                             Commons licence, and indicate if you modiﬁed the licensed material. You
+                                                                                do not have permission under this licence to share adapted material
+Competing interests                                                             derived from this article or parts of it. The images or other third party
+The authors declare no competing interests.                                     material in this article are included in the article’s Creative Commons
+                                                                                licence, unless indicated otherwise in a credit line to the material. If material
+Additional information                                                          is not included in the article’s Creative Commons licence and your intended
+Supplementary information The online version contains                           use is not permitted by statutory regulation or exceeds the permitted use,
+supplementary material available at                                             you will need to obtain permission directly from the copyright holder. To
+https://doi.org/10.1038/s42005-026-02538-2.                                     view a copy of this licence, visit http://creativecommons.org/licenses/by-
+                                                                                nc-nd/4.0/.
+Correspondence and requests for materials should be addressed to
+Jiapei Zhuang, Hideki Okawa or Man-Hong Yung.                                   © The Author(s) 2026
+
+Peer review information Communications Physics thanks Alexander
+Rumyantsev and the other, anonymous, reviewer(s) for their contribution to
+the peer review of this work. A peer review ﬁle is available.
+
+
+
+
+Communications Physics | (2026)9:100                                                                                                                           9
+

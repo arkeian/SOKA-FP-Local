@@ -1,0 +1,165 @@
+{
+  "created_epoch": 1796392596.4261503,
+  "current_stage": "core_and_pilot_complete; candidate_confirmation_pending_authorization",
+  "original_selection_gates_recomputed": true,
+  "source_freezes_verified": true,
+  "timed_runs": 408,
+  "tests": 12,
+  "CLI_original_main": 4,
+  "CLI_candidate": 2,
+  "CloudSim": 15,
+  "sources": {
+    "round4/solvers/r4_a.py": {
+      "bytes": 9176,
+      "sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133"
+    },
+    "round4/solvers/r4_b.py": {
+      "bytes": 20215,
+      "sha256": "62a62a9da50485c2d6420552dc860c225f9a20f99156acf220f55ce97ef3a08b"
+    },
+    "round4/solvers/r4_c.py": {
+      "bytes": 20215,
+      "sha256": "3a5e7d6da11db98d3db6a989ec890bd62f4ab9f41e23a5ef2537b8f4dba18ea9"
+    },
+    "round4/solvers/r4_d.py": {
+      "bytes": 20216,
+      "sha256": "c27fe1015a4971727df62c9d302d5f04bca01ae78dc818b1b4c539e96d34c950"
+    },
+    "round4/solvers/r4_e.py": {
+      "bytes": 20222,
+      "sha256": "3322280d83cc547176ef2228d565dd2eb9b99f0325c25c39f5822ada3eb408ad"
+    },
+    "round4/solvers/r4_f.py": {
+      "bytes": 20216,
+      "sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c"
+    },
+    "round4/solvers/r4_g.py": {
+      "bytes": 20218,
+      "sha256": "bb015a9c66e3d3a7293b2288f8f21e697a1f25271b0358239e57d6214b8fd1c9"
+    },
+    "round4/solvers/r4_l.py": {
+      "bytes": 19722,
+      "sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc"
+    },
+    "round4/solvers/r4_x.py": {
+      "bytes": 20218,
+      "sha256": "41f9be55b52b3c7e7ff1890ce04340a96d7fac4a835c8a241c7f22bce304eabd"
+    }
+  },
+  "requirements": [
+    {
+      "requirement": "Original QSNS as exact control",
+      "evidence": [
+        "solvers/r4_a.py",
+        "experiments/frozen-deployment.json",
+        "results/assessment.jsonl"
+      ],
+      "status": "verified"
+    },
+    {
+      "requirement": "Faster incremental engine",
+      "evidence": [
+        "solvers/r4_f.py",
+        "tests/test_qsns.py",
+        "reports/engine-microbenchmark.json",
+        "reports/assessment-summary.json"
+      ],
+      "status": "verified"
+    },
+    {
+      "requirement": "Critical-task guidance",
+      "evidence": [
+        "solvers/r4_g.py",
+        "results/training.jsonl",
+        "experiments/training-advance.json"
+      ],
+      "status": "verified; failed training gate"
+    },
+    {
+      "requirement": "2-for-1 and3VM exchanges",
+      "evidence": [
+        "solvers/r4_x.py",
+        "tests/test_move_shapes.py",
+        "results/training.jsonl",
+        "results/selection.jsonl"
+      ],
+      "status": "verified; failed selection gate"
+    },
+    {
+      "requirement": "Stagnation ejection chains",
+      "evidence": [
+        "solvers/r4_c.py",
+        "tests/test_qsns.py",
+        "reports/assessment-comparisons.csv",
+        "reports/diagnostics.json"
+      ],
+      "status": "verified"
+    },
+    {
+      "requirement": "Lightweight robust screening",
+      "evidence": [
+        "solvers/r4_d.py",
+        "reports/diagnostics.json",
+        "reports/assessment-comparisons.csv"
+      ],
+      "status": "verified"
+    },
+    {
+      "requirement": "2Opt/OrOpt ordering",
+      "evidence": [
+        "solvers/r4_b.py",
+        "tests/test_move_shapes.py",
+        "reports/assessment-comparisons.csv"
+      ],
+      "status": "verified"
+    },
+    {
+      "requirement": "Chain x robust interaction",
+      "evidence": [
+        "solvers/r4_e.py",
+        "reports/diagnostics.json"
+      ],
+      "status": "verified; F/C/D/E matched2x2"
+    },
+    {
+      "requirement": "Additional controller only after insufficiency",
+      "evidence": [
+        "experiments/controller-protocol.json",
+        "experiments/controller-freeze.json",
+        "results/controller.jsonl"
+      ],
+      "status": "verified; LateAcceptance one-seed pilot positive"
+    },
+    {
+      "requirement": "Limits,power,FE,archive,Oracle andCloudSim",
+      "evidence": [
+        "results/completion-audit.json",
+        "results/oracle-parity.json",
+        "results/cloudsim-crosscheck.json"
+      ],
+      "status": "verified"
+    },
+    {
+      "requirement": "Sources single-file SDK<=1MB and no ALNS",
+      "evidence": [
+        "experiments/build-manifest.json",
+        "experiments/source-freeze.json",
+        "experiments/controller-freeze.json"
+      ],
+      "status": "verified; nine participants stdlib+SDK"
+    },
+    {
+      "requirement": "Indonesian clean handoff and journals",
+      "evidence": [
+        "README.md",
+        "METHODS.md",
+        "experiments/prior-handoff-preservation.json"
+      ],
+      "status": "reviewed report; final bundle/root verification pending"
+    }
+  ],
+  "remaining": [
+    "Seal and verify local handoff",
+    "Decide authorization for independent confirmation of positive L pilot; full goal remains active"
+  ]
+}

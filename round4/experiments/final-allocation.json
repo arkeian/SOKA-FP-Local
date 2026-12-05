@@ -1,0 +1,31 @@
+{
+  "created_epoch": 1796383966.9888563,
+  "assessment_methods": [
+    "r4_a",
+    "r4_f",
+    "r4_b",
+    "r4_c",
+    "r4_d",
+    "r4_e"
+  ],
+  "assessment_bases": 12,
+  "assessment_seeds": [
+    106001,
+    106002
+  ],
+  "public_methods": [
+    "r4_a",
+    "r4_f"
+  ],
+  "public_seeds": [
+    107001,
+    107002,
+    107003
+  ],
+  "causal_methods": [
+    "r4_a",
+    "r4_f"
+  ],
+  "causal_seed": 108001,
+  "outcomes_unseen": true
+}

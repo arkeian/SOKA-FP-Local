@@ -1,0 +1,21 @@
+{
+  "created_epoch": 1796394252.280428,
+  "candidate": "r4_l",
+  "history_length": 50,
+  "pilot_raw_sha256": "7e3f1e1d0a228f4cef0f2fcdbc2edf5a5a8b26aa012989d3a679a14499961f89",
+  "source_change": "none",
+  "nomination": "Positive fixed one-seed pilot; validate a single candidate with fresh12basesx2seeds against originalA and matchedF.",
+  "release_rule": "For both L/A and L/F:>=1%geometric fitness reduction,lower95%descriptive bootstrap>0,>6/12base wins,zero algorithm failures. Otherwise retainA. Public does not reselect or tune.",
+  "validation_runs": 72,
+  "public_runs": 36,
+  "all_outcomes_retained": true,
+  "limits": "Original per-instance SDK limits; same serial runner and first environment-valid policy.",
+  "observation_scope": "Same hooks; total observation cost depends on FE and schedules, not asserted equal across methods.",
+  "inherited_code": {
+    "round4/experiments/run.py": "a96676ecaf5c39d14b9b25e7436890488273e7eab2b4860720c67c83bc539e42",
+    "round4/experiments/harness.py": "3b610f9c8f829c796592da03ce12bd29ffb720661bed0eaa8f49f138a4394717",
+    "round4/experiments/analyze.py": "19ede1d09705f70cef2b351cf2939cc1baf3d5d0bbcab45d81706671d81437fe",
+    "round4/experiments/verify.py": "3c8a529292f795b5645ac48ede550f6509fc15e8c9f2c4965612013e730707a8"
+  },
+  "core_bundle_sha256": "789a622a7d87d03c4a4cb52c17dbe51abb40de75b1511f4cceb4d25cb8473a06"
+}

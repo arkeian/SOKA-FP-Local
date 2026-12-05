@@ -1,0 +1,1508 @@
+{
+  "created_epoch": 1796391677.8568997,
+  "roles": {
+    "training": {
+      "runs": 96,
+      "interaction": {
+        "bases": 12,
+        "paired_environments": 12,
+        "formula": "log(E)+log(F)-log(C)-log(D); positive percentage means better-than-multiplicative interaction",
+        "interaction_pct": -5.6604047842580885,
+        "low_pct": -16.323948048578334,
+        "high_pct": -0.1537800532392275,
+        "missing_or_failed_pairs": [],
+        "scope": "Workload-clustered exploratory interaction, not confirmatory synergy proof"
+      },
+      "methods": {
+        "r4_a": {
+          "feature_counts": {},
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 4,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_b": {
+          "feature_counts": {
+            "base": {
+              "generated": 189240,
+              "paid": 51717,
+              "improved": 1574
+            },
+            "queue": {
+              "generated": 63080,
+              "paid": 11363,
+              "improved": 198
+            },
+            "chain": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 4,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_c": {
+          "feature_counts": {
+            "base": {
+              "generated": 226224,
+              "paid": 56688,
+              "improved": 1879
+            },
+            "queue": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "chain": {
+              "generated": 25616,
+              "paid": 6272,
+              "improved": 35
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 63436,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 4,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_d": {
+          "feature_counts": {
+            "base": {
+              "generated": 244981,
+              "paid": 61248,
+              "improved": 1933
+            },
+            "queue": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "chain": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 227419,
+          "robust_truncated_batches": 1,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 4,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_e": {
+          "feature_counts": {
+            "base": {
+              "generated": 220240,
+              "paid": 54456,
+              "improved": 1834
+            },
+            "queue": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "chain": {
+              "generated": 24912,
+              "paid": 6832,
+              "improved": 34
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 230701,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 61589,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 4,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_f": {
+          "feature_counts": {
+            "base": {
+              "generated": 252875,
+              "paid": 63220,
+              "improved": 1730
+            },
+            "queue": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "chain": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 4,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_g": {
+          "feature_counts": {
+            "base": {
+              "generated": 189180,
+              "paid": 54953,
+              "improved": 1256
+            },
+            "queue": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "chain": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "critical": {
+              "generated": 63060,
+              "paid": 8099,
+              "improved": 103
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 4,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_x": {
+          "feature_counts": {
+            "base": {
+              "generated": 189000,
+              "paid": 53325,
+              "improved": 1576
+            },
+            "queue": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "chain": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 63000,
+              "paid": 9674,
+              "improved": 320
+            }
+          },
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 4,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        }
+      }
+    },
+    "selection": {
+      "runs": 84,
+      "interaction": {
+        "bases": 12,
+        "paired_environments": 12,
+        "formula": "log(E)+log(F)-log(C)-log(D); positive percentage means better-than-multiplicative interaction",
+        "interaction_pct": -0.6224377829814776,
+        "low_pct": -3.6049394843670286,
+        "high_pct": 1.682429690928312,
+        "missing_or_failed_pairs": [],
+        "scope": "Workload-clustered exploratory interaction, not confirmatory synergy proof"
+      },
+      "methods": {
+        "r4_a": {
+          "feature_counts": {},
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 4,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_b": {
+          "feature_counts": {
+            "base": {
+              "generated": 187056,
+              "paid": 53288,
+              "improved": 1514
+            },
+            "queue": {
+              "generated": 62352,
+              "paid": 9064,
+              "improved": 171
+            },
+            "chain": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 4,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_c": {
+          "feature_counts": {
+            "base": {
+              "generated": 220499,
+              "paid": 54918,
+              "improved": 1849
+            },
+            "queue": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "chain": {
+              "generated": 28488,
+              "paid": 7332,
+              "improved": 36
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 65512,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 4,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_d": {
+          "feature_counts": {
+            "base": {
+              "generated": 244304,
+              "paid": 61076,
+              "improved": 1629
+            },
+            "queue": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "chain": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 223053,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 4,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_e": {
+          "feature_counts": {
+            "base": {
+              "generated": 216616,
+              "paid": 55099,
+              "improved": 1725
+            },
+            "queue": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "chain": {
+              "generated": 26664,
+              "paid": 5721,
+              "improved": 27
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 225314,
+          "robust_truncated_batches": 1,
+          "chain_steps_attempted": 61155,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 4,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_f": {
+          "feature_counts": {
+            "base": {
+              "generated": 250048,
+              "paid": 62512,
+              "improved": 1750
+            },
+            "queue": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "chain": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 4,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_x": {
+          "feature_counts": {
+            "base": {
+              "generated": 187872,
+              "paid": 54430,
+              "improved": 1368
+            },
+            "queue": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "chain": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 62624,
+              "paid": 8193,
+              "improved": 328
+            }
+          },
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 4,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        }
+      }
+    },
+    "assessment": {
+      "runs": 144,
+      "interaction": {
+        "bases": 12,
+        "paired_environments": 24,
+        "formula": "log(E)+log(F)-log(C)-log(D); positive percentage means better-than-multiplicative interaction",
+        "interaction_pct": -0.1052466573094657,
+        "low_pct": -1.0488690629110264,
+        "high_pct": 1.0653088022304649,
+        "missing_or_failed_pairs": [],
+        "scope": "Workload-clustered exploratory interaction, not confirmatory synergy proof"
+      },
+      "methods": {
+        "r4_a": {
+          "feature_counts": {},
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 8,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_b": {
+          "feature_counts": {
+            "base": {
+              "generated": 373274,
+              "paid": 101880,
+              "improved": 3622
+            },
+            "queue": {
+              "generated": 124424,
+              "paid": 22546,
+              "improved": 527
+            },
+            "chain": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 8,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_c": {
+          "feature_counts": {
+            "base": {
+              "generated": 454336,
+              "paid": 113557,
+              "improved": 4611
+            },
+            "queue": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "chain": {
+              "generated": 42536,
+              "paid": 10663,
+              "improved": 66
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 106190,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 8,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_d": {
+          "feature_counts": {
+            "base": {
+              "generated": 485456,
+              "paid": 121364,
+              "improved": 4455
+            },
+            "queue": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "chain": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 450853,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 8,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_e": {
+          "feature_counts": {
+            "base": {
+              "generated": 442128,
+              "paid": 110873,
+              "improved": 4453
+            },
+            "queue": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "chain": {
+              "generated": 42680,
+              "paid": 10331,
+              "improved": 55
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 453070,
+          "robust_truncated_batches": 1,
+          "chain_steps_attempted": 106527,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 8,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_f": {
+          "feature_counts": {
+            "base": {
+              "generated": 496272,
+              "paid": 124068,
+              "improved": 4566
+            },
+            "queue": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "chain": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 8,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        }
+      },
+      "uncertainty_strata": {
+        "negative": {
+          "robust_without_chain": {
+            "method": "r4_d",
+            "control": "r4_f",
+            "workloads": 3,
+            "improvement_pct": -1.435555058075355,
+            "low_pct": -2.3007480379838796,
+            "high_pct": -0.14862003522690959,
+            "wins": 0,
+            "ties": 0,
+            "losses": 3,
+            "per_workload": [
+              {
+                "base_id": "r4-assessment-006",
+                "log_ratio": 0.0014850970495428155,
+                "improvement_pct": -0.14862003522690959,
+                "paired_runs": 2
+              },
+              {
+                "base_id": "r4-assessment-007",
+                "log_ratio": 0.018528559729352693,
+                "improvement_pct": -1.8701278586930714,
+                "paired_runs": 2
+              },
+              {
+                "base_id": "r4-assessment-008",
+                "log_ratio": 0.022746799142011442,
+                "improvement_pct": -2.3007480379838796,
+                "paired_runs": 2
+              }
+            ],
+            "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+          },
+          "robust_with_chain": {
+            "method": "r4_e",
+            "control": "r4_c",
+            "workloads": 3,
+            "improvement_pct": -1.4865263863685696,
+            "low_pct": -3.3348431864971717,
+            "high_pct": -0.14862003522690959,
+            "wins": 0,
+            "ties": 0,
+            "losses": 3,
+            "per_workload": [
+              {
+                "base_id": "r4-assessment-006",
+                "log_ratio": 0.0014850970495428155,
+                "improvement_pct": -0.14862003522690959,
+                "paired_runs": 2
+              },
+              {
+                "base_id": "r4-assessment-007",
+                "log_ratio": 0.009978044913399617,
+                "improvement_pct": -1.002799158871226,
+                "paired_runs": 2
+              },
+              {
+                "base_id": "r4-assessment-008",
+                "log_ratio": 0.03280443419847495,
+                "improvement_pct": -3.3348431864971717,
+                "paired_runs": 2
+              }
+            ],
+            "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+          },
+          "achieved_error_slopes": [
+            -0.2323605049357415,
+            -0.2513320852885555,
+            -0.2598424426621088
+          ],
+          "median_est_actual_ratios": [
+            1.4786670254252519,
+            1.5034498808906935,
+            1.5206560183693196
+          ],
+          "scope": "Three bases per error family; descriptive stratification, other design factors also vary."
+        },
+        "over_short": {
+          "robust_without_chain": {
+            "method": "r4_d",
+            "control": "r4_f",
+            "workloads": 3,
+            "improvement_pct": -1.1556314180525051,
+            "low_pct": -1.6360186951490219,
+            "high_pct": -0.41049940073940583,
+            "wins": 0,
+            "ties": 0,
+            "losses": 3,
+            "per_workload": [
+              {
+                "base_id": "r4-assessment-002",
+                "log_ratio": 0.016227801046829887,
+                "improvement_pct": -1.6360186951490219,
+                "paired_runs": 2
+              },
+              {
+                "base_id": "r4-assessment-003",
+                "log_ratio": 0.014145757465475518,
+                "improvement_pct": -1.424628213251511,
+                "paired_runs": 2
+              },
+              {
+                "base_id": "r4-assessment-010",
+                "log_ratio": 0.004096591506455418,
+                "improvement_pct": -0.41049940073940583,
+                "paired_runs": 2
+              }
+            ],
+            "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+          },
+          "robust_with_chain": {
+            "method": "r4_e",
+            "control": "r4_c",
+            "workloads": 3,
+            "improvement_pct": -1.4189355187016028,
+            "low_pct": -1.6360186951490219,
+            "high_pct": -1.096961828347176,
+            "wins": 0,
+            "ties": 0,
+            "losses": 3,
+            "per_workload": [
+              {
+                "base_id": "r4-assessment-002",
+                "log_ratio": 0.016227801046829887,
+                "improvement_pct": -1.6360186951490219,
+                "paired_runs": 2
+              },
+              {
+                "base_id": "r4-assessment-003",
+                "log_ratio": 0.015131196172296583,
+                "improvement_pct": -1.5246252300910923,
+                "paired_runs": 2
+              },
+              {
+                "base_id": "r4-assessment-010",
+                "log_ratio": 0.010909888432953336,
+                "improvement_pct": -1.096961828347176,
+                "paired_runs": 2
+              }
+            ],
+            "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+          },
+          "achieved_error_slopes": [
+            -0.3720322325583823,
+            -0.3542202854311298,
+            -0.3401791637996111
+          ],
+          "median_est_actual_ratios": [
+            1.9639838932878586,
+            1.9569817073459272,
+            1.7365619347156653
+          ],
+          "scope": "Three bases per error family; descriptive stratification, other design factors also vary."
+        },
+        "positive": {
+          "robust_without_chain": {
+            "method": "r4_d",
+            "control": "r4_f",
+            "workloads": 3,
+            "improvement_pct": 3.5921530763704745,
+            "low_pct": 1.1426890660754307,
+            "high_pct": 7.768925000995342,
+            "wins": 3,
+            "ties": 0,
+            "losses": 0,
+            "per_workload": [
+              {
+                "base_id": "r4-assessment-001",
+                "log_ratio": -0.08087307317568218,
+                "improvement_pct": 7.768925000995342,
+                "paired_runs": 2
+              },
+              {
+                "base_id": "r4-assessment-005",
+                "log_ratio": -0.017382011780740364,
+                "improvement_pct": 1.7231816107361242,
+                "paired_runs": 2
+              },
+              {
+                "base_id": "r4-assessment-009",
+                "log_ratio": -0.011492679228521546,
+                "improvement_pct": 1.1426890660754307,
+                "paired_runs": 2
+              }
+            ],
+            "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+          },
+          "robust_with_chain": {
+            "method": "r4_e",
+            "control": "r4_c",
+            "workloads": 3,
+            "improvement_pct": 4.40554528211946,
+            "low_pct": -1.1962577730145973,
+            "high_pct": 12.435216999209885,
+            "wins": 2,
+            "ties": 0,
+            "losses": 1,
+            "per_workload": [
+              {
+                "base_id": "r4-assessment-001",
+                "log_ratio": -0.1327912894165929,
+                "improvement_pct": 12.435216999209885,
+                "paired_runs": 2
+              },
+              {
+                "base_id": "r4-assessment-005",
+                "log_ratio": 0.011891591654027476,
+                "improvement_pct": -1.1962577730145973,
+                "paired_runs": 2
+              },
+              {
+                "base_id": "r4-assessment-009",
+                "log_ratio": -0.014266420205986508,
+                "improvement_pct": 1.4165137054644283,
+                "paired_runs": 2
+              }
+            ],
+            "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+          },
+          "achieved_error_slopes": [
+            0.32582308974113205,
+            0.3345097657345028,
+            0.3581521581539852
+          ],
+          "median_est_actual_ratios": [
+            2.0548903434105803,
+            2.0482093823722782,
+            1.3889990636834286
+          ],
+          "scope": "Three bases per error family; descriptive stratification, other design factors also vary."
+        },
+        "under": {
+          "robust_without_chain": {
+            "method": "r4_d",
+            "control": "r4_f",
+            "workloads": 3,
+            "improvement_pct": 0.934621949094061,
+            "low_pct": -1.503832305953079,
+            "high_pct": 5.585442592062451,
+            "wins": 1,
+            "ties": 0,
+            "losses": 2,
+            "per_workload": [
+              {
+                "base_id": "r4-assessment-000",
+                "log_ratio": 0.014378038029889465,
+                "improvement_pct": -1.448189919495646,
+                "paired_runs": 2
+              },
+              {
+                "base_id": "r4-assessment-004",
+                "log_ratio": -0.05747491489590303,
+                "improvement_pct": 5.585442592062451,
+                "paired_runs": 2
+              },
+              {
+                "base_id": "r4-assessment-011",
+                "log_ratio": 0.01492636848988139,
+                "improvement_pct": -1.503832305953079,
+                "paired_runs": 2
+              }
+            ],
+            "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+          },
+          "robust_with_chain": {
+            "method": "r4_e",
+            "control": "r4_c",
+            "workloads": 3,
+            "improvement_pct": -0.01883333841685708,
+            "low_pct": -2.8960868075924573,
+            "high_pct": 3.6091255535935063,
+            "wins": 1,
+            "ties": 0,
+            "losses": 2,
+            "per_workload": [
+              {
+                "base_id": "r4-assessment-000",
+                "log_ratio": 0.008774172178410209,
+                "improvement_pct": -0.8812778056050519,
+                "paired_runs": 2
+              },
+              {
+                "base_id": "r4-assessment-004",
+                "log_ratio": -0.03675865227147543,
+                "improvement_pct": 3.6091255535935063,
+                "paired_runs": 2
+              },
+              {
+                "base_id": "r4-assessment-011",
+                "log_ratio": 0.028549427048054545,
+                "improvement_pct": -2.8960868075924573,
+                "paired_runs": 2
+              }
+            ],
+            "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+          },
+          "achieved_error_slopes": [
+            0.009212302535882946,
+            0.004800111388351589,
+            0.0005865366730984158
+          ],
+          "median_est_actual_ratios": [
+            0.7240653205222556,
+            0.6670666625312617,
+            0.7140248385939741
+          ],
+          "scope": "Three bases per error family; descriptive stratification, other design factors also vary."
+        }
+      }
+    },
+    "public": {
+      "runs": 36,
+      "interaction": {
+        "bases": 0,
+        "missing_or_failed_pairs": [
+          [
+            "P-G-N",
+            "soka-kit/instances/P-G-N.json",
+            107001
+          ],
+          [
+            "P-G-N",
+            "soka-kit/instances/P-G-N.json",
+            107002
+          ],
+          [
+            "P-G-N",
+            "soka-kit/instances/P-G-N.json",
+            107003
+          ],
+          [
+            "P-G-T",
+            "soka-kit/instances/P-G-T.json",
+            107001
+          ],
+          [
+            "P-G-T",
+            "soka-kit/instances/P-G-T.json",
+            107002
+          ],
+          [
+            "P-G-T",
+            "soka-kit/instances/P-G-T.json",
+            107003
+          ],
+          [
+            "P-R-N",
+            "soka-kit/instances/P-R-N.json",
+            107001
+          ],
+          [
+            "P-R-N",
+            "soka-kit/instances/P-R-N.json",
+            107002
+          ],
+          [
+            "P-R-N",
+            "soka-kit/instances/P-R-N.json",
+            107003
+          ],
+          [
+            "P-R-T",
+            "soka-kit/instances/P-R-T.json",
+            107001
+          ],
+          [
+            "P-R-T",
+            "soka-kit/instances/P-R-T.json",
+            107002
+          ],
+          [
+            "P-R-T",
+            "soka-kit/instances/P-R-T.json",
+            107003
+          ],
+          [
+            "P-S-N",
+            "soka-kit/instances/P-S-N.json",
+            107001
+          ],
+          [
+            "P-S-N",
+            "soka-kit/instances/P-S-N.json",
+            107002
+          ],
+          [
+            "P-S-N",
+            "soka-kit/instances/P-S-N.json",
+            107003
+          ],
+          [
+            "P-S-T",
+            "soka-kit/instances/P-S-T.json",
+            107001
+          ],
+          [
+            "P-S-T",
+            "soka-kit/instances/P-S-T.json",
+            107002
+          ],
+          [
+            "P-S-T",
+            "soka-kit/instances/P-S-T.json",
+            107003
+          ]
+        ]
+      },
+      "methods": {
+        "r4_a": {
+          "feature_counts": {},
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 9,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_f": {
+          "feature_counts": {
+            "base": {
+              "generated": 380501,
+              "paid": 95128,
+              "improved": 2753
+            },
+            "queue": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "chain": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 9,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        }
+      }
+    },
+    "causal": {
+      "runs": 12,
+      "interaction": {
+        "bases": 0,
+        "missing_or_failed_pairs": [
+          [
+            "r4-assessment-000",
+            "round4/fixtures/causal/r4-assessment-000-causal-+0.00.json",
+            108001
+          ],
+          [
+            "r4-assessment-000",
+            "round4/fixtures/causal/r4-assessment-000-causal-+0.35.json",
+            108001
+          ],
+          [
+            "r4-assessment-000",
+            "round4/fixtures/causal/r4-assessment-000-causal--0.35.json",
+            108001
+          ],
+          [
+            "r4-assessment-005",
+            "round4/fixtures/causal/r4-assessment-005-causal-+0.00.json",
+            108001
+          ],
+          [
+            "r4-assessment-005",
+            "round4/fixtures/causal/r4-assessment-005-causal-+0.35.json",
+            108001
+          ],
+          [
+            "r4-assessment-005",
+            "round4/fixtures/causal/r4-assessment-005-causal--0.35.json",
+            108001
+          ]
+        ]
+      },
+      "methods": {
+        "r4_a": {
+          "feature_counts": {},
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 3,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_f": {
+          "feature_counts": {
+            "base": {
+              "generated": 164848,
+              "paid": 41212,
+              "improved": 1914
+            },
+            "queue": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "chain": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 3,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        }
+      }
+    },
+    "controller": {
+      "runs": 36,
+      "interaction": {
+        "bases": 0,
+        "missing_or_failed_pairs": [
+          [
+            "r4-controller-000",
+            "round4/fixtures/controller/r4-controller-000.json",
+            110001
+          ],
+          [
+            "r4-controller-001",
+            "round4/fixtures/controller/r4-controller-001.json",
+            110001
+          ],
+          [
+            "r4-controller-002",
+            "round4/fixtures/controller/r4-controller-002.json",
+            110001
+          ],
+          [
+            "r4-controller-003",
+            "round4/fixtures/controller/r4-controller-003.json",
+            110001
+          ],
+          [
+            "r4-controller-004",
+            "round4/fixtures/controller/r4-controller-004.json",
+            110001
+          ],
+          [
+            "r4-controller-005",
+            "round4/fixtures/controller/r4-controller-005.json",
+            110001
+          ],
+          [
+            "r4-controller-006",
+            "round4/fixtures/controller/r4-controller-006.json",
+            110001
+          ],
+          [
+            "r4-controller-007",
+            "round4/fixtures/controller/r4-controller-007.json",
+            110001
+          ],
+          [
+            "r4-controller-008",
+            "round4/fixtures/controller/r4-controller-008.json",
+            110001
+          ],
+          [
+            "r4-controller-009",
+            "round4/fixtures/controller/r4-controller-009.json",
+            110001
+          ],
+          [
+            "r4-controller-010",
+            "round4/fixtures/controller/r4-controller-010.json",
+            110001
+          ],
+          [
+            "r4-controller-011",
+            "round4/fixtures/controller/r4-controller-011.json",
+            110001
+          ]
+        ]
+      },
+      "methods": {
+        "r4_a": {
+          "feature_counts": {},
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 4,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_f": {
+          "feature_counts": {
+            "base": {
+              "generated": 250144,
+              "paid": 62536,
+              "improved": 1914
+            },
+            "queue": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "chain": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "critical": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            },
+            "exchange": {
+              "generated": 0,
+              "paid": 0,
+              "improved": 0
+            }
+          },
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 0,
+          "accepted_worse": 0,
+          "accepted_neutral": 0,
+          "wall_limited_partial_FE": 4,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        },
+        "r4_l": {
+          "feature_counts": {},
+          "robust_scored": 0,
+          "robust_truncated_batches": 0,
+          "chain_steps_attempted": 0,
+          "accepted_better": 2845,
+          "accepted_worse": 817,
+          "accepted_neutral": 11102,
+          "wall_limited_partial_FE": 4,
+          "unpaid_returns": 0,
+          "non_first_rounded_best": 0,
+          "duplicate_paid": 0,
+          "invalid_paid": 0
+        }
+      }
+    }
+  }
+}

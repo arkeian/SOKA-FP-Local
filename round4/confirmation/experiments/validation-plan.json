@@ -1,0 +1,585 @@
+{
+  "role": "validation",
+  "created_epoch": 1796394252.2725592,
+  "jobs": [
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-000.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "037f3c1b8faf76b5afb45cfba5126b37a14c33e209f44651c8f0640342712e70"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-000.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "037f3c1b8faf76b5afb45cfba5126b37a14c33e209f44651c8f0640342712e70"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-000.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "037f3c1b8faf76b5afb45cfba5126b37a14c33e209f44651c8f0640342712e70"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-000.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "037f3c1b8faf76b5afb45cfba5126b37a14c33e209f44651c8f0640342712e70"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-000.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "037f3c1b8faf76b5afb45cfba5126b37a14c33e209f44651c8f0640342712e70"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-000.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "037f3c1b8faf76b5afb45cfba5126b37a14c33e209f44651c8f0640342712e70"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-001.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "20bfb4e8e22349a04acd36f19e64ee340eb54241c09f933f8da2b6eee3b00bb6"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-001.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "20bfb4e8e22349a04acd36f19e64ee340eb54241c09f933f8da2b6eee3b00bb6"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-001.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "20bfb4e8e22349a04acd36f19e64ee340eb54241c09f933f8da2b6eee3b00bb6"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-001.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "20bfb4e8e22349a04acd36f19e64ee340eb54241c09f933f8da2b6eee3b00bb6"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-001.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "20bfb4e8e22349a04acd36f19e64ee340eb54241c09f933f8da2b6eee3b00bb6"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-001.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "20bfb4e8e22349a04acd36f19e64ee340eb54241c09f933f8da2b6eee3b00bb6"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-002.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "796f86476b267a61a80f276891635dc74c81e1c1e0fb81e88a3aceb5cde728df"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-002.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "796f86476b267a61a80f276891635dc74c81e1c1e0fb81e88a3aceb5cde728df"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-002.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "796f86476b267a61a80f276891635dc74c81e1c1e0fb81e88a3aceb5cde728df"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-002.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "796f86476b267a61a80f276891635dc74c81e1c1e0fb81e88a3aceb5cde728df"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-002.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "796f86476b267a61a80f276891635dc74c81e1c1e0fb81e88a3aceb5cde728df"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-002.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "796f86476b267a61a80f276891635dc74c81e1c1e0fb81e88a3aceb5cde728df"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-003.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "72380b43c31cfa1f51ce4251953aa9dd011b3f7d84b56afbc5f97d26ef0cf20e"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-003.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "72380b43c31cfa1f51ce4251953aa9dd011b3f7d84b56afbc5f97d26ef0cf20e"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-003.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "72380b43c31cfa1f51ce4251953aa9dd011b3f7d84b56afbc5f97d26ef0cf20e"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-003.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "72380b43c31cfa1f51ce4251953aa9dd011b3f7d84b56afbc5f97d26ef0cf20e"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-003.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "72380b43c31cfa1f51ce4251953aa9dd011b3f7d84b56afbc5f97d26ef0cf20e"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-003.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "72380b43c31cfa1f51ce4251953aa9dd011b3f7d84b56afbc5f97d26ef0cf20e"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-004.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "83a7d8719dda65af7780130c893ae588ef2f1a66392b08641f4fd974af2dc3f6"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-004.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "83a7d8719dda65af7780130c893ae588ef2f1a66392b08641f4fd974af2dc3f6"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-004.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "83a7d8719dda65af7780130c893ae588ef2f1a66392b08641f4fd974af2dc3f6"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-004.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "83a7d8719dda65af7780130c893ae588ef2f1a66392b08641f4fd974af2dc3f6"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-004.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "83a7d8719dda65af7780130c893ae588ef2f1a66392b08641f4fd974af2dc3f6"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-004.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "83a7d8719dda65af7780130c893ae588ef2f1a66392b08641f4fd974af2dc3f6"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-005.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "db2918d857e8a0ef76292d653980b83b0d358d8f42baa75cb50aa31b93a3f42f"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-005.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "db2918d857e8a0ef76292d653980b83b0d358d8f42baa75cb50aa31b93a3f42f"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-005.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "db2918d857e8a0ef76292d653980b83b0d358d8f42baa75cb50aa31b93a3f42f"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-005.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "db2918d857e8a0ef76292d653980b83b0d358d8f42baa75cb50aa31b93a3f42f"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-005.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "db2918d857e8a0ef76292d653980b83b0d358d8f42baa75cb50aa31b93a3f42f"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-005.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "db2918d857e8a0ef76292d653980b83b0d358d8f42baa75cb50aa31b93a3f42f"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-006.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "1ab20fc0554469b0cc15c70016a63b54d35552bfcaeb3ba5469007f42cd9bce0"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-006.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "1ab20fc0554469b0cc15c70016a63b54d35552bfcaeb3ba5469007f42cd9bce0"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-006.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "1ab20fc0554469b0cc15c70016a63b54d35552bfcaeb3ba5469007f42cd9bce0"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-006.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "1ab20fc0554469b0cc15c70016a63b54d35552bfcaeb3ba5469007f42cd9bce0"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-006.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "1ab20fc0554469b0cc15c70016a63b54d35552bfcaeb3ba5469007f42cd9bce0"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-006.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "1ab20fc0554469b0cc15c70016a63b54d35552bfcaeb3ba5469007f42cd9bce0"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-007.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "3bf07ff91c4f6908b2c00d8e744909e4f20841f69ddfa56bb85f23f331fbe78d"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-007.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "3bf07ff91c4f6908b2c00d8e744909e4f20841f69ddfa56bb85f23f331fbe78d"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-007.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "3bf07ff91c4f6908b2c00d8e744909e4f20841f69ddfa56bb85f23f331fbe78d"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-007.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "3bf07ff91c4f6908b2c00d8e744909e4f20841f69ddfa56bb85f23f331fbe78d"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-007.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "3bf07ff91c4f6908b2c00d8e744909e4f20841f69ddfa56bb85f23f331fbe78d"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-007.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "3bf07ff91c4f6908b2c00d8e744909e4f20841f69ddfa56bb85f23f331fbe78d"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-008.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "d8a733279a820bfdc9f9c606dd6cc6b3ae88ba66ff6d5e2de1bfa201a27e203e"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-008.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "d8a733279a820bfdc9f9c606dd6cc6b3ae88ba66ff6d5e2de1bfa201a27e203e"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-008.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "d8a733279a820bfdc9f9c606dd6cc6b3ae88ba66ff6d5e2de1bfa201a27e203e"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-008.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "d8a733279a820bfdc9f9c606dd6cc6b3ae88ba66ff6d5e2de1bfa201a27e203e"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-008.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "d8a733279a820bfdc9f9c606dd6cc6b3ae88ba66ff6d5e2de1bfa201a27e203e"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-008.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "d8a733279a820bfdc9f9c606dd6cc6b3ae88ba66ff6d5e2de1bfa201a27e203e"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-009.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "8d372b161d18cc44711181b9c3c87ce48523dec5cf4879d1a9bfa9fc12b64c4a"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-009.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "8d372b161d18cc44711181b9c3c87ce48523dec5cf4879d1a9bfa9fc12b64c4a"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-009.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "8d372b161d18cc44711181b9c3c87ce48523dec5cf4879d1a9bfa9fc12b64c4a"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-009.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "8d372b161d18cc44711181b9c3c87ce48523dec5cf4879d1a9bfa9fc12b64c4a"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-009.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "8d372b161d18cc44711181b9c3c87ce48523dec5cf4879d1a9bfa9fc12b64c4a"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-009.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "8d372b161d18cc44711181b9c3c87ce48523dec5cf4879d1a9bfa9fc12b64c4a"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-010.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "8db98d4369b527f19ce95c08ea32aac98ced95b6a8d23806ac6042f9119412e7"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-010.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "8db98d4369b527f19ce95c08ea32aac98ced95b6a8d23806ac6042f9119412e7"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-010.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "8db98d4369b527f19ce95c08ea32aac98ced95b6a8d23806ac6042f9119412e7"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-010.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "8db98d4369b527f19ce95c08ea32aac98ced95b6a8d23806ac6042f9119412e7"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-010.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "8db98d4369b527f19ce95c08ea32aac98ced95b6a8d23806ac6042f9119412e7"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-010.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "8db98d4369b527f19ce95c08ea32aac98ced95b6a8d23806ac6042f9119412e7"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-011.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "2feeda8de6fcf646909267e099391943e4dfbcf08ebec48f6a98e2dcfd8f5132"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-011.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "2feeda8de6fcf646909267e099391943e4dfbcf08ebec48f6a98e2dcfd8f5132"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-011.json",
+      "seed": 111001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "2feeda8de6fcf646909267e099391943e4dfbcf08ebec48f6a98e2dcfd8f5132"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-011.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "2feeda8de6fcf646909267e099391943e4dfbcf08ebec48f6a98e2dcfd8f5132"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-011.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "2feeda8de6fcf646909267e099391943e4dfbcf08ebec48f6a98e2dcfd8f5132"
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-011.json",
+      "seed": 111002,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "2feeda8de6fcf646909267e099391943e4dfbcf08ebec48f6a98e2dcfd8f5132"
+    }
+  ],
+  "runner_sha256": "0af7f73a79039d4425daa663cf774e9e1a73222d667892d77ee54a57239f707b",
+  "harness_adapter_sha256": "3b610f9c8f829c796592da03ce12bd29ffb720661bed0eaa8f49f138a4394717",
+  "rule": "First environmentally valid attempt per job is retained, regardless of fitness/status. Invalid environmental attempts retained separately. Original limits."
+}

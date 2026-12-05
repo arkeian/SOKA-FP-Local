@@ -1,0 +1,394 @@
+{
+  "role": "controller",
+  "runs": 36,
+  "methods": [
+    {
+      "method": "r4_a",
+      "runs": 12,
+      "failures": 0,
+      "mean_FE_fraction": 0.8390722222222222,
+      "mean_wall_s": 31.955750000000002,
+      "mean_child_CPU_s": 5.312887,
+      "peak_RSS_kib": 37624,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 972.2899558501182
+    },
+    {
+      "method": "r4_f",
+      "runs": 12,
+      "failures": 0,
+      "mean_FE_fraction": 0.8421444444444445,
+      "mean_wall_s": 31.707166666666666,
+      "mean_child_CPU_s": 4.88251425,
+      "peak_RSS_kib": 38392,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 1068.1655119252
+    },
+    {
+      "method": "r4_l",
+      "runs": 12,
+      "failures": 0,
+      "mean_FE_fraction": 0.8430444444444445,
+      "mean_wall_s": 31.706333333333333,
+      "mean_child_CPU_s": 4.942666833333333,
+      "peak_RSS_kib": 38668,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 1057.863465812535
+    }
+  ],
+  "comparisons": [
+    {
+      "method": "r4_a",
+      "control": "r4_f",
+      "workloads": 12,
+      "improvement_pct": 0.0,
+      "low_pct": 0.0,
+      "high_pct": 0.0,
+      "wins": 0,
+      "ties": 12,
+      "losses": 0,
+      "per_workload": [
+        {
+          "base_id": "r4-controller-000",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-001",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-002",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-003",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-004",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-005",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-006",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-007",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-008",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-009",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-010",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-011",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_f",
+      "control": "r4_a",
+      "workloads": 12,
+      "improvement_pct": 0.0,
+      "low_pct": 0.0,
+      "high_pct": 0.0,
+      "wins": 0,
+      "ties": 12,
+      "losses": 0,
+      "per_workload": [
+        {
+          "base_id": "r4-controller-000",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-001",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-002",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-003",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-004",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-005",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-006",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-007",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-008",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-009",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-010",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-011",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_l",
+      "control": "r4_a",
+      "workloads": 12,
+      "improvement_pct": 3.0613102747715004,
+      "low_pct": 0.2516673082148155,
+      "high_pct": 6.459695852547759,
+      "wins": 7,
+      "ties": 0,
+      "losses": 5,
+      "per_workload": [
+        {
+          "base_id": "r4-controller-000",
+          "log_ratio": 0.0016221980485897308,
+          "improvement_pct": -0.1623514523608982,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-001",
+          "log_ratio": -0.0696250478983014,
+          "improvement_pct": 6.725651152128076,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-002",
+          "log_ratio": 0.005813132118546908,
+          "improvement_pct": -0.5830061158746069,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-003",
+          "log_ratio": -0.18487828505843615,
+          "improvement_pct": 16.87945521820736,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-004",
+          "log_ratio": -0.060627813481044276,
+          "improvement_pct": 5.882653332660337,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-005",
+          "log_ratio": -0.0030703935114870513,
+          "improvement_pct": 0.30656846738903454,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-006",
+          "log_ratio": -0.0858792336745987,
+          "improvement_pct": 8.229494760473678,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-007",
+          "log_ratio": -0.003385253905493125,
+          "improvement_pct": 0.3379530393825769,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-008",
+          "log_ratio": -0.00870583127897653,
+          "improvement_pct": 0.8668045262248403,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-009",
+          "log_ratio": 0.002612421739372521,
+          "improvement_pct": -0.26158370865061453,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-010",
+          "log_ratio": 0.03147177472799832,
+          "improvement_pct": -3.1972247487189964,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-011",
+          "log_ratio": 0.0015546680517808703,
+          "improvement_pct": -0.1555877174670206,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_l",
+      "control": "r4_f",
+      "workloads": 12,
+      "improvement_pct": 3.0613102747715004,
+      "low_pct": 0.2516673082148155,
+      "high_pct": 6.459695852547759,
+      "wins": 7,
+      "ties": 0,
+      "losses": 5,
+      "per_workload": [
+        {
+          "base_id": "r4-controller-000",
+          "log_ratio": 0.0016221980485897308,
+          "improvement_pct": -0.1623514523608982,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-001",
+          "log_ratio": -0.0696250478983014,
+          "improvement_pct": 6.725651152128076,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-002",
+          "log_ratio": 0.005813132118546908,
+          "improvement_pct": -0.5830061158746069,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-003",
+          "log_ratio": -0.18487828505843615,
+          "improvement_pct": 16.87945521820736,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-004",
+          "log_ratio": -0.060627813481044276,
+          "improvement_pct": 5.882653332660337,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-005",
+          "log_ratio": -0.0030703935114870513,
+          "improvement_pct": 0.30656846738903454,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-006",
+          "log_ratio": -0.0858792336745987,
+          "improvement_pct": 8.229494760473678,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-007",
+          "log_ratio": -0.003385253905493125,
+          "improvement_pct": 0.3379530393825769,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-008",
+          "log_ratio": -0.00870583127897653,
+          "improvement_pct": 0.8668045262248403,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-009",
+          "log_ratio": 0.002612421739372521,
+          "improvement_pct": -0.26158370865061453,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-010",
+          "log_ratio": 0.03147177472799832,
+          "improvement_pct": -3.1972247487189964,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-011",
+          "log_ratio": 0.0015546680517808703,
+          "improvement_pct": -0.1555877174670206,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    }
+  ]
+}

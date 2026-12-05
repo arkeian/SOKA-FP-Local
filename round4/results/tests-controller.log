@@ -1,0 +1,8 @@
+test_small_budgets_and_neutral_acceptance (test_controller.Controller.test_small_budgets_and_neutral_acceptance) ... ok
+test_time_guard_keeps_paid_archive (test_controller.Controller.test_time_guard_keeps_paid_archive) ... ok
+test_worse_acceptance_and_archive (test_controller.Controller.test_worse_acceptance_and_archive) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.973s
+
+OK

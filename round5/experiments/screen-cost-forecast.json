@@ -1,0 +1,24 @@
+{
+  "epoch": 1796401814.4963017,
+  "pilot_costs": [
+    {
+      "method": "A",
+      "wall_s": 0.06,
+      "child_cpu_s": 0.04657,
+      "peak_rss_kib": 21084
+    },
+    {
+      "method": "dsb",
+      "wall_s": 0.121,
+      "child_cpu_s": 0.107334,
+      "peak_rss_kib": 36336
+    }
+  ],
+  "screen_jobs": 108,
+  "screen_worst_minutes": 12.6,
+  "max_original_probes": 10,
+  "probe_worst_minutes": 9.333333333333334,
+  "total_stage_A_worst_minutes": 21.933333333333334,
+  "within_25min": true,
+  "allocation_change": "none; measured startup and worst-case limits fit"
+}

@@ -1,0 +1,136 @@
+{
+  "role": "public",
+  "runs": 36,
+  "methods": [
+    {
+      "method": "r4_a",
+      "runs": 18,
+      "failures": 0,
+      "mean_FE_fraction": 0.8257175925925926,
+      "mean_wall_s": 28.859277777777777,
+      "mean_child_CPU_s": 4.566344,
+      "peak_RSS_kib": 45692,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 1146.796357582054
+    },
+    {
+      "method": "r4_f",
+      "runs": 18,
+      "failures": 0,
+      "mean_FE_fraction": 0.829587962962963,
+      "mean_wall_s": 28.782444444444444,
+      "mean_child_CPU_s": 4.236645222222222,
+      "peak_RSS_kib": 45692,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 1248.3671894798733
+    }
+  ],
+  "comparisons": [
+    {
+      "method": "r4_a",
+      "control": "r4_f",
+      "workloads": 6,
+      "improvement_pct": -0.0023487148828049698,
+      "low_pct": -0.007046310143565826,
+      "high_pct": 0.0,
+      "wins": 0,
+      "ties": 5,
+      "losses": 1,
+      "per_workload": [
+        {
+          "base_id": "P-G-N",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 3
+        },
+        {
+          "base_id": "P-G-T",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 3
+        },
+        {
+          "base_id": "P-R-N",
+          "log_ratio": 0.0001409212380559171,
+          "improvement_pct": -0.014093116792013305,
+          "paired_runs": 3
+        },
+        {
+          "base_id": "P-R-T",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 3
+        },
+        {
+          "base_id": "P-S-N",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 3
+        },
+        {
+          "base_id": "P-S-T",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 3
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_f",
+      "control": "r4_a",
+      "workloads": 6,
+      "improvement_pct": 0.002348659719486612,
+      "low_pct": 0.0,
+      "high_pct": 0.007045813673678403,
+      "wins": 1,
+      "ties": 5,
+      "losses": 0,
+      "per_workload": [
+        {
+          "base_id": "P-G-N",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 3
+        },
+        {
+          "base_id": "P-G-T",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 3
+        },
+        {
+          "base_id": "P-R-N",
+          "log_ratio": -0.00014092123805587933,
+          "improvement_pct": 0.014091130912463612,
+          "paired_runs": 3
+        },
+        {
+          "base_id": "P-R-T",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 3
+        },
+        {
+          "base_id": "P-S-N",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 3
+        },
+        {
+          "base_id": "P-S-T",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 3
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    }
+  ]
+}

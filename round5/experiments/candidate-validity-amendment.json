@@ -1,0 +1,26 @@
+{
+  "epoch": 1796403390.2788317,
+  "survivors": [
+    "tesb",
+    "simcim",
+    "dsb"
+  ],
+  "matched_classical": "random",
+  "excluded": "sqa",
+  "sampling_audit": "results/sqa-sampling-audit.json",
+  "original_survivors": [
+    "tesb",
+    "simcim",
+    "sqa"
+  ],
+  "reason": "Mathematical kernel validity exclusion; no outcome-based deletion. Completed SQA retained as diagnostics. dSB was the next eligible original-screen method and replaces SQA after original-limit probes.",
+  "completed_selection_before_stop": 34,
+  "completed_SQA_retained": 6,
+  "cancelled_SQA": 18,
+  "new_dSB_jobs": 24,
+  "source_parameters_changed": false,
+  "screen_rank_dsb": 4,
+  "valid_method_rank_dsb": 3,
+  "status": "dSB advancement conditional on two original-limit probes",
+  "remaining_workload_paths_and_seeds_unchanged": true
+}

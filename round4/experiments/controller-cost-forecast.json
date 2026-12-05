@@ -1,0 +1,12 @@
+{
+  "created_epoch": 1796384278.7114956,
+  "elapsed_minutes": 120.44519154628118,
+  "pending_main_runs": 175,
+  "pending_main_plus_four_CLI_seconds": 7073.2465,
+  "controller_runs": 36,
+  "controller_seconds": 1510.7386,
+  "prequality_test_allowance_seconds": 60,
+  "estimated_timed_finish_elapsed_minutes": 264.5116098796145,
+  "packaging_reserve_minutes": 30,
+  "basis": "Original15%observed-max/cap90%wall for A/F and remaining main; L90%officialwall+1.5s. Remaining identities counted before pilot. Estimate, not bound."
+}

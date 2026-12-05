@@ -1,0 +1,12 @@
+{
+  "epoch": 1796401518.8789344,
+  "sources": {
+    "solvers/dsb.py": "61d82a5840cfb0a792470deb0210b6ef6604e55ae71bd7eda44264558e580d7c",
+    "solvers/tesb.py": "7873e5ab7b5f1c46b1cd220f70c634d124116fbe292cb0cee1381831b595126e",
+    "solvers/simcim.py": "e49b342cc473b0d3e67d623dfa40b58abf38cbdd561d7cb2770f035d057e351b",
+    "solvers/sqa.py": "3c89e9354f2169fb9001abc5697c92c7deae30daa2eb88e9311e943787f4a483",
+    "solvers/sa.py": "b31725ebcc84767030b214d7f8595532145014f02b4655a4684cd487febd3429",
+    "solvers/tabu.py": "77654aea1f2f5b8b05d2e8013aae39eea0c7d408da7c49f71307978518900295",
+    "solvers/random.py": "ca123ec045060f787e394bbb1b51ce7ed27289cb32725e3f1b1e4003106bde17"
+  }
+}

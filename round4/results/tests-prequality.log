@@ -1,0 +1,12 @@
+test_all_new_moves_preserve_tasks_RAM_and_nominal (test_qsns.Contracts.test_all_new_moves_preserve_tasks_RAM_and_nominal) ... ok
+test_budget_archive_and_feature_activation (test_qsns.Contracts.test_budget_archive_and_feature_activation) ... ok
+test_chain_shared_paid_prefix_before_stagnation (test_qsns.Contracts.test_chain_shared_paid_prefix_before_stagnation) ... ok
+test_engine_exact_stats_and_paid_prefix (test_qsns.Contracts.test_engine_exact_stats_and_paid_prefix) ... ok
+test_guard_returns_paid_archive (test_qsns.Contracts.test_guard_returns_paid_archive) ... ok
+test_queue_moves_only_change_order (test_qsns.Contracts.test_queue_moves_only_change_order) ... ok
+test_robust_model_scores_match_independent_SDK (test_qsns.Contracts.test_robust_model_scores_match_independent_SDK) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 9.329s
+
+OK

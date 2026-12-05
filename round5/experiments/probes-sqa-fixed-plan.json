@@ -1,0 +1,73 @@
+{
+  "role": "probes-sqa-fixed",
+  "created_epoch": 1796403704.6642618,
+  "jobs": [
+    {
+      "method": "sqa_fixed",
+      "path": "round5/fixtures/probes/r5-probes-000.json",
+      "seed": 511001,
+      "solver_path": "round5/solvers/sqa_fixed.py",
+      "solver_sha256": "b473fa46bed2044391958ecb8ebbd558c021731796627ce3cc747b41327a661d",
+      "data_sha256": "35bda44c8bd5ff4a967c3bb5139a7a30a8fb29160b6dbce462bbd6f7f27ba004"
+    },
+    {
+      "method": "A",
+      "path": "round5/fixtures/probes/r5-probes-000.json",
+      "seed": 511001,
+      "solver_path": "round5/control/solver.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "35bda44c8bd5ff4a967c3bb5139a7a30a8fb29160b6dbce462bbd6f7f27ba004"
+    },
+    {
+      "method": "dsb",
+      "path": "round5/fixtures/probes/r5-probes-000.json",
+      "seed": 511001,
+      "solver_path": "round5/solvers/dsb.py",
+      "solver_sha256": "61d82a5840cfb0a792470deb0210b6ef6604e55ae71bd7eda44264558e580d7c",
+      "data_sha256": "35bda44c8bd5ff4a967c3bb5139a7a30a8fb29160b6dbce462bbd6f7f27ba004"
+    },
+    {
+      "method": "F",
+      "path": "round5/fixtures/probes/r5-probes-000.json",
+      "seed": 511001,
+      "solver_path": "round5/control/fallback_solver.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "35bda44c8bd5ff4a967c3bb5139a7a30a8fb29160b6dbce462bbd6f7f27ba004"
+    },
+    {
+      "method": "F",
+      "path": "round5/fixtures/probes/r5-probes-001.json",
+      "seed": 511001,
+      "solver_path": "round5/control/fallback_solver.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "572071abb3dd90482097a389e98fa3b8421b6aba9a18a39792c5f68bde00f929"
+    },
+    {
+      "method": "A",
+      "path": "round5/fixtures/probes/r5-probes-001.json",
+      "seed": 511001,
+      "solver_path": "round5/control/solver.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "572071abb3dd90482097a389e98fa3b8421b6aba9a18a39792c5f68bde00f929"
+    },
+    {
+      "method": "sqa_fixed",
+      "path": "round5/fixtures/probes/r5-probes-001.json",
+      "seed": 511001,
+      "solver_path": "round5/solvers/sqa_fixed.py",
+      "solver_sha256": "b473fa46bed2044391958ecb8ebbd558c021731796627ce3cc747b41327a661d",
+      "data_sha256": "572071abb3dd90482097a389e98fa3b8421b6aba9a18a39792c5f68bde00f929"
+    },
+    {
+      "method": "dsb",
+      "path": "round5/fixtures/probes/r5-probes-001.json",
+      "seed": 511001,
+      "solver_path": "round5/solvers/dsb.py",
+      "solver_sha256": "61d82a5840cfb0a792470deb0210b6ef6604e55ae71bd7eda44264558e580d7c",
+      "data_sha256": "572071abb3dd90482097a389e98fa3b8421b6aba9a18a39792c5f68bde00f929"
+    }
+  ],
+  "runner_sha256": "c6490f229cb424234b46e3b9dc99520337587b81e9e786d23665d411bd57d907",
+  "harness_adapter_sha256": "d89b6223f1628e221e67abbcd8e3fb95e388322befecd6d385b0065e51bac44f",
+  "rule": "First environmentally valid attempt per job is retained, regardless of fitness/status. Invalid environmental attempts retained separately. Original limits."
+}

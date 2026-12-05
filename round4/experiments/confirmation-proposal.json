@@ -1,0 +1,43 @@
+{
+  "created_epoch": 1796392467.1222644,
+  "state": "scheduled within active Round4 goal; confirmation outcomes pending",
+  "candidate": "QSNS + Late Acceptance",
+  "candidate_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+  "source_change": "none; history50 and current acceptance fixed",
+  "validation": {
+    "fresh_bases": 12,
+    "seeds": [
+      111001,
+      111002
+    ],
+    "methods": [
+      "r4_a",
+      "r4_f",
+      "r4_l"
+    ],
+    "runs": 72,
+    "generator_master_seed": 2026120424,
+    "design": "size x error balanced; fresh Weibull and SDSC record blocks; original limits"
+  },
+  "public": {
+    "instances": 6,
+    "seeds": [
+      112001,
+      112002,
+      112003
+    ],
+    "methods": [
+      "r4_a",
+      "r4_l"
+    ],
+    "runs": 36
+  },
+  "decision_rule": "Prospective validation gate:>=1%geometric reduction vsA, positive descriptive95%bootstrap lower bound,>6/12workload wins,zero failures; check matchedF too. Public does not reselect. Preserve core frozen decision as history.",
+  "resources": "Serial;mains/performance; first environment-valid retention; original per-instance limits.",
+  "estimated_timed_minutes": 73.89034833333334,
+  "audit_packaging_reserve_minutes": 30,
+  "reason": "Positive one-seed pilot requires independent replication and six-public/three-seed scoring before a release decision.",
+  "authorization_basis": "Active user objective requests improving QSNS and rigorous independent comparison; prior user allows time needed. Five-hour core operational assumption preserved; separate bounded confirmation clock.",
+  "confirmation_ceiling_minutes": 90,
+  "confirmation_reserve_minutes": 15
+}

@@ -1,0 +1,74 @@
+{
+  "training": {
+    "size_x_error": {
+      "(300, 'negative')": 1,
+      "(300, 'over_short')": 1,
+      "(300, 'positive')": 1,
+      "(300, 'under')": 1,
+      "(600, 'negative')": 1,
+      "(600, 'over_short')": 1,
+      "(600, 'positive')": 1,
+      "(600, 'under')": 1,
+      "(1000, 'negative')": 1,
+      "(1000, 'over_short')": 1,
+      "(1000, 'positive')": 1,
+      "(1000, 'under')": 1
+    },
+    "size_x_tier": {
+      "(300, 'tight')": 2,
+      "(1000, 'normal')": 2,
+      "(300, 'normal')": 2,
+      "(600, 'tight')": 2,
+      "(1000, 'tight')": 2,
+      "(600, 'normal')": 2
+    }
+  },
+  "selection": {
+    "size_x_error": {
+      "(300, 'negative')": 1,
+      "(300, 'over_short')": 1,
+      "(300, 'positive')": 1,
+      "(300, 'under')": 1,
+      "(600, 'negative')": 1,
+      "(600, 'over_short')": 1,
+      "(600, 'positive')": 1,
+      "(600, 'under')": 1,
+      "(1000, 'negative')": 1,
+      "(1000, 'over_short')": 1,
+      "(1000, 'positive')": 1,
+      "(1000, 'under')": 1
+    },
+    "size_x_tier": {
+      "(300, 'normal')": 2,
+      "(1000, 'normal')": 2,
+      "(300, 'tight')": 2,
+      "(600, 'normal')": 2,
+      "(600, 'tight')": 2,
+      "(1000, 'tight')": 2
+    }
+  },
+  "assessment": {
+    "size_x_error": {
+      "(300, 'negative')": 1,
+      "(300, 'over_short')": 1,
+      "(300, 'positive')": 1,
+      "(300, 'under')": 1,
+      "(600, 'negative')": 1,
+      "(600, 'over_short')": 1,
+      "(600, 'positive')": 1,
+      "(600, 'under')": 1,
+      "(1000, 'negative')": 1,
+      "(1000, 'over_short')": 1,
+      "(1000, 'positive')": 1,
+      "(1000, 'under')": 1
+    },
+    "size_x_tier": {
+      "(300, 'normal')": 2,
+      "(600, 'tight')": 2,
+      "(300, 'tight')": 2,
+      "(600, 'normal')": 2,
+      "(1000, 'tight')": 2,
+      "(1000, 'normal')": 2
+    }
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "role": "probes-sqa-fixed",
+  "runs": 8,
+  "methods": [
+    {
+      "method": "A",
+      "runs": 2,
+      "failures": 0,
+      "mean_FE_fraction": 0.6831,
+      "mean_wall_s": 36.18,
+      "mean_child_CPU_s": 5.873372000000001,
+      "peak_RSS_kib": 35988,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 751.1868820840906
+    },
+    {
+      "method": "F",
+      "runs": 2,
+      "failures": 0,
+      "mean_FE_fraction": 0.6875,
+      "mean_wall_s": 36.260999999999996,
+      "mean_child_CPU_s": 5.402112,
+      "peak_RSS_kib": 37320,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 833.0075348308218
+    },
+    {
+      "method": "dsb",
+      "runs": 2,
+      "failures": 0,
+      "mean_FE_fraction": 0.6783,
+      "mean_wall_s": 36.7,
+      "mean_child_CPU_s": 7.602615,
+      "peak_RSS_kib": 53692,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 567.6994034289518
+    },
+    {
+      "method": "sqa_fixed",
+      "runs": 2,
+      "failures": 0,
+      "mean_FE_fraction": 0.5716249999999999,
+      "mean_wall_s": 38.814499999999995,
+      "mean_child_CPU_s": 23.400740499999998,
+      "peak_RSS_kib": 52568,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 106.70602496532109
+    }
+  ],
+  "comparisons": [
+    {
+      "method": "A",
+      "control": "F",
+      "workloads": 2,
+      "improvement_pct": -0.029193456558940234,
+      "low_pct": -0.058395435696945164,
+      "high_pct": 0.0,
+      "wins": 0,
+      "ties": 1,
+      "losses": 1,
+      "per_workload": [
+        {
+          "base_id": "r5-probes-000",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r5-probes-001",
+          "log_ratio": 0.0005837839219715518,
+          "improvement_pct": -0.058395435696945164,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "A",
+      "control": "dsb",
+      "workloads": 2,
+      "improvement_pct": 0.4999811934083498,
+      "low_pct": -0.7274764072883855,
+      "high_pct": 1.7124810862854667,
+      "wins": 1,
+      "ties": 0,
+      "losses": 1,
+      "per_workload": [
+        {
+          "base_id": "r5-probes-000",
+          "log_ratio": 0.007248430612741045,
+          "improvement_pct": -0.7274764072883855,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r5-probes-001",
+          "log_ratio": -0.017273136237922662,
+          "improvement_pct": 1.7124810862854667,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "F",
+      "control": "A",
+      "workloads": 2,
+      "improvement_pct": 0.029184936467196998,
+      "low_pct": 0.0,
+      "high_pct": 0.05836135532922837,
+      "wins": 1,
+      "ties": 1,
+      "losses": 0,
+      "per_workload": [
+        {
+          "base_id": "r5-probes-000",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r5-probes-001",
+          "log_ratio": -0.0005837839219716153,
+          "improvement_pct": 0.05836135532922837,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "F",
+      "control": "dsb",
+      "workloads": 2,
+      "improvement_pct": 0.5290202106818964,
+      "low_pct": -0.7274764072883855,
+      "high_pct": 1.7698430144429733,
+      "wins": 1,
+      "ties": 0,
+      "losses": 1,
+      "per_workload": [
+        {
+          "base_id": "r5-probes-000",
+          "log_ratio": 0.007248430612741045,
+          "improvement_pct": -0.7274764072883855,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r5-probes-001",
+          "log_ratio": -0.017856920159894187,
+          "improvement_pct": 1.7698430144429733,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "dsb",
+      "control": "A",
+      "workloads": 2,
+      "improvement_pct": -0.5024935667401476,
+      "low_pct": -1.742317951670791,
+      "high_pct": 0.7222224096500307,
+      "wins": 1,
+      "ties": 0,
+      "losses": 1,
+      "per_workload": [
+        {
+          "base_id": "r5-probes-000",
+          "log_ratio": -0.007248430612741033,
+          "improvement_pct": 0.7222224096500307,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r5-probes-001",
+          "log_ratio": 0.017273136237922718,
+          "improvement_pct": -1.742317951670791,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "dsb",
+      "control": "F",
+      "workloads": 2,
+      "improvement_pct": -0.5318337185401978,
+      "low_pct": -1.8017308215268368,
+      "high_pct": 0.7222224096500307,
+      "wins": 1,
+      "ties": 0,
+      "losses": 1,
+      "per_workload": [
+        {
+          "base_id": "r5-probes-000",
+          "log_ratio": -0.007248430612741033,
+          "improvement_pct": 0.7222224096500307,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r5-probes-001",
+          "log_ratio": 0.017856920159894235,
+          "improvement_pct": -1.8017308215268368,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "sqa_fixed",
+      "control": "A",
+      "workloads": 2,
+      "improvement_pct": 0.10046345823837566,
+      "low_pct": -1.7104768819247385,
+      "high_pct": 1.8791602673890684,
+      "wins": 1,
+      "ties": 0,
+      "losses": 1,
+      "per_workload": [
+        {
+          "base_id": "r5-probes-000",
+          "log_ratio": 0.016960129281866302,
+          "improvement_pct": -1.7104768819247385,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r5-probes-001",
+          "log_ratio": -0.018970408413766494,
+          "improvement_pct": 1.8791602673890684,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "sqa_fixed",
+      "control": "F",
+      "workloads": 2,
+      "improvement_pct": 0.07129933043545922,
+      "low_pct": -1.7104768819247385,
+      "high_pct": 1.8218621755176967,
+      "wins": 1,
+      "ties": 0,
+      "losses": 1,
+      "per_workload": [
+        {
+          "base_id": "r5-probes-000",
+          "log_ratio": 0.016960129281866302,
+          "improvement_pct": -1.7104768819247385,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r5-probes-001",
+          "log_ratio": -0.018386624491794817,
+          "improvement_pct": 1.8218621755176967,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "sqa_fixed",
+      "control": "dsb",
+      "workloads": 2,
+      "improvement_pct": 0.5999423532492831,
+      "low_pct": -2.450396604981253,
+      "high_pct": 3.559461089514504,
+      "wins": 1,
+      "ties": 0,
+      "losses": 1,
+      "per_workload": [
+        {
+          "base_id": "r5-probes-000",
+          "log_ratio": 0.024208559894607393,
+          "improvement_pct": -2.450396604981253,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r5-probes-001",
+          "log_ratio": -0.036243544651689136,
+          "improvement_pct": 3.559461089514504,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    }
+  ]
+}

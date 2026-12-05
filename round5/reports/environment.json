@@ -1,0 +1,22 @@
+{
+  "epoch": 1796402876.776396,
+  "platform": "Linux-7.3.4-200.fc44.x86_64-x86_64-with-glibc2.43",
+  "cpu": "AMD Ryzen 5 7535HS with Radeon Graphics",
+  "logical_CPUs": 12,
+  "memory": "MemTotal:       25679492 kB",
+  "runtime": {
+    "python": "3.12.16 (main, Oct 29 2026, 00:00:00) [GCC 16.2.1 20260819 (Red Hat 16.2.1-2)]",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3"
+  },
+  "mains": [
+    [
+      "ADP1",
+      "1"
+    ]
+  ],
+  "profile": "performance",
+  "profile_tool": "sysfs;powerprofilesctl not installed",
+  "solver_native_threads": 1,
+  "solver_processes": 1
+}

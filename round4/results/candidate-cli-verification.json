@@ -1,0 +1,7532 @@
+{
+  "created_epoch": 1796392270.3155072,
+  "passed": 2,
+  "total": 2,
+  "source_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+  "runs": [
+    {
+      "job": {
+        "label": "tight",
+        "path": "soka-kit/instances/P-G-T.json",
+        "source_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+        "seed": 109001
+      },
+      "argv": [
+        "/home/fedora/Cofiles/SOKA-FP/.venv/bin/python",
+        "/home/fedora/Cofiles/SOKA-FP/soka-kit/judge.py",
+        "run",
+        "/home/fedora/Cofiles/SOKA-FP/round4/FINAL_DELIVERY/candidate_solver.py",
+        "--instance",
+        "/home/fedora/Cofiles/SOKA-FP/soka-kit/instances/P-G-T.json",
+        "--seed",
+        "109001",
+        "--sdk",
+        "/home/fedora/Cofiles/SOKA-FP/soka-kit/soka_sdk.py",
+        "--json"
+      ],
+      "started_epoch": 1796392196.7173314,
+      "finished_epoch": 1796392201.083636,
+      "returncode": 0,
+      "power_samples": [
+        {
+          "epoch": 1796392195.7156734,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392196.2164912,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392196.7173212,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392196.7184465,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392197.2194161,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392197.720269,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392198.2210233,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392198.7218645,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392199.2226143,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392199.7233324,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392200.2241132,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392200.724833,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392201.0836298,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        }
+      ],
+      "environment_valid": true,
+      "result": {
+        "status": "OK",
+        "fe_used": 1500,
+        "wall_s": 4.249,
+        "fitness": 1.169845691697732,
+        "feasible": true,
+        "final": {
+          "assign": [
+            10,
+            8,
+            8,
+            15,
+            14,
+            15,
+            3,
+            18,
+            2,
+            6,
+            15,
+            8,
+            14,
+            16,
+            8,
+            3,
+            11,
+            13,
+            3,
+            9,
+            11,
+            9,
+            14,
+            0,
+            16,
+            17,
+            5,
+            15,
+            15,
+            15,
+            17,
+            7,
+            10,
+            7,
+            0,
+            19,
+            6,
+            3,
+            19,
+            11,
+            15,
+            19,
+            11,
+            1,
+            19,
+            0,
+            19,
+            17,
+            7,
+            16,
+            15,
+            12,
+            19,
+            19,
+            2,
+            8,
+            3,
+            8,
+            18,
+            5,
+            18,
+            14,
+            17,
+            17,
+            15,
+            18,
+            10,
+            15,
+            17,
+            16,
+            18,
+            10,
+            10,
+            17,
+            10,
+            14,
+            5,
+            4,
+            15,
+            9,
+            14,
+            6,
+            13,
+            12,
+            14,
+            9,
+            16,
+            11,
+            9,
+            3,
+            4,
+            6,
+            11,
+            17,
+            1,
+            16,
+            17,
+            10,
+            6,
+            18,
+            1,
+            12,
+            0,
+            11,
+            14,
+            14,
+            11,
+            14,
+            9,
+            13,
+            0,
+            19,
+            4,
+            16,
+            4,
+            17,
+            1,
+            5,
+            19,
+            2,
+            18,
+            2,
+            3,
+            7,
+            13,
+            11,
+            18,
+            15,
+            8,
+            5,
+            7,
+            17,
+            17,
+            8,
+            14,
+            18,
+            13,
+            9,
+            0,
+            15,
+            17,
+            17,
+            17,
+            19,
+            17,
+            4,
+            6,
+            13,
+            0,
+            15,
+            19,
+            14,
+            18,
+            1,
+            9,
+            10,
+            17,
+            12,
+            15,
+            19,
+            17,
+            14,
+            15,
+            6,
+            18,
+            18,
+            15,
+            15,
+            9,
+            19,
+            8,
+            16,
+            15,
+            18,
+            19,
+            19,
+            16,
+            18,
+            18,
+            15,
+            16,
+            15,
+            12,
+            17,
+            17,
+            15,
+            12,
+            14,
+            1,
+            14,
+            18,
+            18,
+            12,
+            1,
+            18,
+            9,
+            18,
+            9,
+            14,
+            16,
+            12,
+            6,
+            2,
+            16,
+            12,
+            9,
+            11,
+            14,
+            17,
+            1,
+            19,
+            7,
+            1,
+            7,
+            5,
+            19,
+            8,
+            3,
+            16,
+            0,
+            18,
+            18,
+            7,
+            18,
+            10,
+            14,
+            4,
+            14,
+            13,
+            7,
+            11,
+            19,
+            15,
+            11,
+            16,
+            16,
+            14,
+            8,
+            5,
+            18,
+            10,
+            5,
+            8,
+            16,
+            9,
+            2,
+            9,
+            10,
+            16,
+            17,
+            15,
+            15,
+            5,
+            15,
+            19,
+            18,
+            6,
+            15,
+            8,
+            14,
+            4,
+            8,
+            2,
+            18,
+            14,
+            9,
+            15,
+            13,
+            3,
+            4,
+            16,
+            16,
+            19,
+            13,
+            12,
+            19,
+            10,
+            0,
+            15,
+            11,
+            8,
+            17,
+            10,
+            17,
+            11,
+            18,
+            16,
+            16,
+            17,
+            3,
+            16,
+            12,
+            4,
+            15,
+            1,
+            11,
+            14,
+            11,
+            14,
+            18
+          ],
+          "prio": [
+            0.0,
+            10.0,
+            0.0,
+            12.0,
+            6.0,
+            14.0,
+            9.0,
+            9.0,
+            3.0,
+            6.0,
+            7.0,
+            9.0,
+            19.0,
+            2.0,
+            1.0,
+            8.0,
+            0.0,
+            1.0,
+            0.0,
+            7.0,
+            11.0,
+            9.0,
+            2.0,
+            6.0,
+            16.0,
+            11.0,
+            0.0,
+            4.0,
+            17.0,
+            0.0,
+            1.0,
+            3.0,
+            7.0,
+            6.0,
+            8.0,
+            9.0,
+            3.0,
+            6.0,
+            19.0,
+            8.0,
+            9.0,
+            17.0,
+            7.0,
+            5.0,
+            7.0,
+            3.0,
+            20.0,
+            14.0,
+            7.0,
+            17.0,
+            8.0,
+            3.0,
+            0.0,
+            10.0,
+            2.0,
+            4.0,
+            5.0,
+            13.0,
+            21.0,
+            1.0,
+            10.0,
+            17.0,
+            20.0,
+            19.0,
+            26.0,
+            4.0,
+            9.0,
+            5.0,
+            17.0,
+            5.0,
+            11.0,
+            2.0,
+            5.0,
+            16.0,
+            8.0,
+            4.0,
+            6.0,
+            2.0,
+            20.0,
+            14.0,
+            14.0,
+            0.0,
+            2.0,
+            8.0,
+            10.0,
+            2.0,
+            13.0,
+            4.0,
+            10.0,
+            3.0,
+            0.0,
+            7.0,
+            9.0,
+            4.0,
+            3.0,
+            6.0,
+            7.0,
+            10.0,
+            8.0,
+            8.0,
+            1.0,
+            10.0,
+            7.0,
+            15.0,
+            3.0,
+            23.0,
+            6.0,
+            11.0,
+            5.0,
+            8.0,
+            0.0,
+            8.0,
+            3.0,
+            4.0,
+            8.0,
+            0.0,
+            4.0,
+            3.0,
+            11.0,
+            4.0,
+            17.0,
+            1.0,
+            1.0,
+            4.0,
+            6.0,
+            2.0,
+            20.0,
+            15.0,
+            14.0,
+            4.0,
+            0.0,
+            24.0,
+            10.0,
+            8.0,
+            13.0,
+            6.0,
+            4.0,
+            11.0,
+            4.0,
+            6.0,
+            12.0,
+            2.0,
+            6.0,
+            1.0,
+            8.0,
+            1.0,
+            5.0,
+            5.0,
+            5.0,
+            13.0,
+            15.0,
+            21.0,
+            15.0,
+            9.0,
+            6.0,
+            3.0,
+            18.0,
+            1.0,
+            27.0,
+            3.0,
+            23.0,
+            1.0,
+            2.0,
+            1.0,
+            2.0,
+            16.0,
+            29.0,
+            25.0,
+            3.0,
+            12.0,
+            7.0,
+            1.0,
+            22.0,
+            7.0,
+            6.0,
+            14.0,
+            12.0,
+            25.0,
+            26.0,
+            19.0,
+            8.0,
+            10.0,
+            0.0,
+            13.0,
+            21.0,
+            23.0,
+            7.0,
+            15.0,
+            2.0,
+            5.0,
+            22.0,
+            18.0,
+            5.0,
+            7.0,
+            23.0,
+            12.0,
+            3.0,
+            13.0,
+            0.0,
+            18.0,
+            6.0,
+            4.0,
+            0.0,
+            15.0,
+            9.0,
+            4.0,
+            1.0,
+            8.0,
+            22.0,
+            0.0,
+            16.0,
+            8.0,
+            8.0,
+            2.0,
+            5.0,
+            2.0,
+            11.0,
+            2.0,
+            14.0,
+            2.0,
+            19.0,
+            13.0,
+            1.0,
+            24.0,
+            11.0,
+            16.0,
+            5.0,
+            20.0,
+            7.0,
+            5.0,
+            12.0,
+            5.0,
+            3.0,
+            3.0,
+            0.0,
+            20.0,
+            9.0,
+            3.0,
+            8.0,
+            12.0,
+            12.0,
+            2.0,
+            5.0,
+            3.0,
+            1.0,
+            6.0,
+            8.0,
+            4.0,
+            11.0,
+            5.0,
+            21.0,
+            11.0,
+            7.0,
+            28.0,
+            4.0,
+            5.0,
+            2.0,
+            1.0,
+            2.0,
+            12.0,
+            4.0,
+            6.0,
+            5.0,
+            14.0,
+            22.0,
+            0.0,
+            24.0,
+            0.0,
+            4.0,
+            6.0,
+            21.0,
+            9.0,
+            13.0,
+            3.0,
+            2.0,
+            18.0,
+            6.0,
+            1.0,
+            16.0,
+            14.0,
+            12.0,
+            9.0,
+            1.0,
+            15.0,
+            10.0,
+            0.0,
+            10.0,
+            19.0,
+            3.0,
+            7.0,
+            7.0,
+            4.0,
+            7.0,
+            18.0,
+            6.0,
+            13.0,
+            18.0,
+            5.0,
+            7.0,
+            1.0
+          ]
+        },
+        "final_source": "final",
+        "metrics": {
+          "makespan": 1778.5,
+          "cost": 3967.045,
+          "di": 0.30301770375113296,
+          "avg_rt": 675.7416666666667,
+          "sla": 0.07138531148994243,
+          "sla_violations": 18,
+          "avg_tardiness": 16.04851,
+          "penalty": 0.0,
+          "ru": 0.8452136631993252,
+          "throughput": 0.1686814731515322,
+          "vm_busy": [
+            1650.0,
+            1768.0,
+            1374.0,
+            1412.0,
+            1323.0,
+            1370.0,
+            1410.0,
+            1516.0,
+            1414.0,
+            1347.0,
+            1774.0,
+            1499.0,
+            1749.0,
+            1778.5,
+            1349.25,
+            1364.5,
+            1372.75,
+            1345.0,
+            1592.375,
+            1655.875
+          ],
+          "vm_completion": [
+            1650.0,
+            1768.0,
+            1374.0,
+            1412.0,
+            1323.0,
+            1370.0,
+            1410.0,
+            1516.0,
+            1414.0,
+            1347.0,
+            1774.0,
+            1499.0,
+            1749.0,
+            1778.5,
+            1650.5,
+            1505.5,
+            1675.5,
+            1375.0,
+            1619.0,
+            1679.0
+          ],
+          "deadline_ok": true,
+          "cost_ok": true
+        },
+        "trace": [
+          [
+            1,
+            1.3168992482322945
+          ],
+          [
+            6,
+            1.3165261427120083
+          ],
+          [
+            10,
+            1.3154067796260982
+          ],
+          [
+            13,
+            1.3145692521299712
+          ],
+          [
+            14,
+            1.3130817171027374
+          ],
+          [
+            17,
+            1.3099630407705143
+          ],
+          [
+            21,
+            1.3094619075168237
+          ],
+          [
+            25,
+            1.3083394213955457
+          ],
+          [
+            27,
+            1.2985939088237384
+          ],
+          [
+            29,
+            1.289631731173356
+          ],
+          [
+            34,
+            1.2869792251196208
+          ],
+          [
+            38,
+            1.2854663169139358
+          ],
+          [
+            42,
+            1.2850860255138996
+          ],
+          [
+            44,
+            1.2834753822136489
+          ],
+          [
+            45,
+            1.280181173966228
+          ],
+          [
+            53,
+            1.2784037444972909
+          ],
+          [
+            54,
+            1.2783492813290813
+          ],
+          [
+            58,
+            1.2754121781371879
+          ],
+          [
+            68,
+            1.2742479081903575
+          ],
+          [
+            70,
+            1.2741923655947978
+          ],
+          [
+            74,
+            1.273925639995425
+          ],
+          [
+            82,
+            1.2739167323141858
+          ],
+          [
+            85,
+            1.2703765144014014
+          ],
+          [
+            90,
+            1.2685934682335334
+          ],
+          [
+            93,
+            1.2628363107555254
+          ],
+          [
+            101,
+            1.2612131323092741
+          ],
+          [
+            125,
+            1.2473999247773118
+          ],
+          [
+            133,
+            1.242272899688699
+          ],
+          [
+            139,
+            1.2414553630094254
+          ],
+          [
+            141,
+            1.2408116114128005
+          ],
+          [
+            145,
+            1.2407341488555057
+          ],
+          [
+            157,
+            1.2263911545230364
+          ],
+          [
+            165,
+            1.2239821641884319
+          ],
+          [
+            169,
+            1.2182385342529902
+          ],
+          [
+            175,
+            1.214063893941573
+          ],
+          [
+            191,
+            1.2135886139972867
+          ],
+          [
+            209,
+            1.2093131877175571
+          ],
+          [
+            219,
+            1.2071717448996067
+          ],
+          [
+            221,
+            1.2070447707305818
+          ],
+          [
+            241,
+            1.2070163934881089
+          ],
+          [
+            242,
+            1.2061707516624183
+          ],
+          [
+            253,
+            1.2055256989434129
+          ],
+          [
+            258,
+            1.2012582907471923
+          ],
+          [
+            267,
+            1.2006487385570386
+          ],
+          [
+            268,
+            1.19934839932396
+          ],
+          [
+            269,
+            1.1993400082374976
+          ],
+          [
+            272,
+            1.1983963467254124
+          ],
+          [
+            273,
+            1.1979083269767992
+          ],
+          [
+            277,
+            1.196947032029883
+          ],
+          [
+            288,
+            1.1957597490710448
+          ],
+          [
+            293,
+            1.195739885001314
+          ],
+          [
+            294,
+            1.1943983138091168
+          ],
+          [
+            301,
+            1.1933803758251966
+          ],
+          [
+            305,
+            1.1922540308074294
+          ],
+          [
+            311,
+            1.1913348401965438
+          ],
+          [
+            313,
+            1.1913114289715037
+          ],
+          [
+            315,
+            1.187045275853129
+          ],
+          [
+            318,
+            1.1870239929212743
+          ],
+          [
+            321,
+            1.1867563644026886
+          ],
+          [
+            322,
+            1.1863819578103263
+          ],
+          [
+            328,
+            1.1861021203015378
+          ],
+          [
+            333,
+            1.1833012733829973
+          ],
+          [
+            371,
+            1.1829166721029858
+          ],
+          [
+            374,
+            1.182724389780179
+          ],
+          [
+            394,
+            1.1823652147926305
+          ],
+          [
+            425,
+            1.1812932629576611
+          ],
+          [
+            447,
+            1.1808400717064875
+          ],
+          [
+            449,
+            1.180679588694966
+          ],
+          [
+            459,
+            1.1785158812470988
+          ],
+          [
+            506,
+            1.178440696403365
+          ],
+          [
+            513,
+            1.1778902064999255
+          ],
+          [
+            523,
+            1.1778173805766
+          ],
+          [
+            539,
+            1.1771621111331132
+          ],
+          [
+            553,
+            1.176316281239838
+          ],
+          [
+            560,
+            1.1762408231273944
+          ],
+          [
+            828,
+            1.1756345510693824
+          ],
+          [
+            841,
+            1.1751317947213855
+          ],
+          [
+            910,
+            1.1748350877192852
+          ],
+          [
+            975,
+            1.174764898103104
+          ],
+          [
+            996,
+            1.17403899884743
+          ],
+          [
+            1015,
+            1.1732316252062767
+          ],
+          [
+            1029,
+            1.1730408479694314
+          ],
+          [
+            1094,
+            1.1722480795080352
+          ],
+          [
+            1257,
+            1.172010007139354
+          ],
+          [
+            1422,
+            1.1711864605669646
+          ],
+          [
+            1426,
+            1.169845691697732
+          ]
+        ],
+        "checkpoints": {
+          "10%": 1.2407341488555057,
+          "25%": 1.182724389780179,
+          "50%": 1.1762408231273944,
+          "100%": 1.169845691697732
+        },
+        "stderr_tail": "{\"method\": \"QSNS_LateAcceptance\", \"mode\": \"late_acceptance\", \"history_length\": 50, \"FE\": 1500, \"best_rounded\": 1.17, \"cpu_s\": 0.858807317, \"generated\": 5984, \"duplicates\": 87, \"nominal_calls\": 23988, \"batches\": 374, \"actual_improvements\": 52, \"accepted_better\": 84, \"accepted_worse\": 39, \"accepted_neutral\": 229}\n",
+        "message": ""
+      },
+      "outer_stderr": "",
+      "exact_source_unchanged": true
+    },
+    {
+      "job": {
+        "label": "largest",
+        "path": "round4/fixtures/assessment/r4-assessment-005.json",
+        "source_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+        "seed": 109001
+      },
+      "argv": [
+        "/home/fedora/Cofiles/SOKA-FP/.venv/bin/python",
+        "/home/fedora/Cofiles/SOKA-FP/soka-kit/judge.py",
+        "run",
+        "/home/fedora/Cofiles/SOKA-FP/round4/FINAL_DELIVERY/candidate_solver.py",
+        "--instance",
+        "/home/fedora/Cofiles/SOKA-FP/round4/fixtures/assessment/r4-assessment-005.json",
+        "--seed",
+        "109001",
+        "--sdk",
+        "/home/fedora/Cofiles/SOKA-FP/soka-kit/soka_sdk.py",
+        "--json"
+      ],
+      "started_epoch": 1796392202.0861652,
+      "finished_epoch": 1796392270.3139322,
+      "returncode": 0,
+      "power_samples": [
+        {
+          "epoch": 1796392201.0845885,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392201.5852866,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392202.0861526,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392202.0873299,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392202.5883296,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392203.0891702,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392203.590045,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392204.09097,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392204.591905,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392205.0928655,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392205.5941122,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392206.094748,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392206.5956695,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392207.0962765,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392207.5969908,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392208.097633,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392208.5984733,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392209.0991247,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392209.600064,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392210.100847,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392210.6015136,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392211.1025126,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392211.6033359,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392212.1040163,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392212.6047454,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392213.105632,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392213.6065354,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392214.107369,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392214.6081614,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392215.10892,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392215.609722,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392216.110545,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392216.6113443,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392217.1119642,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392217.6128256,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392218.1135724,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392218.614372,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392219.1153495,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392219.616149,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392220.1169343,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392220.6177614,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392221.1185849,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392221.6193993,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392222.120214,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392222.6210873,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392223.121775,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392223.6226575,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392224.1233118,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392224.623981,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392225.1246228,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392225.6252692,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392226.1259303,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392226.6266289,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392227.1274312,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392227.6282408,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392228.129077,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392228.6299095,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392229.130625,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392229.6314948,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392230.1321874,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392230.632992,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392231.1336212,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392231.6344144,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392232.135155,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392232.6358995,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392233.136912,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392233.6377053,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392234.138519,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392234.6393309,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392235.140124,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392235.6409464,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392236.1417718,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392236.642589,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392237.1434188,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392237.6442366,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392238.1448448,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392238.6455696,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392239.1463823,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392239.6472468,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392240.1480494,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392240.6488895,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392241.1497371,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392241.6504905,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392242.1511738,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392242.6519666,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392243.1528196,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392243.653646,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392244.15447,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392244.6552517,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392245.156044,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392245.6568365,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392246.157745,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392246.658516,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392247.1593397,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392247.6600754,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392248.160699,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392248.6613452,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392249.161969,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392249.6626227,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392250.1634355,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392250.6641083,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392251.1647594,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392251.6656637,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392252.1664333,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392252.6672518,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392253.1680624,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392253.6689198,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392254.169633,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392254.6704364,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392255.1712503,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392255.6720293,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392256.1728203,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392256.673648,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392257.1743042,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392257.6750162,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392258.1758153,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392258.6766922,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392259.177512,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392259.6781971,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392260.1789978,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392260.6798062,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392261.180662,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392261.6814063,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392262.1822708,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392262.683061,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392263.1840706,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392263.6847703,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392264.1855485,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392264.6869094,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392265.1875615,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392265.6883943,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392266.1892536,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392266.6900365,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392267.1908636,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392267.6916196,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392268.1924329,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392268.6932626,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392269.1940885,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392269.6948912,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392270.1955094,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796392270.3139262,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        }
+      ],
+      "environment_valid": true,
+      "result": {
+        "status": "OK",
+        "fe_used": 7612,
+        "wall_s": 68.091,
+        "fitness": 0.30332380617357146,
+        "feasible": true,
+        "final": {
+          "assign": [
+            59,
+            61,
+            27,
+            43,
+            56,
+            63,
+            53,
+            8,
+            59,
+            63,
+            53,
+            47,
+            54,
+            53,
+            48,
+            60,
+            55,
+            55,
+            59,
+            48,
+            62,
+            62,
+            63,
+            60,
+            63,
+            59,
+            62,
+            57,
+            52,
+            0,
+            60,
+            0,
+            31,
+            27,
+            60,
+            17,
+            58,
+            26,
+            25,
+            26,
+            42,
+            51,
+            63,
+            0,
+            52,
+            45,
+            60,
+            48,
+            57,
+            60,
+            63,
+            47,
+            26,
+            35,
+            60,
+            28,
+            30,
+            26,
+            62,
+            47,
+            57,
+            59,
+            4,
+            23,
+            57,
+            51,
+            44,
+            59,
+            61,
+            59,
+            15,
+            42,
+            58,
+            51,
+            18,
+            60,
+            26,
+            51,
+            52,
+            1,
+            59,
+            14,
+            56,
+            14,
+            52,
+            42,
+            24,
+            60,
+            28,
+            48,
+            57,
+            49,
+            38,
+            62,
+            56,
+            62,
+            57,
+            47,
+            12,
+            62,
+            58,
+            49,
+            44,
+            21,
+            50,
+            50,
+            53,
+            62,
+            17,
+            5,
+            47,
+            5,
+            16,
+            62,
+            47,
+            62,
+            57,
+            26,
+            60,
+            54,
+            26,
+            26,
+            30,
+            32,
+            61,
+            40,
+            60,
+            60,
+            45,
+            62,
+            44,
+            52,
+            60,
+            19,
+            63,
+            50,
+            59,
+            58,
+            48,
+            44,
+            45,
+            54,
+            58,
+            54,
+            26,
+            0,
+            53,
+            5,
+            35,
+            48,
+            39,
+            14,
+            60,
+            60,
+            56,
+            48,
+            63,
+            61,
+            60,
+            62,
+            58,
+            53,
+            49,
+            54,
+            52,
+            28,
+            0,
+            2,
+            28,
+            61,
+            60,
+            58,
+            41,
+            49,
+            38,
+            26,
+            27,
+            63,
+            45,
+            34,
+            49,
+            59,
+            58,
+            58,
+            55,
+            13,
+            60,
+            27,
+            53,
+            62,
+            16,
+            51,
+            20,
+            60,
+            43,
+            59,
+            50,
+            60,
+            37,
+            49,
+            42,
+            63,
+            26,
+            61,
+            42,
+            62,
+            57,
+            27,
+            30,
+            39,
+            56,
+            60,
+            45,
+            53,
+            61,
+            63,
+            58,
+            48,
+            46,
+            26,
+            57,
+            57,
+            62,
+            60,
+            31,
+            53,
+            42,
+            60,
+            23,
+            49,
+            51,
+            55,
+            36,
+            41,
+            53,
+            62,
+            61,
+            40,
+            45,
+            45,
+            41,
+            47,
+            6,
+            61,
+            60,
+            48,
+            46,
+            48,
+            59,
+            11,
+            58,
+            59,
+            59,
+            60,
+            61,
+            23,
+            58,
+            60,
+            17,
+            0,
+            63,
+            58,
+            42,
+            62,
+            62,
+            62,
+            19,
+            60,
+            61,
+            47,
+            56,
+            58,
+            62,
+            32,
+            59,
+            41,
+            61,
+            45,
+            8,
+            29,
+            59,
+            61,
+            59,
+            60,
+            60,
+            46,
+            26,
+            60,
+            27,
+            45,
+            60,
+            0,
+            45,
+            31,
+            26,
+            58,
+            43,
+            49,
+            1,
+            44,
+            59,
+            31,
+            62,
+            59,
+            63,
+            47,
+            61,
+            48,
+            52,
+            62,
+            59,
+            58,
+            63,
+            59,
+            9,
+            39,
+            27,
+            58,
+            45,
+            1,
+            47,
+            63,
+            58,
+            10,
+            39,
+            35,
+            9,
+            20,
+            50,
+            61,
+            61,
+            51,
+            58,
+            54,
+            34,
+            56,
+            15,
+            50,
+            1,
+            55,
+            61,
+            34,
+            61,
+            47,
+            61,
+            63,
+            52,
+            29,
+            59,
+            45,
+            59,
+            52,
+            6,
+            45,
+            22,
+            61,
+            35,
+            6,
+            52,
+            57,
+            27,
+            58,
+            0,
+            58,
+            2,
+            26,
+            60,
+            63,
+            26,
+            62,
+            1,
+            28,
+            17,
+            58,
+            27,
+            63,
+            8,
+            48,
+            49,
+            57,
+            61,
+            55,
+            53,
+            58,
+            33,
+            37,
+            26,
+            58,
+            47,
+            35,
+            58,
+            41,
+            63,
+            59,
+            38,
+            60,
+            48,
+            62,
+            61,
+            59,
+            58,
+            39,
+            45,
+            51,
+            29,
+            61,
+            58,
+            23,
+            59,
+            50,
+            3,
+            53,
+            56,
+            1,
+            58,
+            52,
+            55,
+            62,
+            6,
+            63,
+            55,
+            61,
+            51,
+            56,
+            45,
+            62,
+            28,
+            49,
+            43,
+            59,
+            53,
+            59,
+            56,
+            52,
+            49,
+            57,
+            55,
+            51,
+            48,
+            18,
+            37,
+            46,
+            62,
+            54,
+            40,
+            61,
+            60,
+            0,
+            56,
+            61,
+            46,
+            61,
+            50,
+            48,
+            61,
+            53,
+            46,
+            57,
+            60,
+            26,
+            58,
+            23,
+            10,
+            46,
+            54,
+            60,
+            43,
+            60,
+            44,
+            57,
+            31,
+            26,
+            46,
+            58,
+            5,
+            49,
+            62,
+            37,
+            46,
+            52,
+            63,
+            62,
+            58,
+            58,
+            45,
+            30,
+            56,
+            22,
+            58,
+            23,
+            59,
+            34,
+            49,
+            57,
+            25,
+            60,
+            26,
+            41,
+            62,
+            55,
+            25,
+            51,
+            54,
+            36,
+            62,
+            53,
+            26,
+            51,
+            53,
+            49,
+            63,
+            56,
+            58,
+            47,
+            43,
+            26,
+            55,
+            58,
+            46,
+            60,
+            56,
+            52,
+            57,
+            0,
+            26,
+            60,
+            12,
+            57,
+            47,
+            30,
+            40,
+            60,
+            47,
+            61,
+            52,
+            33,
+            27,
+            62,
+            55,
+            1,
+            49,
+            38,
+            10,
+            35,
+            56,
+            59,
+            59,
+            63,
+            37,
+            56,
+            63,
+            52,
+            53,
+            45,
+            61,
+            8,
+            59,
+            38,
+            22,
+            52,
+            60,
+            61,
+            3,
+            54,
+            0,
+            50,
+            49,
+            37,
+            56,
+            8,
+            27,
+            45,
+            63,
+            54,
+            59,
+            63,
+            62,
+            58,
+            45,
+            47,
+            53,
+            28,
+            62,
+            60,
+            48,
+            57,
+            63,
+            31,
+            56,
+            13,
+            47,
+            23,
+            50,
+            42,
+            59,
+            31,
+            0,
+            63,
+            26,
+            62,
+            35,
+            51,
+            26,
+            47,
+            58,
+            60,
+            1,
+            58,
+            56,
+            58,
+            45,
+            29,
+            57,
+            63,
+            59,
+            60,
+            62,
+            32,
+            52,
+            18,
+            47,
+            58,
+            55,
+            56,
+            60,
+            53,
+            27,
+            63,
+            27,
+            59,
+            29,
+            58,
+            62,
+            5,
+            41,
+            45,
+            39,
+            59,
+            27,
+            50,
+            47,
+            61,
+            0,
+            59,
+            38,
+            60,
+            59,
+            27,
+            16,
+            62,
+            46,
+            44,
+            55,
+            56,
+            58,
+            62,
+            18,
+            40,
+            55,
+            46,
+            37,
+            49,
+            50,
+            53,
+            0,
+            35,
+            18,
+            63,
+            29,
+            62,
+            58,
+            47,
+            56,
+            55,
+            43,
+            31,
+            53,
+            14,
+            50,
+            37,
+            58,
+            59,
+            45,
+            58,
+            51,
+            46,
+            59,
+            47,
+            49,
+            61,
+            26,
+            62,
+            61,
+            59,
+            34,
+            55,
+            18,
+            2,
+            58,
+            46,
+            55,
+            53,
+            45,
+            30,
+            32,
+            58,
+            0,
+            17,
+            30,
+            60,
+            25,
+            0,
+            51,
+            50,
+            20,
+            40,
+            36,
+            63,
+            7,
+            7,
+            47,
+            24,
+            41,
+            60,
+            60,
+            39,
+            38,
+            23,
+            61,
+            1,
+            44,
+            30,
+            49,
+            28,
+            45,
+            47,
+            61,
+            1,
+            48,
+            63,
+            63,
+            48,
+            50,
+            48,
+            35,
+            49,
+            62,
+            52,
+            26,
+            59,
+            45,
+            56,
+            45,
+            63,
+            42,
+            61,
+            40,
+            51,
+            47,
+            0,
+            0,
+            22,
+            57,
+            31,
+            39,
+            50,
+            0,
+            61,
+            26,
+            60,
+            38,
+            49,
+            13,
+            63,
+            60,
+            61,
+            1,
+            59,
+            61,
+            32,
+            0,
+            45,
+            61,
+            49,
+            46,
+            59,
+            33,
+            26,
+            56,
+            4,
+            54,
+            10,
+            58,
+            16,
+            54,
+            62,
+            44,
+            42,
+            36,
+            58,
+            25,
+            41,
+            58,
+            58,
+            61,
+            63,
+            60,
+            60,
+            56,
+            48,
+            35,
+            45,
+            63,
+            60,
+            35,
+            56,
+            43,
+            37,
+            41,
+            61,
+            26,
+            58,
+            51,
+            58,
+            33,
+            60,
+            24,
+            59,
+            58,
+            60,
+            63,
+            54,
+            45,
+            50,
+            53,
+            54,
+            61,
+            60,
+            57,
+            45,
+            58,
+            60,
+            59,
+            60,
+            60,
+            42,
+            43,
+            35,
+            34,
+            62,
+            37,
+            45,
+            41,
+            61,
+            63,
+            4,
+            55,
+            59,
+            17,
+            53,
+            54,
+            43,
+            59,
+            57,
+            58,
+            63,
+            2,
+            63,
+            61,
+            32,
+            29,
+            26,
+            26,
+            49,
+            47,
+            59,
+            50,
+            59,
+            43,
+            62,
+            3,
+            46,
+            60,
+            61,
+            62,
+            52,
+            14,
+            46,
+            58,
+            26,
+            8,
+            56,
+            63,
+            63,
+            59,
+            36,
+            29,
+            58,
+            54,
+            59,
+            63,
+            59,
+            47,
+            47,
+            59,
+            42,
+            60,
+            59,
+            54,
+            42,
+            1,
+            3,
+            59,
+            45,
+            39,
+            39,
+            14,
+            0,
+            27,
+            33,
+            52,
+            62,
+            62,
+            60,
+            63,
+            39,
+            46,
+            45,
+            58,
+            53,
+            63,
+            59,
+            60,
+            26,
+            48,
+            62,
+            60,
+            26,
+            49,
+            20,
+            43,
+            1,
+            58,
+            58,
+            0,
+            27,
+            58,
+            26,
+            42,
+            54,
+            45,
+            46,
+            49,
+            60,
+            63,
+            60,
+            50,
+            38,
+            59,
+            59,
+            47,
+            62,
+            58,
+            63,
+            59,
+            32,
+            55,
+            61,
+            26,
+            63,
+            57,
+            58,
+            53,
+            44,
+            56,
+            61,
+            26,
+            34,
+            56,
+            60,
+            32,
+            58,
+            49,
+            26,
+            61,
+            60,
+            29,
+            62,
+            48,
+            59,
+            38,
+            59,
+            59,
+            10,
+            45,
+            30,
+            26,
+            56,
+            48,
+            62
+          ],
+          "prio": [
+            8.0,
+            18.0,
+            9.0,
+            1.0,
+            26.0,
+            15.0,
+            18.0,
+            2.0,
+            51.0,
+            11.0,
+            7.0,
+            11.0,
+            13.0,
+            19.0,
+            4.0,
+            69.0,
+            12.0,
+            8.0,
+            28.0,
+            7.0,
+            27.0,
+            32.0,
+            14.0,
+            37.0,
+            13.0,
+            1.0,
+            10.0,
+            21.0,
+            14.0,
+            6.0,
+            56.0,
+            7.0,
+            1.0,
+            11.0,
+            12.0,
+            0.0,
+            51.0,
+            34.0,
+            0.0,
+            13.0,
+            8.0,
+            1.0,
+            10.0,
+            0.0,
+            12.0,
+            31.0,
+            0.0,
+            11.0,
+            0.0,
+            36.0,
+            49.0,
+            0.0,
+            32.0,
+            1.0,
+            4.0,
+            4.0,
+            6.0,
+            5.0,
+            3.0,
+            8.0,
+            2.0,
+            20.0,
+            0.0,
+            2.0,
+            13.0,
+            12.0,
+            8.0,
+            40.0,
+            26.0,
+            59.0,
+            0.0,
+            10.0,
+            33.0,
+            0.0,
+            2.0,
+            52.0,
+            11.0,
+            13.0,
+            7.0,
+            2.0,
+            34.0,
+            0.0,
+            15.0,
+            1.0,
+            9.0,
+            3.0,
+            2.0,
+            35.0,
+            6.0,
+            2.0,
+            22.0,
+            6.0,
+            9.0,
+            9.0,
+            22.0,
+            12.0,
+            7.0,
+            14.0,
+            0.0,
+            35.0,
+            61.0,
+            15.0,
+            2.0,
+            0.0,
+            14.0,
+            0.0,
+            24.0,
+            38.0,
+            2.0,
+            3.0,
+            17.0,
+            4.0,
+            2.0,
+            40.0,
+            21.0,
+            1.0,
+            16.0,
+            35.0,
+            23.0,
+            15.0,
+            31.0,
+            30.0,
+            2.0,
+            1.0,
+            0.0,
+            5.0,
+            21.0,
+            24.0,
+            3.0,
+            24.0,
+            7.0,
+            11.0,
+            57.0,
+            0.0,
+            8.0,
+            1.0,
+            55.0,
+            3.0,
+            5.0,
+            5.0,
+            17.0,
+            1.0,
+            10.0,
+            4.0,
+            1.0,
+            18.0,
+            12.0,
+            2.0,
+            5.0,
+            6.0,
+            7.0,
+            5.0,
+            26.0,
+            50.0,
+            2.0,
+            15.0,
+            43.0,
+            32.0,
+            34.0,
+            44.0,
+            64.0,
+            2.0,
+            11.0,
+            14.0,
+            20.0,
+            1.0,
+            15.0,
+            2.0,
+            3.0,
+            2.0,
+            58.0,
+            53.0,
+            7.0,
+            23.0,
+            6.0,
+            0.0,
+            14.0,
+            34.0,
+            1.0,
+            5.0,
+            19.0,
+            60.0,
+            17.0,
+            62.0,
+            9.0,
+            2.0,
+            14.0,
+            8.0,
+            11.0,
+            7.0,
+            0.0,
+            14.0,
+            2.0,
+            53.0,
+            8.0,
+            50.0,
+            2.0,
+            42.0,
+            1.0,
+            5.0,
+            11.0,
+            47.0,
+            27.0,
+            33.0,
+            5.0,
+            6.0,
+            20.0,
+            7.0,
+            0.0,
+            6.0,
+            4.0,
+            7.0,
+            30.0,
+            5.0,
+            48.0,
+            48.0,
+            40.0,
+            3.0,
+            13.0,
+            23.0,
+            15.0,
+            12.0,
+            4.0,
+            60.0,
+            2.0,
+            1.0,
+            2.0,
+            68.0,
+            7.0,
+            0.0,
+            15.0,
+            1.0,
+            0.0,
+            9.0,
+            23.0,
+            13.0,
+            41.0,
+            4.0,
+            28.0,
+            29.0,
+            2.0,
+            24.0,
+            2.0,
+            25.0,
+            66.0,
+            22.0,
+            8.0,
+            19.0,
+            44.0,
+            0.0,
+            43.0,
+            37.0,
+            29.0,
+            55.0,
+            37.0,
+            6.0,
+            50.0,
+            59.0,
+            5.0,
+            2.0,
+            42.0,
+            29.0,
+            13.0,
+            36.0,
+            42.0,
+            11.0,
+            1.0,
+            65.0,
+            30.0,
+            7.0,
+            0.0,
+            23.0,
+            8.0,
+            2.0,
+            16.0,
+            5.0,
+            24.0,
+            18.0,
+            5.0,
+            3.0,
+            18.0,
+            47.0,
+            4.0,
+            5.0,
+            2.0,
+            9.0,
+            36.0,
+            10.0,
+            3.0,
+            11.0,
+            27.0,
+            17.0,
+            21.0,
+            5.0,
+            37.0,
+            42.0,
+            7.0,
+            20.0,
+            6.0,
+            3.0,
+            43.0,
+            7.0,
+            21.0,
+            39.0,
+            28.0,
+            27.0,
+            5.0,
+            10.0,
+            0.0,
+            17.0,
+            42.0,
+            8.0,
+            6.0,
+            58.0,
+            1.0,
+            3.0,
+            4.0,
+            6.0,
+            23.0,
+            9.0,
+            12.0,
+            29.0,
+            13.0,
+            0.0,
+            8.0,
+            6.0,
+            0.0,
+            1.0,
+            15.0,
+            31.0,
+            11.0,
+            8.0,
+            45.0,
+            12.0,
+            4.0,
+            12.0,
+            1.0,
+            11.0,
+            7.0,
+            11.0,
+            14.0,
+            1.0,
+            36.0,
+            6.0,
+            1.0,
+            26.0,
+            15.0,
+            4.0,
+            56.0,
+            7.0,
+            22.0,
+            10.0,
+            1.0,
+            22.0,
+            0.0,
+            44.0,
+            4.0,
+            3.0,
+            17.0,
+            17.0,
+            15.0,
+            57.0,
+            13.0,
+            22.0,
+            1.0,
+            14.0,
+            61.0,
+            40.0,
+            2.0,
+            16.0,
+            0.0,
+            0.0,
+            4.0,
+            59.0,
+            0.0,
+            5.0,
+            4.0,
+            12.0,
+            16.0,
+            9.0,
+            9.0,
+            14.0,
+            8.0,
+            52.0,
+            2.0,
+            5.0,
+            12.0,
+            28.0,
+            10.0,
+            7.0,
+            25.0,
+            1.0,
+            24.0,
+            32.0,
+            0.0,
+            29.0,
+            0.0,
+            20.0,
+            13.0,
+            49.0,
+            56.0,
+            9.0,
+            6.0,
+            11.0,
+            1.0,
+            22.0,
+            4.0,
+            4.0,
+            46.0,
+            4.0,
+            3.0,
+            10.0,
+            17.0,
+            1.0,
+            54.0,
+            3.0,
+            10.0,
+            41.0,
+            0.0,
+            18.0,
+            7.0,
+            42.0,
+            5.0,
+            14.0,
+            4.0,
+            43.0,
+            5.0,
+            18.0,
+            3.0,
+            2.0,
+            21.0,
+            41.0,
+            5.0,
+            5.0,
+            10.0,
+            10.0,
+            19.0,
+            6.0,
+            21.0,
+            4.0,
+            7.0,
+            5.0,
+            51.0,
+            5.0,
+            1.0,
+            46.0,
+            19.0,
+            19.0,
+            16.0,
+            39.0,
+            14.0,
+            23.0,
+            6.0,
+            9.0,
+            17.0,
+            6.0,
+            6.0,
+            18.0,
+            47.0,
+            19.0,
+            19.0,
+            3.0,
+            1.0,
+            7.0,
+            10.0,
+            15.0,
+            11.0,
+            48.0,
+            6.0,
+            8.0,
+            8.0,
+            29.0,
+            15.0,
+            46.0,
+            0.0,
+            9.0,
+            31.0,
+            8.0,
+            17.0,
+            13.0,
+            4.0,
+            15.0,
+            21.0,
+            60.0,
+            34.0,
+            5.0,
+            9.0,
+            1.0,
+            26.0,
+            5.0,
+            25.0,
+            3.0,
+            25.0,
+            3.0,
+            4.0,
+            30.0,
+            21.0,
+            10.0,
+            5.0,
+            0.0,
+            1.0,
+            16.0,
+            9.0,
+            1.0,
+            45.0,
+            17.0,
+            38.0,
+            4.0,
+            9.0,
+            12.0,
+            0.0,
+            10.0,
+            44.0,
+            18.0,
+            6.0,
+            39.0,
+            15.0,
+            14.0,
+            11.0,
+            49.0,
+            6.0,
+            6.0,
+            23.0,
+            8.0,
+            24.0,
+            41.0,
+            1.0,
+            11.0,
+            23.0,
+            3.0,
+            2.0,
+            67.0,
+            15.0,
+            19.0,
+            1.0,
+            4.0,
+            12.0,
+            46.0,
+            17.0,
+            8.0,
+            13.0,
+            2.0,
+            3.0,
+            9.0,
+            23.0,
+            15.0,
+            30.0,
+            2.0,
+            3.0,
+            25.0,
+            38.0,
+            19.0,
+            22.0,
+            2.0,
+            34.0,
+            1.0,
+            47.0,
+            7.0,
+            3.0,
+            2.0,
+            46.0,
+            38.0,
+            1.0,
+            11.0,
+            5.0,
+            5.0,
+            24.0,
+            6.0,
+            20.0,
+            0.0,
+            5.0,
+            13.0,
+            7.0,
+            6.0,
+            36.0,
+            25.0,
+            19.0,
+            5.0,
+            26.0,
+            9.0,
+            15.0,
+            2.0,
+            22.0,
+            11.0,
+            8.0,
+            1.0,
+            1.0,
+            0.0,
+            3.0,
+            1.0,
+            22.0,
+            1.0,
+            13.0,
+            6.0,
+            14.0,
+            6.0,
+            9.0,
+            27.0,
+            33.0,
+            18.0,
+            8.0,
+            9.0,
+            9.0,
+            2.0,
+            7.0,
+            38.0,
+            3.0,
+            0.0,
+            24.0,
+            55.0,
+            32.0,
+            2.0,
+            5.0,
+            41.0,
+            6.0,
+            45.0,
+            34.0,
+            0.0,
+            18.0,
+            5.0,
+            1.0,
+            36.0,
+            4.0,
+            21.0,
+            51.0,
+            13.0,
+            6.0,
+            12.0,
+            10.0,
+            24.0,
+            0.0,
+            16.0,
+            28.0,
+            1.0,
+            8.0,
+            9.0,
+            10.0,
+            21.0,
+            2.0,
+            12.0,
+            19.0,
+            43.0,
+            1.0,
+            53.0,
+            8.0,
+            22.0,
+            63.0,
+            16.0,
+            3.0,
+            33.0,
+            4.0,
+            4.0,
+            13.0,
+            27.0,
+            32.0,
+            14.0,
+            3.0,
+            0.0,
+            18.0,
+            1.0,
+            9.0,
+            4.0,
+            17.0,
+            16.0,
+            3.0,
+            10.0,
+            0.0,
+            45.0,
+            8.0,
+            50.0,
+            39.0,
+            3.0,
+            28.0,
+            6.0,
+            4.0,
+            4.0,
+            3.0,
+            3.0,
+            9.0,
+            4.0,
+            11.0,
+            3.0,
+            16.0,
+            18.0,
+            10.0,
+            16.0,
+            0.0,
+            26.0,
+            2.0,
+            27.0,
+            26.0,
+            37.0,
+            8.0,
+            11.0,
+            6.0,
+            2.0,
+            1.0,
+            0.0,
+            15.0,
+            0.0,
+            5.0,
+            14.0,
+            20.0,
+            7.0,
+            6.0,
+            58.0,
+            10.0,
+            1.0,
+            4.0,
+            16.0,
+            2.0,
+            20.0,
+            2.0,
+            18.0,
+            3.0,
+            3.0,
+            2.0,
+            21.0,
+            0.0,
+            1.0,
+            20.0,
+            0.0,
+            4.0,
+            33.0,
+            18.0,
+            2.0,
+            4.0,
+            0.0,
+            7.0,
+            10.0,
+            1.0,
+            8.0,
+            17.0,
+            7.0,
+            24.0,
+            25.0,
+            20.0,
+            12.0,
+            18.0,
+            3.0,
+            30.0,
+            14.0,
+            10.0,
+            13.0,
+            11.0,
+            22.0,
+            47.0,
+            8.0,
+            6.0,
+            26.0,
+            5.0,
+            13.0,
+            33.0,
+            31.0,
+            0.0,
+            40.0,
+            6.0,
+            7.0,
+            28.0,
+            21.0,
+            4.0,
+            2.0,
+            6.0,
+            3.0,
+            4.0,
+            16.0,
+            11.0,
+            4.0,
+            16.0,
+            32.0,
+            3.0,
+            7.0,
+            0.0,
+            22.0,
+            25.0,
+            29.0,
+            11.0,
+            27.0,
+            3.0,
+            4.0,
+            16.0,
+            25.0,
+            10.0,
+            1.0,
+            12.0,
+            52.0,
+            1.0,
+            4.0,
+            29.0,
+            1.0,
+            7.0,
+            4.0,
+            41.0,
+            1.0,
+            2.0,
+            26.0,
+            9.0,
+            12.0,
+            4.0,
+            31.0,
+            3.0,
+            6.0,
+            48.0,
+            34.0,
+            35.0,
+            9.0,
+            63.0,
+            9.0,
+            18.0,
+            1.0,
+            0.0,
+            27.0,
+            19.0,
+            40.0,
+            3.0,
+            8.0,
+            9.0,
+            0.0,
+            0.0,
+            16.0,
+            20.0,
+            1.0,
+            3.0,
+            38.0,
+            0.0,
+            1.0,
+            1.0,
+            12.0,
+            37.0,
+            8.0,
+            16.0,
+            17.0,
+            8.0,
+            7.0,
+            4.0,
+            8.0,
+            49.0,
+            43.0,
+            14.0,
+            14.0,
+            63.0,
+            13.0,
+            54.0,
+            6.0,
+            44.0,
+            1.0,
+            0.0,
+            2.0,
+            2.0,
+            0.0,
+            2.0,
+            0.0,
+            3.0,
+            21.0,
+            33.0,
+            2.0,
+            16.0,
+            57.0,
+            3.0,
+            20.0,
+            3.0,
+            2.0,
+            31.0,
+            4.0,
+            47.0,
+            36.0,
+            3.0,
+            39.0,
+            45.0,
+            7.0,
+            6.0,
+            18.0,
+            3.0,
+            8.0,
+            13.0,
+            5.0,
+            3.0,
+            62.0,
+            10.0,
+            48.0,
+            2.0,
+            10.0,
+            64.0,
+            15.0,
+            29.0,
+            16.0,
+            4.0,
+            2.0,
+            20.0,
+            28.0,
+            3.0,
+            11.0,
+            23.0,
+            20.0,
+            13.0,
+            3.0,
+            7.0,
+            24.0,
+            18.0,
+            45.0,
+            35.0,
+            23.0,
+            16.0,
+            4.0,
+            17.0,
+            7.0,
+            17.0,
+            35.0,
+            16.0,
+            4.0,
+            5.0,
+            0.0,
+            38.0,
+            19.0,
+            5.0,
+            1.0,
+            2.0,
+            12.0,
+            1.0,
+            3.0,
+            4.0,
+            30.0,
+            25.0,
+            62.0,
+            44.0,
+            0.0,
+            3.0,
+            12.0,
+            9.0,
+            25.0,
+            46.0,
+            9.0,
+            28.0,
+            8.0,
+            17.0,
+            39.0,
+            20.0,
+            15.0,
+            14.0,
+            0.0,
+            5.0,
+            4.0,
+            49.0,
+            30.0,
+            14.0,
+            13.0,
+            12.0,
+            17.0,
+            9.0,
+            0.0,
+            15.0,
+            18.0,
+            3.0,
+            54.0,
+            17.0,
+            31.0,
+            8.0,
+            5.0,
+            7.0,
+            48.0,
+            5.0,
+            2.0,
+            27.0,
+            32.0,
+            19.0,
+            3.0,
+            3.0,
+            28.0,
+            22.0,
+            37.0,
+            19.0,
+            35.0,
+            0.0,
+            0.0,
+            1.0,
+            12.0,
+            7.0,
+            0.0,
+            7.0,
+            39.0,
+            5.0,
+            2.0,
+            21.0,
+            25.0,
+            6.0,
+            3.0,
+            5.0,
+            23.0,
+            16.0,
+            61.0,
+            1.0,
+            10.0,
+            33.0,
+            2.0,
+            10.0,
+            1.0,
+            10.0,
+            19.0,
+            20.0,
+            49.0
+          ]
+        },
+        "final_source": "final",
+        "metrics": {
+          "makespan": 1135.6765926615394,
+          "cost": 7427.377228903779,
+          "di": 1.3695009141233798,
+          "avg_rt": 211.54582107500264,
+          "sla": 0.06252478353961509,
+          "sla_violations": 59,
+          "avg_tardiness": 14.606598319717719,
+          "penalty": 0.0,
+          "ru": 0.6186026497871107,
+          "throughput": 0.8805323685120853,
+          "vm_busy": [
+            436.2221542349838,
+            278.6865284071353,
+            192.5784252583195,
+            258.99559929815973,
+            505.12417573859506,
+            168.5960252493731,
+            189.91994911014623,
+            282.79717129297353,
+            308.913222382717,
+            346.22103935974985,
+            375.59899139666504,
+            949.0002596154616,
+            904.1352915397083,
+            360.93269568993935,
+            166.70536840720257,
+            1058.7250260994115,
+            452.68596518062174,
+            999.349229133676,
+            303.42143851785926,
+            272.19592065138204,
+            178.77571485770315,
+            996.2537656878765,
+            838.5373720780146,
+            271.2266310068911,
+            172.34171489620473,
+            821.3938494537852,
+            996.3735748631699,
+            702.14071767474,
+            780.795197675676,
+            999.8690966455736,
+            1083.6705905582962,
+            666.937029052465,
+            1085.359626732832,
+            1128.824337178497,
+            661.2282906120978,
+            729.8661923619587,
+            894.3255646833534,
+            550.0645183405472,
+            536.7608462914458,
+            677.481889274738,
+            1057.0092105883364,
+            1037.4021965130971,
+            273.05171627425847,
+            728.8103866963577,
+            907.4070194383316,
+            968.0182730128807,
+            1020.4087980815178,
+            707.9307708179217,
+            791.6170271452186,
+            733.0200127201465,
+            779.4112809219057,
+            968.2930313723562,
+            1068.3611643750198,
+            976.9138795741134,
+            759.7134134545727,
+            753.4819514964902,
+            862.836831775323,
+            761.386142169519,
+            1083.2536776985596,
+            1056.4744201083126,
+            997.4292065090542,
+            984.0212942016794,
+            1119.4423716392212,
+            983.358096309878
+          ],
+          "vm_completion": [
+            436.2221542349838,
+            278.68652840713537,
+            192.5784252583195,
+            258.99559929815973,
+            505.12417573859506,
+            168.5960252493731,
+            189.91994911014623,
+            282.79717129297353,
+            308.913222382717,
+            346.22103935974985,
+            375.59899139666504,
+            949.0002596154616,
+            904.1352915397083,
+            360.93269568993935,
+            166.70536840720257,
+            1058.7250260994115,
+            452.6859651806218,
+            999.349229133676,
+            303.4214385178592,
+            272.19592065138204,
+            178.77571485770312,
+            996.2537656878765,
+            838.5373720780146,
+            271.2266310068911,
+            172.34171489620476,
+            821.3938494537852,
+            996.3735748631698,
+            702.1407176747402,
+            780.7951976756761,
+            999.8690966455737,
+            1083.6705905582962,
+            666.937029052465,
+            1085.359626732832,
+            1128.824337178497,
+            661.2282906120979,
+            729.8661923619588,
+            894.3255646833534,
+            550.0645183405472,
+            536.7608462914459,
+            677.4818892747381,
+            1057.0092105883364,
+            1037.4021965130971,
+            273.0517162742585,
+            728.8103866963575,
+            907.4070194383318,
+            995.5275933573339,
+            1090.9599119742588,
+            798.9647217264821,
+            954.962627406928,
+            774.6548258679746,
+            1093.343344664997,
+            995.7575296626601,
+            1078.255970614935,
+            1015.7210388199667,
+            946.6024151295485,
+            785.584799131024,
+            1033.3201481321958,
+            847.488263034114,
+            1100.8042837476255,
+            1134.8785613269256,
+            1113.413696080523,
+            1022.6350534711831,
+            1135.6765926615394,
+            1009.6739507773466
+          ],
+          "deadline_ok": true,
+          "cost_ok": true
+        },
+        "trace": [
+          [
+            1,
+            1.237477323350849
+          ],
+          [
+            2,
+            1.1280683795059518
+          ],
+          [
+            9,
+            0.9896283585735896
+          ],
+          [
+            15,
+            0.9887303183590435
+          ],
+          [
+            17,
+            0.988692609369436
+          ],
+          [
+            18,
+            0.9880902930171886
+          ],
+          [
+            19,
+            0.9878361497213334
+          ],
+          [
+            21,
+            0.9868417776710771
+          ],
+          [
+            25,
+            0.9865549151676761
+          ],
+          [
+            29,
+            0.9864541786169367
+          ],
+          [
+            31,
+            0.9858813668162512
+          ],
+          [
+            35,
+            0.9858804919953116
+          ],
+          [
+            37,
+            0.9853227609089498
+          ],
+          [
+            38,
+            0.9845662548984395
+          ],
+          [
+            45,
+            0.9836786676177068
+          ],
+          [
+            51,
+            0.9836590917841661
+          ],
+          [
+            61,
+            0.9831043058820457
+          ],
+          [
+            66,
+            0.9829586626245886
+          ],
+          [
+            70,
+            0.98295842555511
+          ],
+          [
+            78,
+            0.9820506688702015
+          ],
+          [
+            83,
+            0.9819711666426956
+          ],
+          [
+            85,
+            0.9819477789489905
+          ],
+          [
+            88,
+            0.9819428078032997
+          ],
+          [
+            90,
+            0.9819290071070524
+          ],
+          [
+            93,
+            0.9819266835777751
+          ],
+          [
+            98,
+            0.9819247325962792
+          ],
+          [
+            100,
+            0.9816326112297886
+          ],
+          [
+            101,
+            0.9794264000363797
+          ],
+          [
+            103,
+            0.9547298174575785
+          ],
+          [
+            105,
+            0.9345048283739799
+          ],
+          [
+            110,
+            0.9339111863689546
+          ],
+          [
+            113,
+            0.8880354167564796
+          ],
+          [
+            119,
+            0.8880348722143573
+          ],
+          [
+            121,
+            0.8880304848261777
+          ],
+          [
+            134,
+            0.8876320587062672
+          ],
+          [
+            143,
+            0.8835582791059886
+          ],
+          [
+            145,
+            0.8834716920079999
+          ],
+          [
+            149,
+            0.8831442816176789
+          ],
+          [
+            156,
+            0.8831420774922997
+          ],
+          [
+            157,
+            0.8824541140905282
+          ],
+          [
+            159,
+            0.879693213874906
+          ],
+          [
+            161,
+            0.8796913280157396
+          ],
+          [
+            162,
+            0.8784813487920766
+          ],
+          [
+            165,
+            0.8225765185640963
+          ],
+          [
+            170,
+            0.8214318482613956
+          ],
+          [
+            174,
+            0.821395272347989
+          ],
+          [
+            190,
+            0.8211189713494229
+          ],
+          [
+            193,
+            0.8202314188721247
+          ],
+          [
+            196,
+            0.8199297472529026
+          ],
+          [
+            199,
+            0.8198547963653485
+          ],
+          [
+            203,
+            0.8198544115717212
+          ],
+          [
+            217,
+            0.765436108671938
+          ],
+          [
+            223,
+            0.7615858822417115
+          ],
+          [
+            229,
+            0.7615851841946766
+          ],
+          [
+            234,
+            0.7473448491548141
+          ],
+          [
+            242,
+            0.7472666943813091
+          ],
+          [
+            259,
+            0.7464224600752429
+          ],
+          [
+            262,
+            0.7460305721700937
+          ],
+          [
+            263,
+            0.7443071806798047
+          ],
+          [
+            264,
+            0.724142423155317
+          ],
+          [
+            268,
+            0.7241216628514462
+          ],
+          [
+            269,
+            0.7241128899842899
+          ],
+          [
+            270,
+            0.7160573788971758
+          ],
+          [
+            275,
+            0.7160566094601646
+          ],
+          [
+            297,
+            0.6727130619464947
+          ],
+          [
+            313,
+            0.669221516904038
+          ],
+          [
+            325,
+            0.6687147192861032
+          ],
+          [
+            329,
+            0.6686420776894614
+          ],
+          [
+            331,
+            0.6684171876022272
+          ],
+          [
+            334,
+            0.6437441326322084
+          ],
+          [
+            335,
+            0.6322013864758849
+          ],
+          [
+            337,
+            0.6096531740704203
+          ],
+          [
+            342,
+            0.6096525630025036
+          ],
+          [
+            347,
+            0.6096453669724073
+          ],
+          [
+            348,
+            0.6084227243543351
+          ],
+          [
+            353,
+            0.6075331839813007
+          ],
+          [
+            361,
+            0.606226966967107
+          ],
+          [
+            366,
+            0.6062267685636991
+          ],
+          [
+            368,
+            0.6062250338965938
+          ],
+          [
+            378,
+            0.605537464499404
+          ],
+          [
+            383,
+            0.6055371886427019
+          ],
+          [
+            388,
+            0.6055371516132368
+          ],
+          [
+            389,
+            0.6055362040662873
+          ],
+          [
+            390,
+            0.6053656512376491
+          ],
+          [
+            393,
+            0.6053647218163398
+          ],
+          [
+            396,
+            0.605058027131268
+          ],
+          [
+            433,
+            0.6050466199333557
+          ],
+          [
+            439,
+            0.604419178351528
+          ],
+          [
+            442,
+            0.604110033989909
+          ],
+          [
+            445,
+            0.6041073411387836
+          ],
+          [
+            463,
+            0.6038047427801028
+          ],
+          [
+            465,
+            0.6038036958114972
+          ],
+          [
+            469,
+            0.603803664625884
+          ],
+          [
+            477,
+            0.6037815264463353
+          ],
+          [
+            492,
+            0.6036465585641335
+          ],
+          [
+            493,
+            0.5972624530779234
+          ],
+          [
+            497,
+            0.5941004145867455
+          ],
+          [
+            501,
+            0.594089900892665
+          ],
+          [
+            506,
+            0.5940891263276541
+          ],
+          [
+            510,
+            0.5940681676986218
+          ],
+          [
+            519,
+            0.5933141099097563
+          ],
+          [
+            541,
+            0.5932610217792814
+          ],
+          [
+            545,
+            0.5932536308513063
+          ],
+          [
+            546,
+            0.5929575612116974
+          ],
+          [
+            550,
+            0.5929390196385788
+          ],
+          [
+            555,
+            0.5929376438322752
+          ],
+          [
+            569,
+            0.5890705635360463
+          ],
+          [
+            576,
+            0.5890697275536323
+          ],
+          [
+            589,
+            0.5889005368303498
+          ],
+          [
+            592,
+            0.5785324683518217
+          ],
+          [
+            602,
+            0.5783781271659142
+          ],
+          [
+            606,
+            0.5770585588180094
+          ],
+          [
+            618,
+            0.574854385856284
+          ],
+          [
+            622,
+            0.574852088395867
+          ],
+          [
+            630,
+            0.5748516774172565
+          ],
+          [
+            631,
+            0.5748495635574976
+          ],
+          [
+            634,
+            0.5741032836316541
+          ],
+          [
+            640,
+            0.5740970092405073
+          ],
+          [
+            644,
+            0.5740871523761638
+          ],
+          [
+            647,
+            0.5740871351825233
+          ],
+          [
+            648,
+            0.5738239236256866
+          ],
+          [
+            651,
+            0.5738238931365645
+          ],
+          [
+            654,
+            0.5735230530494186
+          ],
+          [
+            658,
+            0.5723040476735362
+          ],
+          [
+            662,
+            0.5722975097029238
+          ],
+          [
+            676,
+            0.5559112727412681
+          ],
+          [
+            677,
+            0.5539640172889742
+          ],
+          [
+            685,
+            0.5538751553060248
+          ],
+          [
+            702,
+            0.5430402427784793
+          ],
+          [
+            709,
+            0.5429705549869729
+          ],
+          [
+            728,
+            0.5419827629951066
+          ],
+          [
+            731,
+            0.5419817560642649
+          ],
+          [
+            741,
+            0.5417063437503667
+          ],
+          [
+            747,
+            0.5408451601320532
+          ],
+          [
+            750,
+            0.5401641373573046
+          ],
+          [
+            754,
+            0.5401594894796062
+          ],
+          [
+            777,
+            0.5400430373423853
+          ],
+          [
+            787,
+            0.5400428619736846
+          ],
+          [
+            790,
+            0.5397485846148585
+          ],
+          [
+            831,
+            0.5396445353475114
+          ],
+          [
+            859,
+            0.5391258835417712
+          ],
+          [
+            863,
+            0.5391257141244267
+          ],
+          [
+            866,
+            0.5350640638022959
+          ],
+          [
+            871,
+            0.5348479419140799
+          ],
+          [
+            873,
+            0.5347768923641785
+          ],
+          [
+            887,
+            0.5299787078090703
+          ],
+          [
+            891,
+            0.52997823547108
+          ],
+          [
+            905,
+            0.5296176467402195
+          ],
+          [
+            909,
+            0.5116857326601246
+          ],
+          [
+            914,
+            0.5116857313605896
+          ],
+          [
+            917,
+            0.5116855480724273
+          ],
+          [
+            923,
+            0.5116743383602078
+          ],
+          [
+            931,
+            0.5115351603460472
+          ],
+          [
+            937,
+            0.511534774415416
+          ],
+          [
+            942,
+            0.5104212709948039
+          ],
+          [
+            946,
+            0.5104210142485403
+          ],
+          [
+            947,
+            0.5104208127398493
+          ],
+          [
+            950,
+            0.5104206547417284
+          ],
+          [
+            960,
+            0.5102713694948675
+          ],
+          [
+            961,
+            0.5102701396044922
+          ],
+          [
+            979,
+            0.5099180883628381
+          ],
+          [
+            988,
+            0.5099173012301113
+          ],
+          [
+            989,
+            0.45919925001096357
+          ],
+          [
+            995,
+            0.45919826707570727
+          ],
+          [
+            1011,
+            0.4591947767681237
+          ],
+          [
+            1013,
+            0.45832521975786294
+          ],
+          [
+            1018,
+            0.45832502485303084
+          ],
+          [
+            1024,
+            0.45831804986082075
+          ],
+          [
+            1028,
+            0.458116886516426
+          ],
+          [
+            1031,
+            0.4581167787211426
+          ],
+          [
+            1034,
+            0.4570762255596693
+          ],
+          [
+            1037,
+            0.45707605460865147
+          ],
+          [
+            1038,
+            0.4568962662344688
+          ],
+          [
+            1042,
+            0.4568955249939831
+          ],
+          [
+            1059,
+            0.45688413783269677
+          ],
+          [
+            1075,
+            0.4485382203257734
+          ],
+          [
+            1076,
+            0.44793675703640634
+          ],
+          [
+            1086,
+            0.44736107350720167
+          ],
+          [
+            1091,
+            0.44736062320015624
+          ],
+          [
+            1121,
+            0.44657630098546536
+          ],
+          [
+            1126,
+            0.44653985395399637
+          ],
+          [
+            1131,
+            0.4464862325170395
+          ],
+          [
+            1135,
+            0.4462224716042744
+          ],
+          [
+            1136,
+            0.4456500936223002
+          ],
+          [
+            1143,
+            0.44564974913029015
+          ],
+          [
+            1144,
+            0.4456455126949724
+          ],
+          [
+            1151,
+            0.4454640987596845
+          ],
+          [
+            1159,
+            0.44523486328116674
+          ],
+          [
+            1163,
+            0.44523437112732095
+          ],
+          [
+            1167,
+            0.44514053664464814
+          ],
+          [
+            1174,
+            0.4448972485780982
+          ],
+          [
+            1194,
+            0.4448960008457847
+          ],
+          [
+            1199,
+            0.44475015456881223
+          ],
+          [
+            1207,
+            0.4422170892434623
+          ],
+          [
+            1230,
+            0.44203139357244686
+          ],
+          [
+            1240,
+            0.44201139568768416
+          ],
+          [
+            1251,
+            0.4415739522217876
+          ],
+          [
+            1256,
+            0.44126446675270437
+          ],
+          [
+            1258,
+            0.44126287358990957
+          ],
+          [
+            1263,
+            0.44126255607861276
+          ],
+          [
+            1266,
+            0.4412554387096965
+          ],
+          [
+            1267,
+            0.4400912827256362
+          ],
+          [
+            1271,
+            0.44009126228225937
+          ],
+          [
+            1273,
+            0.4397954325046802
+          ],
+          [
+            1281,
+            0.4362664534012855
+          ],
+          [
+            1285,
+            0.4355159518120182
+          ],
+          [
+            1289,
+            0.4313418359260135
+          ],
+          [
+            1294,
+            0.4313331744073119
+          ],
+          [
+            1299,
+            0.431332821210501
+          ],
+          [
+            1304,
+            0.4312958460138154
+          ],
+          [
+            1310,
+            0.4268005790052505
+          ],
+          [
+            1315,
+            0.3944098474370585
+          ],
+          [
+            1317,
+            0.39440942688136527
+          ],
+          [
+            1318,
+            0.3935973631861972
+          ],
+          [
+            1322,
+            0.39359252797585775
+          ],
+          [
+            1353,
+            0.3935451085480286
+          ],
+          [
+            1356,
+            0.3922595593053228
+          ],
+          [
+            1359,
+            0.3918164694897142
+          ],
+          [
+            1364,
+            0.39181606559782967
+          ],
+          [
+            1368,
+            0.3910298492766465
+          ],
+          [
+            1369,
+            0.390997841962304
+          ],
+          [
+            1376,
+            0.3908230206398795
+          ],
+          [
+            1379,
+            0.3908222937329254
+          ],
+          [
+            1383,
+            0.3908221758571651
+          ],
+          [
+            1389,
+            0.38483649339384374
+          ],
+          [
+            1394,
+            0.3848317746732959
+          ],
+          [
+            1398,
+            0.38483129036169994
+          ],
+          [
+            1399,
+            0.38483117466482264
+          ],
+          [
+            1400,
+            0.3848240976895886
+          ],
+          [
+            1401,
+            0.38480431053141934
+          ],
+          [
+            1416,
+            0.3845228999008503
+          ],
+          [
+            1417,
+            0.3842546337776955
+          ],
+          [
+            1419,
+            0.37959436678344327
+          ],
+          [
+            1424,
+            0.37959395669241547
+          ],
+          [
+            1427,
+            0.37959381705219725
+          ],
+          [
+            1431,
+            0.37929916662543856
+          ],
+          [
+            1433,
+            0.3789986946044146
+          ],
+          [
+            1439,
+            0.3789978726430703
+          ],
+          [
+            1444,
+            0.37899748850187154
+          ],
+          [
+            1450,
+            0.378997078383559
+          ],
+          [
+            1462,
+            0.37838155053745226
+          ],
+          [
+            1469,
+            0.3768908178753717
+          ],
+          [
+            1482,
+            0.3732647904433128
+          ],
+          [
+            1507,
+            0.37154208030131647
+          ],
+          [
+            1509,
+            0.36065217098852664
+          ],
+          [
+            1513,
+            0.3598418374054017
+          ],
+          [
+            1519,
+            0.3598386101419778
+          ],
+          [
+            1523,
+            0.35983839835032205
+          ],
+          [
+            1525,
+            0.3463624915999506
+          ],
+          [
+            1546,
+            0.34625636380900543
+          ],
+          [
+            1549,
+            0.3460387648161823
+          ],
+          [
+            1557,
+            0.34603648381535795
+          ],
+          [
+            1562,
+            0.34603622840420684
+          ],
+          [
+            1568,
+            0.3460356279003297
+          ],
+          [
+            1574,
+            0.3460354860680232
+          ],
+          [
+            1606,
+            0.345856664610601
+          ],
+          [
+            1611,
+            0.3458556924530429
+          ],
+          [
+            1615,
+            0.3458530416482153
+          ],
+          [
+            1619,
+            0.3441083972190015
+          ],
+          [
+            1623,
+            0.34389104153341743
+          ],
+          [
+            1627,
+            0.34374331856242596
+          ],
+          [
+            1637,
+            0.3432616265970245
+          ],
+          [
+            1644,
+            0.34324817343345543
+          ],
+          [
+            1646,
+            0.34324777728782113
+          ],
+          [
+            1649,
+            0.34324742083726556
+          ],
+          [
+            1657,
+            0.343135682391526
+          ],
+          [
+            1662,
+            0.34313544208861047
+          ],
+          [
+            1665,
+            0.34309658156978184
+          ],
+          [
+            1671,
+            0.34309420813686464
+          ],
+          [
+            1672,
+            0.34264171580623587
+          ],
+          [
+            1698,
+            0.34263464730022736
+          ],
+          [
+            1703,
+            0.3426263983141999
+          ],
+          [
+            1709,
+            0.3424164624693554
+          ],
+          [
+            1827,
+            0.3423601797805467
+          ],
+          [
+            1830,
+            0.3421847178680978
+          ],
+          [
+            1833,
+            0.34218469520119466
+          ],
+          [
+            1834,
+            0.34217190921177254
+          ],
+          [
+            1840,
+            0.34213637684878667
+          ],
+          [
+            1843,
+            0.34213632727516846
+          ],
+          [
+            1854,
+            0.3419124019162837
+          ],
+          [
+            1859,
+            0.3419074640552946
+          ],
+          [
+            1861,
+            0.34159709212107686
+          ],
+          [
+            1868,
+            0.341570330361819
+          ],
+          [
+            1871,
+            0.3415319908888335
+          ],
+          [
+            1875,
+            0.3415029148257862
+          ],
+          [
+            1886,
+            0.34149883051957297
+          ],
+          [
+            1890,
+            0.3414971284672664
+          ],
+          [
+            1959,
+            0.3414320717546565
+          ],
+          [
+            1963,
+            0.3414310028262123
+          ],
+          [
+            1965,
+            0.3414307209583613
+          ],
+          [
+            1970,
+            0.34081970486142876
+          ],
+          [
+            1973,
+            0.3407873458618242
+          ],
+          [
+            1979,
+            0.340784592229273
+          ],
+          [
+            1995,
+            0.3407746895854976
+          ],
+          [
+            2006,
+            0.3406756738766411
+          ],
+          [
+            2015,
+            0.34067528099844996
+          ],
+          [
+            2032,
+            0.34066745974893514
+          ],
+          [
+            2049,
+            0.34066714059442105
+          ],
+          [
+            2070,
+            0.34061617053427384
+          ],
+          [
+            2077,
+            0.34052252970414487
+          ],
+          [
+            2082,
+            0.3405220632420886
+          ],
+          [
+            2087,
+            0.3405202350642595
+          ],
+          [
+            2089,
+            0.34051857974755295
+          ],
+          [
+            2128,
+            0.34050114759300754
+          ],
+          [
+            2129,
+            0.34049343655342523
+          ],
+          [
+            2140,
+            0.34049214630552743
+          ],
+          [
+            2142,
+            0.3404869983169977
+          ],
+          [
+            2143,
+            0.3402566427195616
+          ],
+          [
+            2146,
+            0.3402566151973744
+          ],
+          [
+            2153,
+            0.3400222242271259
+          ],
+          [
+            2183,
+            0.33975295373846215
+          ],
+          [
+            2188,
+            0.33965247232410534
+          ],
+          [
+            2190,
+            0.33965221234077414
+          ],
+          [
+            2194,
+            0.33965215062415954
+          ],
+          [
+            2197,
+            0.33964981366897606
+          ],
+          [
+            2201,
+            0.33963973909809864
+          ],
+          [
+            2204,
+            0.33936567516411076
+          ],
+          [
+            2207,
+            0.3393655197467281
+          ],
+          [
+            2239,
+            0.3393208643594439
+          ],
+          [
+            2258,
+            0.3391638552407028
+          ],
+          [
+            2283,
+            0.3391543545979187
+          ],
+          [
+            2289,
+            0.33915403413142997
+          ],
+          [
+            2293,
+            0.33914579578631115
+          ],
+          [
+            2297,
+            0.3391445749935705
+          ],
+          [
+            2302,
+            0.33911261931580367
+          ],
+          [
+            2336,
+            0.33903162383487656
+          ],
+          [
+            2339,
+            0.3390228704430632
+          ],
+          [
+            2344,
+            0.33895322932242383
+          ],
+          [
+            2362,
+            0.3387357496385107
+          ],
+          [
+            2371,
+            0.3387267329015982
+          ],
+          [
+            2386,
+            0.33872078431834884
+          ],
+          [
+            2390,
+            0.3387180669095713
+          ],
+          [
+            2395,
+            0.3387164579551474
+          ],
+          [
+            2415,
+            0.33842734979651967
+          ],
+          [
+            2417,
+            0.33842682601746576
+          ],
+          [
+            2421,
+            0.3384216886530015
+          ],
+          [
+            2438,
+            0.3384196662673097
+          ],
+          [
+            2513,
+            0.33839184316679716
+          ],
+          [
+            2517,
+            0.33810619396847974
+          ],
+          [
+            2530,
+            0.3380986634392287
+          ],
+          [
+            2534,
+            0.3380135279160977
+          ],
+          [
+            2537,
+            0.33801322095978553
+          ],
+          [
+            2540,
+            0.3379228340310156
+          ],
+          [
+            2542,
+            0.33791899473345427
+          ],
+          [
+            2552,
+            0.3375945163781508
+          ],
+          [
+            2595,
+            0.3366872586791032
+          ],
+          [
+            2605,
+            0.33668609705638436
+          ],
+          [
+            2609,
+            0.3366420974277895
+          ],
+          [
+            2619,
+            0.33663198853225457
+          ],
+          [
+            2621,
+            0.33663128832258254
+          ],
+          [
+            2626,
+            0.3366311549246879
+          ],
+          [
+            2636,
+            0.33663090787010785
+          ],
+          [
+            2648,
+            0.33662124173118413
+          ],
+          [
+            2664,
+            0.33650721982887194
+          ],
+          [
+            2669,
+            0.3365041614471099
+          ],
+          [
+            2676,
+            0.33634277458833167
+          ],
+          [
+            2680,
+            0.33634236012005114
+          ],
+          [
+            2686,
+            0.3363127625678218
+          ],
+          [
+            2689,
+            0.3362912306450317
+          ],
+          [
+            2694,
+            0.3362911441142695
+          ],
+          [
+            2695,
+            0.3362740190768419
+          ],
+          [
+            2721,
+            0.3362728268752101
+          ],
+          [
+            2728,
+            0.3362447259797946
+          ],
+          [
+            2730,
+            0.3362431302503052
+          ],
+          [
+            2740,
+            0.33624205980776134
+          ],
+          [
+            2747,
+            0.3362418099057188
+          ],
+          [
+            2748,
+            0.33623550458651064
+          ],
+          [
+            2786,
+            0.3362289447282296
+          ],
+          [
+            2789,
+            0.3362176841215254
+          ],
+          [
+            2794,
+            0.3362175802668956
+          ],
+          [
+            2795,
+            0.33621721006149935
+          ],
+          [
+            2847,
+            0.3361249017388163
+          ],
+          [
+            2854,
+            0.33591998717290017
+          ],
+          [
+            2858,
+            0.3359191478201387
+          ],
+          [
+            2863,
+            0.33591861280992263
+          ],
+          [
+            2866,
+            0.33591811784830405
+          ],
+          [
+            2912,
+            0.3343368469076485
+          ],
+          [
+            2913,
+            0.33433628947901045
+          ],
+          [
+            2918,
+            0.3343353454913311
+          ],
+          [
+            2936,
+            0.334316873801841
+          ],
+          [
+            2937,
+            0.3343164134034541
+          ],
+          [
+            2939,
+            0.3342984895990194
+          ],
+          [
+            2969,
+            0.33429170540594866
+          ],
+          [
+            2985,
+            0.33376919250961523
+          ],
+          [
+            2990,
+            0.3337680696296068
+          ],
+          [
+            2991,
+            0.3337564165546457
+          ],
+          [
+            3001,
+            0.3337528295288643
+          ],
+          [
+            3010,
+            0.33375259420006687
+          ],
+          [
+            3012,
+            0.33374935319947474
+          ],
+          [
+            3015,
+            0.3337474429935297
+          ],
+          [
+            3023,
+            0.33373721542618084
+          ],
+          [
+            3029,
+            0.33316721169462965
+          ],
+          [
+            3038,
+            0.33316475206293444
+          ],
+          [
+            3069,
+            0.3329062798420568
+          ],
+          [
+            3075,
+            0.33290424265163443
+          ],
+          [
+            3079,
+            0.3328882819180724
+          ],
+          [
+            3119,
+            0.3328856295621151
+          ],
+          [
+            3164,
+            0.33200795853488047
+          ],
+          [
+            3184,
+            0.3312940015072398
+          ],
+          [
+            3186,
+            0.3312829765006309
+          ],
+          [
+            3187,
+            0.33109639355401665
+          ],
+          [
+            3190,
+            0.33109634937408283
+          ],
+          [
+            3191,
+            0.33109585720185786
+          ],
+          [
+            3226,
+            0.33094037263616943
+          ],
+          [
+            3232,
+            0.33094017027646566
+          ],
+          [
+            3233,
+            0.3309396540160702
+          ],
+          [
+            3237,
+            0.33093942066374393
+          ],
+          [
+            3239,
+            0.3308192936039288
+          ],
+          [
+            3348,
+            0.33081249999401946
+          ],
+          [
+            3350,
+            0.330787541069451
+          ],
+          [
+            3414,
+            0.3307075475078651
+          ],
+          [
+            3417,
+            0.3307074007995724
+          ],
+          [
+            3420,
+            0.3307069847518376
+          ],
+          [
+            3423,
+            0.33056221889258686
+          ],
+          [
+            3425,
+            0.330562206783937
+          ],
+          [
+            3429,
+            0.3304329462238784
+          ],
+          [
+            3436,
+            0.330432583498953
+          ],
+          [
+            3445,
+            0.330358127833372
+          ],
+          [
+            3447,
+            0.32935011205711484
+          ],
+          [
+            3449,
+            0.32933851918409474
+          ],
+          [
+            3453,
+            0.3293384957222987
+          ],
+          [
+            3457,
+            0.3293274707156897
+          ],
+          [
+            3467,
+            0.3293191903388294
+          ],
+          [
+            3471,
+            0.3293190583904052
+          ],
+          [
+            3485,
+            0.3293151087646198
+          ],
+          [
+            3499,
+            0.3272655432096452
+          ],
+          [
+            3502,
+            0.3272506451796523
+          ],
+          [
+            3506,
+            0.32721948936942175
+          ],
+          [
+            3507,
+            0.3266531336138307
+          ],
+          [
+            3515,
+            0.326617637109598
+          ],
+          [
+            3521,
+            0.3266173992410401
+          ],
+          [
+            3522,
+            0.3266171973726315
+          ],
+          [
+            3526,
+            0.3266170319338634
+          ],
+          [
+            3532,
+            0.3263966378480576
+          ],
+          [
+            3582,
+            0.32631378551164614
+          ],
+          [
+            3591,
+            0.32631107661964553
+          ],
+          [
+            3624,
+            0.3260720456694025
+          ],
+          [
+            3625,
+            0.3260716054385363
+          ],
+          [
+            3633,
+            0.32606688864139466
+          ],
+          [
+            3642,
+            0.32597552638188904
+          ],
+          [
+            3656,
+            0.32585608191403953
+          ],
+          [
+            3677,
+            0.3258130313770056
+          ],
+          [
+            3685,
+            0.3258125946447092
+          ],
+          [
+            3694,
+            0.32581250259969413
+          ],
+          [
+            3727,
+            0.32577125059540596
+          ],
+          [
+            3744,
+            0.32576908229009455
+          ],
+          [
+            3746,
+            0.3255030340616279
+          ],
+          [
+            3768,
+            0.3254811918551982
+          ],
+          [
+            3838,
+            0.32535238891047036
+          ],
+          [
+            3844,
+            0.3253523858075388
+          ],
+          [
+            3852,
+            0.32492367809120315
+          ],
+          [
+            3858,
+            0.32492202940883097
+          ],
+          [
+            3861,
+            0.3247235904713186
+          ],
+          [
+            3873,
+            0.3247150125159042
+          ],
+          [
+            3877,
+            0.32471466030655766
+          ],
+          [
+            3879,
+            0.32471395041624046
+          ],
+          [
+            3954,
+            0.32450337577540345
+          ],
+          [
+            3958,
+            0.3245021105981537
+          ],
+          [
+            3959,
+            0.3244996060132138
+          ],
+          [
+            3960,
+            0.32449565084422943
+          ],
+          [
+            3963,
+            0.32448196819706476
+          ],
+          [
+            3966,
+            0.3243680374388834
+          ],
+          [
+            3967,
+            0.32431781951677185
+          ],
+          [
+            3970,
+            0.32419857375401523
+          ],
+          [
+            4320,
+            0.32411916691708487
+          ],
+          [
+            4321,
+            0.32411891773153145
+          ],
+          [
+            4336,
+            0.3239697022696536
+          ],
+          [
+            4402,
+            0.3238073104833878
+          ],
+          [
+            4406,
+            0.3238072481121363
+          ],
+          [
+            4407,
+            0.3238068770631897
+          ],
+          [
+            4441,
+            0.3236759502488498
+          ],
+          [
+            4715,
+            0.3235422295335741
+          ],
+          [
+            4717,
+            0.3235156512042833
+          ],
+          [
+            4721,
+            0.32351550512239596
+          ],
+          [
+            4740,
+            0.323263192988737
+          ],
+          [
+            4741,
+            0.323263110724146
+          ],
+          [
+            4743,
+            0.3232627335971085
+          ],
+          [
+            4998,
+            0.3232192747184894
+          ],
+          [
+            5001,
+            0.3231608698977617
+          ],
+          [
+            5004,
+            0.32071857207979426
+          ],
+          [
+            5006,
+            0.3206937161343073
+          ],
+          [
+            5009,
+            0.32055551597326376
+          ],
+          [
+            5048,
+            0.3203107751124017
+          ],
+          [
+            5049,
+            0.32029041255991375
+          ],
+          [
+            5054,
+            0.32029039782023355
+          ],
+          [
+            5126,
+            0.3202578115768883
+          ],
+          [
+            5141,
+            0.31917529894777186
+          ],
+          [
+            5153,
+            0.31917517707302606
+          ],
+          [
+            5158,
+            0.31916305084799707
+          ],
+          [
+            5163,
+            0.31916164670125996
+          ],
+          [
+            5242,
+            0.3191536034536892
+          ],
+          [
+            5245,
+            0.31915090849026234
+          ],
+          [
+            5355,
+            0.31912190148152486
+          ],
+          [
+            5357,
+            0.31912174207894156
+          ],
+          [
+            5361,
+            0.31911752434013324
+          ],
+          [
+            5362,
+            0.31908740316067247
+          ],
+          [
+            5391,
+            0.3190323892425079
+          ],
+          [
+            5394,
+            0.31902676469584934
+          ],
+          [
+            5427,
+            0.3190083505406164
+          ],
+          [
+            5463,
+            0.3187106381291739
+          ],
+          [
+            5467,
+            0.31871049459560047
+          ],
+          [
+            5473,
+            0.31871037233873306
+          ],
+          [
+            5476,
+            0.318706593812554
+          ],
+          [
+            5484,
+            0.31843529279091076
+          ],
+          [
+            5490,
+            0.31843521497346
+          ],
+          [
+            5495,
+            0.31843505120872206
+          ],
+          [
+            5501,
+            0.31842810619660245
+          ],
+          [
+            5502,
+            0.3183411311184849
+          ],
+          [
+            5517,
+            0.31832954736409474
+          ],
+          [
+            5519,
+            0.3183109162135816
+          ],
+          [
+            5570,
+            0.31831054270141246
+          ],
+          [
+            5612,
+            0.3182867823035383
+          ],
+          [
+            5637,
+            0.31824263313886686
+          ],
+          [
+            5655,
+            0.31824259589929293
+          ],
+          [
+            5656,
+            0.3182400114640881
+          ],
+          [
+            5672,
+            0.3180886549403077
+          ],
+          [
+            5674,
+            0.3180861433902712
+          ],
+          [
+            5687,
+            0.3180819601876691
+          ],
+          [
+            5710,
+            0.31808149085563375
+          ],
+          [
+            5714,
+            0.3180633655498356
+          ],
+          [
+            5718,
+            0.3176280711543839
+          ],
+          [
+            5725,
+            0.31762759081316166
+          ],
+          [
+            5730,
+            0.31762730088509145
+          ],
+          [
+            5731,
+            0.31555892665206575
+          ],
+          [
+            5735,
+            0.3155586814386204
+          ],
+          [
+            5740,
+            0.3155581883041657
+          ],
+          [
+            5745,
+            0.3142846819007252
+          ],
+          [
+            5750,
+            0.31428145675951014
+          ],
+          [
+            5783,
+            0.31415426384813333
+          ],
+          [
+            5785,
+            0.3141471714598814
+          ],
+          [
+            5787,
+            0.3129030045824294
+          ],
+          [
+            5791,
+            0.3128994923770907
+          ],
+          [
+            5829,
+            0.31287973471125097
+          ],
+          [
+            5833,
+            0.3128795887667025
+          ],
+          [
+            5837,
+            0.3128640463277429
+          ],
+          [
+            5838,
+            0.31286236937005096
+          ],
+          [
+            5893,
+            0.3128282836994921
+          ],
+          [
+            5900,
+            0.312826137012029
+          ],
+          [
+            5902,
+            0.3128254027126659
+          ],
+          [
+            5903,
+            0.3128253291101153
+          ],
+          [
+            5907,
+            0.312824742912934
+          ],
+          [
+            5912,
+            0.31275710302559534
+          ],
+          [
+            5941,
+            0.31272474417183505
+          ],
+          [
+            5945,
+            0.31270854346826066
+          ],
+          [
+            5950,
+            0.31270833271349374
+          ],
+          [
+            5951,
+            0.3127078050190123
+          ],
+          [
+            5955,
+            0.3127002115622375
+          ],
+          [
+            5981,
+            0.3126646005708568
+          ],
+          [
+            5985,
+            0.31266422236904623
+          ],
+          [
+            5989,
+            0.3126642054052129
+          ],
+          [
+            5993,
+            0.31266304007841067
+          ],
+          [
+            5999,
+            0.3126630003803758
+          ],
+          [
+            6002,
+            0.3126624724085631
+          ],
+          [
+            6005,
+            0.3126613869878972
+          ],
+          [
+            6007,
+            0.31265609730482696
+          ],
+          [
+            6025,
+            0.31247142119382537
+          ],
+          [
+            6029,
+            0.31245044024188023
+          ],
+          [
+            6034,
+            0.31244817807050584
+          ],
+          [
+            6035,
+            0.31239322689194
+          ],
+          [
+            6147,
+            0.3122489873667788
+          ],
+          [
+            6150,
+            0.3122485641076541
+          ],
+          [
+            6154,
+            0.3119491432221661
+          ],
+          [
+            6157,
+            0.3119413194140114
+          ],
+          [
+            6172,
+            0.3119069767150747
+          ],
+          [
+            6180,
+            0.31190667554528145
+          ],
+          [
+            6191,
+            0.3118607019889655
+          ],
+          [
+            6522,
+            0.31141191614740044
+          ],
+          [
+            6533,
+            0.3093660342992151
+          ],
+          [
+            6539,
+            0.30931509872938695
+          ],
+          [
+            6540,
+            0.30907253981374616
+          ],
+          [
+            6543,
+            0.3090720436922703
+          ],
+          [
+            6546,
+            0.3090718526437757
+          ],
+          [
+            6555,
+            0.3089543034030561
+          ],
+          [
+            6558,
+            0.3089492711238173
+          ],
+          [
+            6562,
+            0.3089490490734849
+          ],
+          [
+            6566,
+            0.3089405606821714
+          ],
+          [
+            6569,
+            0.3086098079316384
+          ],
+          [
+            6578,
+            0.30857660998924086
+          ],
+          [
+            6585,
+            0.3083281977440723
+          ],
+          [
+            6590,
+            0.3083152408509327
+          ],
+          [
+            6592,
+            0.30830636031582326
+          ],
+          [
+            6595,
+            0.30827827968913973
+          ],
+          [
+            6657,
+            0.30787642654707686
+          ],
+          [
+            6663,
+            0.3078762831872568
+          ],
+          [
+            6703,
+            0.30781071598979354
+          ],
+          [
+            6706,
+            0.30780183448056386
+          ],
+          [
+            6711,
+            0.30777822512033814
+          ],
+          [
+            6745,
+            0.30774528861303485
+          ],
+          [
+            6751,
+            0.30773783203492455
+          ],
+          [
+            6859,
+            0.3076804114280667
+          ],
+          [
+            6904,
+            0.30767471764047294
+          ],
+          [
+            6993,
+            0.30766288585724894
+          ],
+          [
+            6995,
+            0.3076546605854266
+          ],
+          [
+            7005,
+            0.30750871634961396
+          ],
+          [
+            7009,
+            0.3072056488117241
+          ],
+          [
+            7015,
+            0.30720552682110513
+          ],
+          [
+            7027,
+            0.30716907045432496
+          ],
+          [
+            7071,
+            0.3065790766687851
+          ],
+          [
+            7079,
+            0.306513248066402
+          ],
+          [
+            7083,
+            0.306513245702532
+          ],
+          [
+            7095,
+            0.30634413035952196
+          ],
+          [
+            7099,
+            0.30634400939795975
+          ],
+          [
+            7102,
+            0.30634399564226433
+          ],
+          [
+            7119,
+            0.3063412628664053
+          ],
+          [
+            7149,
+            0.30629232966173614
+          ],
+          [
+            7153,
+            0.3062921747075887
+          ],
+          [
+            7157,
+            0.30629112421432597
+          ],
+          [
+            7160,
+            0.30628914287896986
+          ],
+          [
+            7173,
+            0.3059932418801349
+          ],
+          [
+            7189,
+            0.30599254363862044
+          ],
+          [
+            7190,
+            0.3059838269318674
+          ],
+          [
+            7200,
+            0.30597889305259124
+          ],
+          [
+            7205,
+            0.30560804692010896
+          ],
+          [
+            7209,
+            0.30560728310654667
+          ],
+          [
+            7214,
+            0.3056071319532383
+          ],
+          [
+            7215,
+            0.3056069839502653
+          ],
+          [
+            7216,
+            0.3055971116758618
+          ],
+          [
+            7222,
+            0.30557957960406174
+          ],
+          [
+            7239,
+            0.30553245612100194
+          ],
+          [
+            7243,
+            0.3055323704572357
+          ],
+          [
+            7244,
+            0.3055131300576637
+          ],
+          [
+            7268,
+            0.30532994849832923
+          ],
+          [
+            7270,
+            0.30532956635748426
+          ],
+          [
+            7274,
+            0.3053294187388109
+          ],
+          [
+            7276,
+            0.3053292294681494
+          ],
+          [
+            7282,
+            0.30531842844503215
+          ],
+          [
+            7292,
+            0.30530898243423193
+          ],
+          [
+            7442,
+            0.3051352632931312
+          ],
+          [
+            7446,
+            0.30512930046230924
+          ],
+          [
+            7448,
+            0.30512657735434384
+          ],
+          [
+            7473,
+            0.3039572105052474
+          ],
+          [
+            7499,
+            0.30373745001521185
+          ],
+          [
+            7503,
+            0.30373691535049674
+          ],
+          [
+            7504,
+            0.30363702107039675
+          ],
+          [
+            7505,
+            0.3036305469779911
+          ],
+          [
+            7509,
+            0.3036300808742867
+          ],
+          [
+            7534,
+            0.3033773910611941
+          ],
+          [
+            7546,
+            0.3033772088166333
+          ],
+          [
+            7549,
+            0.3033737588744892
+          ],
+          [
+            7562,
+            0.303373752579625
+          ],
+          [
+            7566,
+            0.30337361442008853
+          ],
+          [
+            7568,
+            0.303367850501625
+          ],
+          [
+            7574,
+            0.30332380617357146
+          ],
+          [
+            7580,
+            0.3033237018004009
+          ]
+        ],
+        "checkpoints": {
+          "10%": 0.3407746895854976,
+          "25%": 0.3232192747184894,
+          "50%": 0.3033237018004009,
+          "100%": 0.3033237018004009
+        },
+        "stderr_tail": "{\"method\": \"QSNS_LateAcceptance\", \"mode\": \"late_acceptance\", \"history_length\": 50, \"FE\": 7612, \"best_rounded\": 0.3033, \"cpu_s\": 10.201502392, \"generated\": 30432, \"duplicates\": 2534, \"nominal_calls\": 103337, \"batches\": 1902, \"actual_improvements\": 280, \"accepted_better\": 315, \"accepted_worse\": 79, \"accepted_neutral\": 1483}\n",
+        "message": ""
+      },
+      "outer_stderr": "",
+      "exact_source_unchanged": true
+    }
+  ]
+}

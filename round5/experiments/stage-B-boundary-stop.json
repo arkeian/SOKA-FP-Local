@@ -1,0 +1,7 @@
+{
+  "epoch": 1796403295.7957313,
+  "stage_pid": 830252,
+  "method": "SIGTERM at child-free inter-job boundary; no optimizer child terminated",
+  "completed": 34,
+  "reason": "SQA adjacent Trotter replicas updated synchronously; exclude this port, no family efficacy claim"
+}

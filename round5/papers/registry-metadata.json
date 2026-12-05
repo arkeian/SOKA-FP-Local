@@ -1,0 +1,251 @@
+{
+  "checked_epoch": 1796402078.233991,
+  "records": [
+    {
+      "DOI": "10.1038/s41598-025-33627-x",
+      "title": [
+        "A quantum-driven multi-objective scheduler for scalable task orchestration in fog-based cyber-physical-social systems"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            1
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            1
+          ]
+        ]
+      },
+      "published-print": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2026-02-01T00:00:00Z",
+            "timestamp": 1769904000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                18
+              ]
+            ],
+            "date-time": "2026-02-18T00:00:00Z",
+            "timestamp": 1771372800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 17,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "URL": "https://doi.org/10.1038/s41598-025-33627-x",
+      "type": "journal-article"
+    },
+    {
+      "DOI": "10.1038/s42005-026-02538-2",
+      "title": [
+        "Tabu-Enhanced Simulated Bifurcation for combinatorial optimization"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            10
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            10
+          ]
+        ]
+      },
+      "published-print": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                10
+              ]
+            ],
+            "date-time": "2026-02-10T00:00:00Z",
+            "timestamp": 1770681600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                19
+              ]
+            ],
+            "date-time": "2026-03-19T00:00:00Z",
+            "timestamp": 1773878400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 37,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "URL": "https://doi.org/10.1038/s42005-026-02538-2",
+      "type": "journal-article"
+    },
+    {
+      "DOI": "10.1126/sciadv.abe7953",
+      "title": [
+        "High-performance combinatorial optimization based on classical mechanics"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            2,
+            5
+          ]
+        ]
+      },
+      "published-online": null,
+      "published-print": {
+        "date-parts": [
+          [
+            2021,
+            2,
+            5
+          ]
+        ]
+      },
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                2,
+                3
+              ]
+            ],
+            "date-time": "2021-02-03T00:00:00Z",
+            "timestamp": 1612310400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "URL": "https://doi.org/10.1126/sciadv.abe7953",
+      "type": "journal-article"
+    },
+    {
+      "DOI": "10.1364/OE.27.010288",
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+    },
+    {
+      "DOI": "10.1016/j.jpdc.2024.104920",
+      "title": [
+        "Cost-aware quantum-inspired genetic algorithm for workflow scheduling in hybrid clouds"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            9
+          ]
+        ]
+      },
+      "published-online": null,
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            9
+          ]
+        ]
+      },
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2024-09-01T00:00:00Z",
+            "timestamp": 1725148800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2024-09-01T00:00:00Z",
+            "timestamp": 1725148800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                6,
+                7
+              ]
+            ],
+            "date-time": "2024-06-07T00:00:00Z",
+            "timestamp": 1717718400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "URL": "https://doi.org/10.1016/j.jpdc.2024.104920",
+      "type": "journal-article"
+    }
+  ]
+}

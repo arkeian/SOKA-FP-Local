@@ -1,0 +1,22 @@
+{
+  "created_epoch": 1796377422.0404634,
+  "modes": {
+    "r4_f": "engine",
+    "r4_b": "queue",
+    "r4_c": "chain",
+    "r4_d": "robust",
+    "r4_e": "chain_robust",
+    "r4_g": "critical",
+    "r4_x": "exchange"
+  },
+  "sources": {
+    "round4/solvers/r4_a.py": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+    "round4/solvers/r4_b.py": "62a62a9da50485c2d6420552dc860c225f9a20f99156acf220f55ce97ef3a08b",
+    "round4/solvers/r4_c.py": "3a5e7d6da11db98d3db6a989ec890bd62f4ab9f41e23a5ef2537b8f4dba18ea9",
+    "round4/solvers/r4_d.py": "c27fe1015a4971727df62c9d302d5f04bca01ae78dc818b1b4c539e96d34c950",
+    "round4/solvers/r4_e.py": "3322280d83cc547176ef2228d565dd2eb9b99f0325c25c39f5822ada3eb408ad",
+    "round4/solvers/r4_f.py": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+    "round4/solvers/r4_g.py": "bb015a9c66e3d3a7293b2288f8f21e697a1f25271b0358239e57d6214b8fd1c9",
+    "round4/solvers/r4_x.py": "41f9be55b52b3c7e7ff1890ce04340a96d7fac4a835c8a241c7f22bce304eabd"
+  }
+}

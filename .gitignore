@@ -1,10 +1,17 @@
-# Hanya berkas handoff yang ditampilkan pada penambahan Git baru.
+# Source, dokumentasi, dan bukti penelitian untuk handoff GitHub.
 /*
 !/.gitignore
 !/README.md
+!/CONTEXT.MD
+!/context_full.md
+!/SOKA_*.md
 !/solver.py
 !/fallback_solver.py
 !/requirements.txt
+!/round4/
+!/round4/**
+!/round5/
+!/round5/**
 !/soka-kit/
 !/soka-kit/**
 !/Journals/
@@ -13,7 +20,13 @@
 !/evidence/**
 !/tools/
 !/tools/**
-
+# Environment lokal, cache, dan unduhan yang belum selesai.
+**/.venv/
+**/.pytest_cache/
 **/__pycache__/
 *.pyc
 *.pyo
+Journals/.*.crdownload*
+
+# Snapshot historis memiliki .gitignore sendiri; staging lengkap memakai:
+# git add -f round5/control round4/evidence/prior-handoff round4/confirmation/evidence/prior-core

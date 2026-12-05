@@ -1,0 +1,239 @@
+{
+  "epoch": 1796402013.9586864,
+  "table": [
+    {
+      "method": "dsb",
+      "provisional_eligible": true,
+      "initial_gain_workloads": 6,
+      "ratio_to_A": 1.0896138761117562,
+      "mean_child_CPU_s": 0.35079916666666666,
+      "contrast": {
+        "method": "dsb",
+        "control": "A",
+        "workloads": 6,
+        "improvement_pct": -8.96138761117562,
+        "low_pct": -13.63784945430433,
+        "high_pct": -5.04365044816435,
+        "wins": 0,
+        "ties": 0,
+        "losses": 6,
+        "per_workload": [
+          {
+            "base_id": "r5-screen-000",
+            "log_ratio": 0.07281330938521353,
+            "improvement_pct": -7.552972686468129,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-001",
+            "log_ratio": 0.17442883378683677,
+            "improvement_pct": -19.05660112955101,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-002",
+            "log_ratio": 0.05305667334042673,
+            "improvement_pct": -5.448940486296605,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-003",
+            "log_ratio": 0.040141107033893716,
+            "improvement_pct": -4.095765027595966,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-004",
+            "log_ratio": 0.1299591341404123,
+            "improvement_pct": -13.878184507473357,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-005",
+            "log_ratio": 0.04454129061236921,
+            "improvement_pct": -4.554814714243971,
+            "paired_runs": 2
+          }
+        ],
+        "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+      }
+    },
+    {
+      "method": "tesb",
+      "provisional_eligible": true,
+      "initial_gain_workloads": 6,
+      "ratio_to_A": 1.0420015669963882,
+      "mean_child_CPU_s": 0.48156725,
+      "contrast": {
+        "method": "tesb",
+        "control": "A",
+        "workloads": 6,
+        "improvement_pct": -4.200156699638824,
+        "low_pct": -8.724021341164168,
+        "high_pct": -0.3354456341074123,
+        "wins": 1,
+        "ties": 0,
+        "losses": 5,
+        "per_workload": [
+          {
+            "base_id": "r5-screen-000",
+            "log_ratio": 0.031420653780244515,
+            "improvement_pct": -3.191949343627276,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-001",
+            "log_ratio": 0.018548771213983573,
+            "improvement_pct": -1.8721868260239471,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-002",
+            "log_ratio": -0.03346220330149009,
+            "improvement_pct": 3.2908536594903337,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-003",
+            "log_ratio": 0.055707360382132816,
+            "improvement_pct": -5.728823403541483,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-004",
+            "log_ratio": 0.13205954732283054,
+            "improvement_pct": -14.117627123586596,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-005",
+            "log_ratio": 0.0425865535943976,
+            "improvement_pct": -4.350637169231075,
+            "paired_runs": 2
+          }
+        ],
+        "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+      }
+    },
+    {
+      "method": "simcim",
+      "provisional_eligible": true,
+      "initial_gain_workloads": 6,
+      "ratio_to_A": 1.0507280427282655,
+      "mean_child_CPU_s": 0.36920175,
+      "contrast": {
+        "method": "simcim",
+        "control": "A",
+        "workloads": 6,
+        "improvement_pct": -5.072804272826548,
+        "low_pct": -11.866006557600217,
+        "high_pct": 0.9002605002688124,
+        "wins": 1,
+        "ties": 0,
+        "losses": 5,
+        "per_workload": [
+          {
+            "base_id": "r5-screen-000",
+            "log_ratio": 0.024682419595434626,
+            "improvement_pct": -2.4989552233436907,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-001",
+            "log_ratio": 0.1833946074955465,
+            "improvement_pct": -20.128835195177164,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-002",
+            "log_ratio": -0.07154150017414376,
+            "improvement_pct": 6.904235811108583,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-003",
+            "log_ratio": 0.062440908325111955,
+            "improvement_pct": -6.443155801585099,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-004",
+            "log_ratio": 0.06971519966738464,
+            "improvement_pct": -7.2202774059562325,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-005",
+            "log_ratio": 0.028208152632507838,
+            "improvement_pct": -2.86097699708594,
+            "paired_runs": 2
+          }
+        ],
+        "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+      }
+    },
+    {
+      "method": "sqa",
+      "provisional_eligible": true,
+      "initial_gain_workloads": 6,
+      "ratio_to_A": 1.083580881459146,
+      "mean_child_CPU_s": 1.2943454166666666,
+      "contrast": {
+        "method": "sqa",
+        "control": "A",
+        "workloads": 6,
+        "improvement_pct": -8.35808814591461,
+        "low_pct": -11.842929663352095,
+        "high_pct": -5.086165863417369,
+        "wins": 0,
+        "ties": 0,
+        "losses": 6,
+        "per_workload": [
+          {
+            "base_id": "r5-screen-000",
+            "log_ratio": 0.0391201996025527,
+            "improvement_pct": -3.989547116061276,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-001",
+            "log_ratio": 0.08354780019052453,
+            "improvement_pct": -8.713717941522226,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-002",
+            "log_ratio": 0.12844865004043335,
+            "improvement_pct": -13.706303165137523,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-003",
+            "log_ratio": 0.030482309824692126,
+            "improvement_pct": -3.0951652172004795,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-004",
+            "log_ratio": 0.12974850327644336,
+            "improvement_pct": -13.854200773029369,
+            "paired_runs": 2
+          },
+          {
+            "base_id": "r5-screen-005",
+            "log_ratio": 0.07027966225923966,
+            "improvement_pct": -7.280816326010675,
+            "paired_runs": 2
+          }
+        ],
+        "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+      }
+    }
+  ],
+  "provisional": [
+    "tesb",
+    "simcim",
+    "sqa"
+  ],
+  "rule": "predeclared eligibility; <=3, no slot filling with invalid methods"
+}

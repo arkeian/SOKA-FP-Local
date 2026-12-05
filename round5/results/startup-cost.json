@@ -1,0 +1,553 @@
+{
+  "classification": "consumed startup correctness/cost pilots, not screen ranking",
+  "rows": [
+    {
+      "status": "OK",
+      "fe_used": 17,
+      "wall_s": 0.06,
+      "fitness": 1.5835072652585898,
+      "feasible": true,
+      "final": {
+        "assign": [
+          3,
+          0,
+          0,
+          2,
+          3,
+          4,
+          4,
+          3,
+          4,
+          4,
+          2,
+          2,
+          0,
+          2,
+          2,
+          3,
+          3,
+          2,
+          4,
+          3,
+          4,
+          1,
+          2,
+          4,
+          4,
+          4,
+          3,
+          3,
+          0,
+          4,
+          4,
+          3,
+          3,
+          4,
+          1,
+          3,
+          4,
+          4,
+          0,
+          0,
+          3,
+          4,
+          2,
+          3,
+          2,
+          4,
+          1,
+          4,
+          4,
+          1
+        ],
+        "prio": [
+          3.0,
+          0.0,
+          5.0,
+          7.0,
+          9.0,
+          3.0,
+          0.0,
+          6.0,
+          7.0,
+          10.0,
+          3.0,
+          4.0,
+          1.0,
+          2.0,
+          6.0,
+          8.0,
+          12.0,
+          0.0,
+          17.0,
+          1.0,
+          8.0,
+          2.0,
+          1.0,
+          1.0,
+          12.0,
+          11.0,
+          0.0,
+          7.0,
+          3.0,
+          16.0,
+          14.0,
+          11.0,
+          2.0,
+          2.0,
+          3.0,
+          5.0,
+          4.0,
+          13.0,
+          4.0,
+          2.0,
+          10.0,
+          9.0,
+          5.0,
+          4.0,
+          8.0,
+          15.0,
+          0.0,
+          5.0,
+          6.0,
+          1.0
+        ]
+      },
+      "final_source": "final",
+      "metrics": {
+        "makespan": 242.09,
+        "cost": 137.35897999999997,
+        "di": 0.588014468979853,
+        "avg_rt": 96.54394,
+        "sla": 0.2115163005121381,
+        "sla_violations": 8,
+        "avg_tardiness": 6.688019999999998,
+        "penalty": 0.0,
+        "ru": 0.827453426411665,
+        "throughput": 0.20653475980007435,
+        "vm_busy": [
+          222.076,
+          240.53199999999998,
+          242.09,
+          172.59300000000002,
+          124.30000000000001
+        ],
+        "vm_completion": [
+          222.07600000000002,
+          240.53199999999998,
+          242.09,
+          174.193,
+          134.95149999999998
+        ],
+        "deadline_ok": true,
+        "cost_ok": true
+      },
+      "trace": [
+        [
+          1,
+          1.5951019920905873
+        ],
+        [
+          5,
+          1.5895674995971727
+        ],
+        [
+          6,
+          1.5855097943642946
+        ],
+        [
+          9,
+          1.5835072652585902
+        ],
+        [
+          17,
+          1.5835072652585898
+        ]
+      ],
+      "checkpoints": {
+        "10%": 1.5951019920905873,
+        "25%": 1.5895674995971727,
+        "50%": 1.5835072652585902,
+        "100%": 1.5835072652585902
+      },
+      "stderr_tail": "{\"method\": \"queue_search\", \"scale\": 1.0, \"FE\": 17, \"best_rounded\": 1.584, \"cpu_s\": 0.044840846, \"generated\": 64, \"duplicates\": 7, \"nominal_calls\": 794}\n",
+      "message": "",
+      "method": "A",
+      "instance": "r5-mapping-000",
+      "base_id": "r5-mapping-000",
+      "path": "round5/fixtures/mapping/r5-mapping-000.json",
+      "seed": 509001,
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "76bf0943a8d73d8f33c2ea847c20f6534311573d3ce2641cc431c5c2e787d5a1",
+      "effective_limits": {
+        "cpu_time_limit_s": 1.0,
+        "mem_mb": 512,
+        "size_class": "small",
+        "budget_tier": "tight",
+        "budget_fe": 17,
+        "wall_time_limit_s": 6.0,
+        "max_batch": 256
+      },
+      "budget": 17,
+      "started_epoch": 1796401739.4285026,
+      "finished_epoch": 1796401739.4889123,
+      "child_cpu_s": 0.04657,
+      "peak_rss_kib": 21084,
+      "memory_measurement": "Linux wait4 child ru_maxrss; includes startup",
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "paid_distinct": 17,
+      "final_already_paid": true,
+      "final_first_best_rounded": true,
+      "paid_best_rounded": 1.584,
+      "solver_exception": false,
+      "telemetry": {
+        "method": "queue_search",
+        "scale": 1.0,
+        "FE": 17,
+        "best_rounded": 1.584,
+        "cpu_s": 0.044840846,
+        "generated": 64,
+        "duplicates": 7,
+        "nominal_calls": 794
+      },
+      "checkpoints_reached": {
+        "10%": true,
+        "25%": true,
+        "50%": true,
+        "100%": true
+      },
+      "observations": "Unchanged official oracle/harness with observational wait4 and canonical duplicate/paid-archive hooks. Parent hook overhead consumes wall time equally across methods.",
+      "power_samples": [
+        {
+          "epoch": 1796401738.425856,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796401738.926636,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796401739.42752,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796401739.4318488,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796401739.489991,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        }
+      ],
+      "environment_valid": true
+    },
+    {
+      "status": "OK",
+      "fe_used": 17,
+      "wall_s": 0.121,
+      "fitness": 1.5544634787459608,
+      "feasible": true,
+      "final": {
+        "assign": [
+          3,
+          0,
+          0,
+          2,
+          3,
+          4,
+          4,
+          3,
+          4,
+          4,
+          2,
+          2,
+          0,
+          2,
+          4,
+          3,
+          3,
+          2,
+          4,
+          3,
+          4,
+          1,
+          2,
+          4,
+          4,
+          4,
+          3,
+          3,
+          0,
+          1,
+          4,
+          3,
+          4,
+          3,
+          1,
+          3,
+          4,
+          4,
+          0,
+          0,
+          3,
+          4,
+          2,
+          3,
+          2,
+          4,
+          1,
+          4,
+          4,
+          2
+        ],
+        "prio": [
+          3.0,
+          0.0,
+          5.0,
+          7.0,
+          9.0,
+          2.0,
+          0.0,
+          6.0,
+          7.0,
+          10.0,
+          4.0,
+          5.0,
+          1.0,
+          2.0,
+          14.0,
+          8.0,
+          12.0,
+          0.0,
+          17.0,
+          2.0,
+          8.0,
+          1.0,
+          1.0,
+          1.0,
+          12.0,
+          11.0,
+          1.0,
+          7.0,
+          3.0,
+          3.0,
+          15.0,
+          11.0,
+          6.0,
+          0.0,
+          2.0,
+          5.0,
+          3.0,
+          13.0,
+          4.0,
+          2.0,
+          10.0,
+          9.0,
+          6.0,
+          4.0,
+          8.0,
+          16.0,
+          0.0,
+          4.0,
+          5.0,
+          3.0
+        ]
+      },
+      "final_source": "final",
+      "metrics": {
+        "makespan": 229.154,
+        "cost": 141.93998,
+        "di": 0.45636171629523276,
+        "avg_rt": 93.83424,
+        "sla": 0.18494912799794336,
+        "sla_violations": 8,
+        "avg_tardiness": 3.2389799999999984,
+        "penalty": 0.0,
+        "ru": 0.8388594569590756,
+        "throughput": 0.21819387835254894,
+        "vm_busy": [
+          222.076,
+          229.154,
+          212.512,
+          155.9695,
+          141.42849999999999
+        ],
+        "vm_completion": [
+          222.07600000000002,
+          229.154,
+          212.512,
+          156.502,
+          150.7385
+        ],
+        "deadline_ok": true,
+        "cost_ok": true
+      },
+      "trace": [
+        [
+          1,
+          1.5951019920905873
+        ],
+        [
+          8,
+          1.5544634787459608
+        ]
+      ],
+      "checkpoints": {
+        "10%": 1.5951019920905873,
+        "25%": 1.5951019920905873,
+        "50%": 1.5544634787459608,
+        "100%": 1.5544634787459608
+      },
+      "stderr_tail": "{\"method\": \"dsb\", \"FE\": 17, \"best_rounded\": 1.554, \"initial_rounded\": 1.595, \"nominal_calls\": 273, \"bits\": 10, \"steps\": 64, \"samples\": 8, \"blocks\": 4, \"generated\": 64, \"duplicates\": 3, \"repair\": 0, \"mapping_cpu_s\": 0.005779182000000008, \"kernel_cpu_s\": 0.006008519999999989, \"decode_cpu_s\": 0.001999593000000008, \"strict_improvements\": 1}\n",
+      "message": "",
+      "method": "dsb",
+      "instance": "r5-mapping-000",
+      "base_id": "r5-mapping-000",
+      "path": "round5/fixtures/mapping/r5-mapping-000.json",
+      "seed": 509001,
+      "solver_sha256": "61d82a5840cfb0a792470deb0210b6ef6604e55ae71bd7eda44264558e580d7c",
+      "data_sha256": "76bf0943a8d73d8f33c2ea847c20f6534311573d3ce2641cc431c5c2e787d5a1",
+      "effective_limits": {
+        "cpu_time_limit_s": 1.0,
+        "mem_mb": 512,
+        "size_class": "small",
+        "budget_tier": "tight",
+        "budget_fe": 17,
+        "wall_time_limit_s": 6.0,
+        "max_batch": 256
+      },
+      "budget": 17,
+      "started_epoch": 1796401740.4938612,
+      "finished_epoch": 1796401740.6151602,
+      "child_cpu_s": 0.107334,
+      "peak_rss_kib": 36336,
+      "memory_measurement": "Linux wait4 child ru_maxrss; includes startup",
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "paid_distinct": 17,
+      "final_already_paid": true,
+      "final_first_best_rounded": true,
+      "paid_best_rounded": 1.554,
+      "solver_exception": false,
+      "telemetry": {
+        "method": "dsb",
+        "FE": 17,
+        "best_rounded": 1.554,
+        "initial_rounded": 1.595,
+        "nominal_calls": 273,
+        "bits": 10,
+        "steps": 64,
+        "samples": 8,
+        "blocks": 4,
+        "generated": 64,
+        "duplicates": 3,
+        "repair": 0,
+        "mapping_cpu_s": 0.005779182000000008,
+        "kernel_cpu_s": 0.006008519999999989,
+        "decode_cpu_s": 0.001999593000000008,
+        "strict_improvements": 1
+      },
+      "checkpoints_reached": {
+        "10%": true,
+        "25%": true,
+        "50%": true,
+        "100%": true
+      },
+      "observations": "Unchanged official oracle/harness with observational wait4 and canonical duplicate/paid-archive hooks. Parent hook overhead consumes wall time equally across methods.",
+      "power_samples": [
+        {
+          "epoch": 1796401739.4903636,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796401739.9919724,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796401740.492791,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796401740.4979184,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        },
+        {
+          "epoch": 1796401740.6164482,
+          "mains": [
+            {
+              "device": "ADP1",
+              "online": "1"
+            }
+          ],
+          "profile": "performance",
+          "valid": true
+        }
+      ],
+      "environment_valid": true
+    }
+  ]
+}

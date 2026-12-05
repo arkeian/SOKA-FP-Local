@@ -1,0 +1,250 @@
+{
+  "role": "screen-sqa-fixed",
+  "runs": 36,
+  "methods": [
+    {
+      "method": "A",
+      "runs": 12,
+      "failures": 0,
+      "mean_FE_fraction": 1.0,
+      "mean_wall_s": 0.3570833333333333,
+      "mean_child_CPU_s": 0.11859358333333334,
+      "peak_RSS_kib": 22304,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 2158.632809672811
+    },
+    {
+      "method": "random",
+      "runs": 12,
+      "failures": 0,
+      "mean_FE_fraction": 1.0,
+      "mean_wall_s": 0.5407500000000001,
+      "mean_child_CPU_s": 0.2931115833333333,
+      "peak_RSS_kib": 38844,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 873.3875239207822
+    },
+    {
+      "method": "sqa_fixed",
+      "runs": 12,
+      "failures": 0,
+      "mean_FE_fraction": 0.5416666666666666,
+      "mean_wall_s": 1.4375833333333334,
+      "mean_child_CPU_s": 1.2960088333333333,
+      "peak_RSS_kib": 37908,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 106.99515551141434
+    }
+  ],
+  "comparisons": [
+    {
+      "method": "A",
+      "control": "random",
+      "workloads": 6,
+      "improvement_pct": 2.2652574294101835,
+      "low_pct": -3.504169896956011,
+      "high_pct": 5.989060100629495,
+      "wins": 5,
+      "ties": 0,
+      "losses": 1,
+      "per_workload": [
+        {
+          "base_id": "r5-screen-000",
+          "log_ratio": -0.0234856923385389,
+          "improvement_pct": 2.3212049879824836,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-001",
+          "log_ratio": -0.07208330385036452,
+          "improvement_pct": 6.954661776666393,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-002",
+          "log_ratio": 0.11211380660926026,
+          "improvement_pct": -11.864016204486205,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-003",
+          "log_ratio": -0.047536948480133706,
+          "improvement_pct": 4.642476067407375,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-004",
+          "log_ratio": -0.07236424013105794,
+          "improvement_pct": 6.980797916455861,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-005",
+          "log_ratio": -0.034122135047458375,
+          "improvement_pct": 3.354654041021865,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "random",
+      "control": "A",
+      "workloads": 6,
+      "improvement_pct": -2.3177606753034485,
+      "low_pct": -6.370599110103781,
+      "high_pct": 3.3855349986813166,
+      "wins": 1,
+      "ties": 0,
+      "losses": 5,
+      "per_workload": [
+        {
+          "base_id": "r5-screen-000",
+          "log_ratio": 0.023485692338538935,
+          "improvement_pct": -2.376365297807892,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-001",
+          "log_ratio": 0.07208330385036446,
+          "improvement_pct": -7.47448707206948,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-002",
+          "log_ratio": -0.11211380660926024,
+          "improvement_pct": 10.605748485553136,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-003",
+          "log_ratio": 0.04753694848013362,
+          "improvement_pct": -4.868494772042409,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-004",
+          "log_ratio": 0.07236424013105792,
+          "improvement_pct": -7.504684796356487,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-005",
+          "log_ratio": 0.03412213504745835,
+          "improvement_pct": -3.4710973484908036,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "sqa_fixed",
+      "control": "A",
+      "workloads": 6,
+      "improvement_pct": -15.301054314416596,
+      "low_pct": -26.608553647911105,
+      "high_pct": -7.567482554630243,
+      "wins": 0,
+      "ties": 0,
+      "losses": 6,
+      "per_workload": [
+        {
+          "base_id": "r5-screen-000",
+          "log_ratio": 0.06660922880596225,
+          "improvement_pct": -6.887770993502773,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-001",
+          "log_ratio": 0.19483146281829544,
+          "improvement_pct": -21.510617866052506,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-002",
+          "log_ratio": 0.35212645593808756,
+          "improvement_pct": -42.2088343864242,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-003",
+          "log_ratio": 0.05408617917306523,
+          "improvement_pct": -5.557556686485232,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-004",
+          "log_ratio": 0.11028230498899719,
+          "improvement_pct": -11.659324581296415,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-005",
+          "log_ratio": 0.07632268032997336,
+          "improvement_pct": -7.93107903349759,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "sqa_fixed",
+      "control": "random",
+      "workloads": 6,
+      "improvement_pct": -12.689188615371005,
+      "low_pct": -30.46453735748924,
+      "high_pct": -3.0045552524158303,
+      "wins": 0,
+      "ties": 0,
+      "losses": 6,
+      "per_workload": [
+        {
+          "base_id": "r5-screen-000",
+          "log_ratio": 0.04312353646742323,
+          "improvement_pct": -4.406686721658293,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-001",
+          "log_ratio": 0.1227481589679309,
+          "improvement_pct": -13.059965370730996,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-002",
+          "log_ratio": 0.4642402625473478,
+          "improvement_pct": -59.08051354224051,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-003",
+          "log_ratio": 0.006549230692931613,
+          "improvement_pct": -0.6570723799751876,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-004",
+          "log_ratio": 0.037918064857939346,
+          "improvement_pct": -3.8646127773966032,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r5-screen-005",
+          "log_ratio": 0.04220054528251502,
+          "improvement_pct": -4.31036472918187,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    }
+  ]
+}

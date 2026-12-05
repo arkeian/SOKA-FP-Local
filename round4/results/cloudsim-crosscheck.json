@@ -1,0 +1,142 @@
+{
+  "passed": 15,
+  "total": 15,
+  "cases": [
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-000.json",
+      "max_finish_error_s": 5.995139190417831e-06,
+      "max_start_error_s": 5.873795998923015e-06,
+      "late": 3,
+      "official_late": 3,
+      "passed": true
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-000.json",
+      "max_finish_error_s": 5.995139190417831e-06,
+      "max_start_error_s": 5.873795998923015e-06,
+      "late": 3,
+      "official_late": 3,
+      "passed": true
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-001.json",
+      "max_finish_error_s": 4.282866697735699e-06,
+      "max_start_error_s": 4.176332922156689e-06,
+      "late": 40,
+      "official_late": 40,
+      "passed": true
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-001.json",
+      "max_finish_error_s": 4.282866697735699e-06,
+      "max_start_error_s": 4.176332922156689e-06,
+      "late": 40,
+      "official_late": 40,
+      "passed": true
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-004.json",
+      "max_finish_error_s": 7.181224134455988e-06,
+      "max_start_error_s": 7.055508888242912e-06,
+      "late": 292,
+      "official_late": 292,
+      "passed": true
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-004.json",
+      "max_finish_error_s": 7.181224134455988e-06,
+      "max_start_error_s": 7.055508888242912e-06,
+      "late": 292,
+      "official_late": 292,
+      "passed": true
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-N.json",
+      "max_finish_error_s": 4.065999974045553e-06,
+      "max_start_error_s": 3.898000159097137e-06,
+      "late": 31,
+      "official_late": 31,
+      "passed": true
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-T.json",
+      "max_finish_error_s": 3.111000069111469e-06,
+      "max_start_error_s": 2.9770001219731057e-06,
+      "late": 13,
+      "official_late": 13,
+      "passed": true
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-N.json",
+      "max_finish_error_s": 4.8379999952885555e-06,
+      "max_start_error_s": 4.676000116887735e-06,
+      "late": 25,
+      "official_late": 25,
+      "passed": true
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-T.json",
+      "max_finish_error_s": 8.10399797046557e-06,
+      "max_start_error_s": 7.948001439217478e-06,
+      "late": 41,
+      "official_late": 41,
+      "passed": true
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-N.json",
+      "max_finish_error_s": 4.46800549980253e-06,
+      "max_start_error_s": 4.004003130830824e-06,
+      "late": 92,
+      "official_late": 92,
+      "passed": true
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-T.json",
+      "max_finish_error_s": 8.313989383168519e-06,
+      "max_start_error_s": 8.189999789465219e-06,
+      "late": 31,
+      "official_late": 31,
+      "passed": true
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-000.json",
+      "max_finish_error_s": 4.535847210718202e-06,
+      "max_start_error_s": 4.368275540400646e-06,
+      "late": 45,
+      "official_late": 45,
+      "passed": true
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-001.json",
+      "max_finish_error_s": 1.2455579053494148e-05,
+      "max_start_error_s": 1.2416743629728444e-05,
+      "late": 160,
+      "official_late": 160,
+      "passed": true
+    },
+    {
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-002.json",
+      "max_finish_error_s": 9.517999160379986e-06,
+      "max_start_error_s": 9.416722150490386e-06,
+      "late": 5,
+      "official_late": 5,
+      "passed": true
+    }
+  ],
+  "scope": "Pinned8.5.7 precision adapter; independent timing, shared official objective composition"
+}

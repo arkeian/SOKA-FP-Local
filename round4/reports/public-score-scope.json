@@ -1,0 +1,23 @@
+{
+  "instances_by_method": {
+    "r4_f": [
+      "P-G-N",
+      "P-G-T",
+      "P-R-N",
+      "P-R-T",
+      "P-S-N",
+      "P-S-T"
+    ],
+    "r4_a": [
+      "P-G-N",
+      "P-G-T",
+      "P-R-N",
+      "P-R-T",
+      "P-S-N",
+      "P-S-T"
+    ]
+  },
+  "all_six_public_instances": true,
+  "label": "Six-instance local rubric",
+  "anchors": "unchanged organizer anchors"
+}

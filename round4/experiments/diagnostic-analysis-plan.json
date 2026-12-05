@@ -1,0 +1,11 @@
+{
+  "created_epoch": 1796382173.556349,
+  "assessment_outcomes_unseen": true,
+  "strata": "all four error families, three bases each",
+  "contrasts": [
+    "r4_d/r4_f",
+    "r4_e/r4_c"
+  ],
+  "aggregation": "paired seeds within base; workload bootstrap 10000 seed2026120404",
+  "scope": "Descriptive uncertainty diagnostic; no selection or solver changes"
+}

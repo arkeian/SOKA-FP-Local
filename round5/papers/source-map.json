@@ -1,0 +1,358 @@
+{
+  "epoch": 1796401899.0344236,
+  "papers": [
+    {
+      "id": "dsb",
+      "path": "round5/papers/sciadv.abe7953.pdf",
+      "publication": "2021;PDF dated3Feb, DOI registry issue5Feb",
+      "type": "journal",
+      "url": "https://doi.org/10.1126/sciadv.abe7953",
+      "download_url": "https://www.science.org/doi/pdf/10.1126/sciadv.abe7953",
+      "access_date": "2026-12-04",
+      "license_status": "CC BY4.0",
+      "access": "supplied PDF; full dynamics/Methods inspected; publisher/PMC browser route restricted",
+      "mechanism_and_departures": "Eq17/18,symplecticEuler,inelasticwalls; local10bit,fieldextension,64iterations8samples; nohardwarebenchmarkreproduction",
+      "sha256": "55a5c6cf213714dcac657ef3765abf3a8bb05bcaebdeecce4a3047675e4707d3",
+      "bytes": 747594
+    },
+    {
+      "id": "tesb",
+      "path": "round5/papers/s42005-026-02538-2.pdf",
+      "publication": "2026-02-10",
+      "type": "journal",
+      "url": "https://www.nature.com/articles/s42005-026-02538-2",
+      "download_url": "https://www.nature.com/articles/s42005-026-02538-2.pdf",
+      "access_date": "2026-12-04",
+      "license_status": "CC BY-NC-ND4.0,unalteredPDF",
+      "access": "suppliedfullPDF+methodsfigure+downloaded supplement; authorCPUcode inspected",
+      "mechanism_and_departures": "Eq9/10;alpha.9,beta1,minibatch2,c0check.05;64iterations8samples instead10000/100; resetcheckingstates; linearfields retained,columnshapechecked",
+      "sha256": "766865f34d9c342120488d25bb3993ea5da02a7b4ee385c62b3dfcb0839b8577",
+      "bytes": 1062067
+    },
+    {
+      "id": "simcim",
+      "path": "round5/papers/1901.08927v2.pdf",
+      "publication": "2019",
+      "type": "author manuscript v2/OpticsExpressjournal",
+      "url": "https://doi.org/10.1364/OE.27.010288",
+      "download_url": "https://arxiv.org/pdf/1901.08927v2",
+      "access_date": "2026-12-04",
+      "license_status": "OSA Open Access Publishing Agreement stated in PDF",
+      "access": "supplied full manuscript read; no original author code located in source/paper search; later third-party code not substituted",
+      "mechanism_and_departures": "Eq5/6,amplitudeclipping,beta.9;NumPyCPUinsteadTensorFlow/PyTorchGPU; localtanhpump,noise.01,coupling.2,EMAconvention explicit; field extension gradient",
+      "sha256": "c153acb0e8e1868fc45f7c1f142c99a3526bc9f93c17eae70495f54aef43763e",
+      "bytes": 2305466
+    },
+    {
+      "id": "sqa",
+      "path": "round5/papers/0205280v1.pdf",
+      "publication": "2002-03-29 journal /2002-05-14 manuscript",
+      "type": "author manuscript v1",
+      "url": "https://doi.org/10.1126/science.1068774",
+      "download_url": "https://arxiv.org/pdf/cond-mat/0205280v1",
+      "access_date": "2026-12-04",
+      "license_status": "manuscript license not printed; provided by user",
+      "access": "full supplied manuscript read; PIMC equations and schedules inspected; no originalcode supplied",
+      "mechanism_and_departures": "PT1,P8,Gamma2.5linear->1e-6,periodicTrotter;8sweepCAwarmstart;densefields/localgraphinstead2Dspinlattice;64sweeps; noarbitrarytunnelingjump",
+      "sha256": "91c2cbf9469d9aa53b0a6e6b7c3256df9bb88c61e8cc70df70de47e567dd9587",
+      "bytes": 317155
+    },
+    {
+      "id": "fog-qiea",
+      "path": "round5/papers/s41598-025-33627-x.pdf",
+      "publication": "2026-02-01",
+      "type": "journal",
+      "url": "https://www.nature.com/articles/s41598-025-33627-x",
+      "download_url": "https://www.nature.com/articles/s41598-025-33627-x.pdf",
+      "access_date": "2026-12-04",
+      "license_status": "CC BY-NC-ND4.0,unalteredPDF",
+      "access": "full supplied PDF and Algorithm4page11 visually inspected",
+      "mechanism_and_departures": "Deferred: corr(t,j),theta initialization/state and categorical/binary normalization insufficiently unambiguous for named reproduction within boundedrescue; noauthorcode supplied; not a measured family failure",
+      "sha256": "6d9fd4774acc7624fd538a0e39875eef59bfb395a1a7a8da5e66216457044c43",
+      "bytes": 6221881
+    },
+    {
+      "id": "cqga",
+      "publication": "2024;online17May inauthorcopy, SeptemberissueinDOIregistry",
+      "type": "journal;publicauthorupload12Jun2024",
+      "url": "https://doi.org/10.1016/j.jpdc.2024.104920",
+      "download_url": "https://www.researchgate.net/publication/380678694_Cost-aware_quantum-inspired_genetic_algorithm_for_workflow_scheduling_in_hybrid_clouds",
+      "access_date": "2026-12-04",
+      "license_status": "author-upload copyright notice;PDFdownload403",
+      "access": "author-upload full methods sections5.1\u20135.8 andTable2 read via browser; directauthorPDF403,publisher inaccessible",
+      "mechanism_and_departures": "Deferred: text/Algorithm2 reverse measurement bit condition; task-to-multiVMdecoder120qubits/3genes/40bits underspecified; no faithful named port invented"
+    },
+    {
+      "id": "han-kim",
+      "publication": "2002",
+      "type": "journal",
+      "url": "https://doi.org/10.1109/TEVC.2002.804320",
+      "access_date": "2026-12-04",
+      "access": "not used; not needed to fill slots or duplicate QIGA/QIEA lineage"
+    }
+  ],
+  "author_code": {
+    "repository": "https://github.com/Tao-qubit/Tabu-Enhanced-Simulated-Bifurcation",
+    "commit": "e41481fae81c2e3c49841af0b1e27b8c14872fd8",
+    "license": "MIT",
+    "saved": [
+      "author-code/tSB.py",
+      "author-code/LICENSE",
+      "author-code/tesb-commit.json"
+    ],
+    "dependencies": "numpy,pandas,scipy;onlyinspectedSBclassusesnumpy;datasetroutinepandasnotimportedinsubmission",
+    "validation": "ASTextractSBclass;fieldmustshape(N,1)inbatchedauthorcode;12stepnonzerofieldtrajectoryparitytested",
+    "code_copied_into_solver": false
+  },
+  "registry_checked": {
+    "checked_epoch": 1796402078.233991,
+    "records": [
+      {
+        "DOI": "10.1038/s41598-025-33627-x",
+        "title": [
+          "A quantum-driven multi-objective scheduler for scalable task orchestration in fog-based cyber-physical-social systems"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              1
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              1
+            ]
+          ]
+        },
+        "published-print": null,
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  2,
+                  1
+                ]
+              ],
+              "date-time": "2026-02-01T00:00:00Z",
+              "timestamp": 1769904000000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  2,
+                  18
+                ]
+              ],
+              "date-time": "2026-02-18T00:00:00Z",
+              "timestamp": 1771372800000
+            },
+            "content-version": "vor",
+            "delay-in-days": 17,
+            "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+          }
+        ],
+        "URL": "https://doi.org/10.1038/s41598-025-33627-x",
+        "type": "journal-article"
+      },
+      {
+        "DOI": "10.1038/s42005-026-02538-2",
+        "title": [
+          "Tabu-Enhanced Simulated Bifurcation for combinatorial optimization"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              10
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              10
+            ]
+          ]
+        },
+        "published-print": null,
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  2,
+                  10
+                ]
+              ],
+              "date-time": "2026-02-10T00:00:00Z",
+              "timestamp": 1770681600000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  3,
+                  19
+                ]
+              ],
+              "date-time": "2026-03-19T00:00:00Z",
+              "timestamp": 1773878400000
+            },
+            "content-version": "vor",
+            "delay-in-days": 37,
+            "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+          }
+        ],
+        "URL": "https://doi.org/10.1038/s42005-026-02538-2",
+        "type": "journal-article"
+      },
+      {
+        "DOI": "10.1126/sciadv.abe7953",
+        "title": [
+          "High-performance combinatorial optimization based on classical mechanics"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2021,
+              2,
+              5
+            ]
+          ]
+        },
+        "published-online": null,
+        "published-print": {
+          "date-parts": [
+            [
+              2021,
+              2,
+              5
+            ]
+          ]
+        },
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  2,
+                  3
+                ]
+              ],
+              "date-time": "2021-02-03T00:00:00Z",
+              "timestamp": 1612310400000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by-nc/4.0/"
+          }
+        ],
+        "URL": "https://doi.org/10.1126/sciadv.abe7953",
+        "type": "journal-article"
+      },
+      {
+        "DOI": "10.1364/OE.27.010288",
+        "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      },
+      {
+        "DOI": "10.1016/j.jpdc.2024.104920",
+        "title": [
+          "Cost-aware quantum-inspired genetic algorithm for workflow scheduling in hybrid clouds"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              9
+            ]
+          ]
+        },
+        "published-online": null,
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              9
+            ]
+          ]
+        },
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  9,
+                  1
+                ]
+              ],
+              "date-time": "2024-09-01T00:00:00Z",
+              "timestamp": 1725148800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  9,
+                  1
+                ]
+              ],
+              "date-time": "2024-09-01T00:00:00Z",
+              "timestamp": 1725148800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/legal/tdmrep-license"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  6,
+                  7
+                ]
+              ],
+              "date-time": "2024-06-07T00:00:00Z",
+              "timestamp": 1717718400000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "URL": "https://doi.org/10.1016/j.jpdc.2024.104920",
+        "type": "journal-article"
+      }
+    ]
+  }
+}

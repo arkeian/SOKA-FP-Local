@@ -1,0 +1,59 @@
+{
+  "created_epoch": 1796394252.2802782,
+  "cloudsim_cases": [
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-004.json",
+      "seed": 111001
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-003.json",
+      "seed": 111001
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-000.json",
+      "seed": 111001
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 112001
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 112001
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 112001
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 112001
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 112001
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 112001
+    }
+  ]
+}

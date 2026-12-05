@@ -1,0 +1,101 @@
+{
+  "created_epoch": 1796391675.7121801,
+  "elapsed_minutes": 243.72853637139002,
+  "all_passed": true,
+  "checks": {
+    "prequality_source_data_protocol_unchanged": true,
+    "prior_handoff_preserved": true,
+    "training_exact_coverage_first_environment_valid": true,
+    "training_plan_precedes_outcomes": true,
+    "selection_exact_coverage_first_environment_valid": true,
+    "selection_plan_precedes_outcomes": true,
+    "assessment_exact_coverage_first_environment_valid": true,
+    "assessment_plan_precedes_outcomes": true,
+    "public_exact_coverage_first_environment_valid": true,
+    "public_plan_precedes_outcomes": true,
+    "causal_exact_coverage_first_environment_valid": true,
+    "causal_plan_precedes_outcomes": true,
+    "controller_exact_coverage_first_environment_valid": true,
+    "controller_plan_precedes_outcomes": true,
+    "exact_sources_inputs": true,
+    "original_limits": true,
+    "resources_within_limits": true,
+    "paid_first_rounded_archive": true,
+    "zero_algorithm_failures": true,
+    "all_saved_oracle_fast_detail_parity": true,
+    "controller_separate_source_data_protocol_freeze": true,
+    "controller_inherits_exact_frozen_engine_definitions": true,
+    "controller_trigger_only_after_failed_core_selection": true,
+    "controller_full_cost_reserved_before_outcomes": true,
+    "controller_cloudsim_plan_precedes_outcomes": true,
+    "verification_plan_before_final": true,
+    "uncertainty_strata_declared_before_assessment": true,
+    "cloudsim_dependency_pins": true,
+    "cloudsim_classes_and_source_preserved": true,
+    "cloudsim_12_fixed_samples": true,
+    "cloudsim_controller_three_fixed_samples": true,
+    "selection_freeze_before_final": true,
+    "maximum_final_cost_allocated_before_selection": true,
+    "all_source_freeze_before_training": true,
+    "serial_optimizers": true,
+    "default_exact_frozen_bytes": true,
+    "control_exact_frozen_bytes": true,
+    "four_original_CLI_checks": true,
+    "prequality_tests_passed": true,
+    "both_exchange_and_ordering_shapes_checked": true,
+    "controller_worse_acceptance_budget_archive_guard_tests": true,
+    "within_original_clock": true
+  },
+  "coverage": {
+    "training": {
+      "planned": 96,
+      "completed": 96,
+      "attempts": 96,
+      "environment_invalid": 0,
+      "algorithm_failures": 0
+    },
+    "selection": {
+      "planned": 84,
+      "completed": 84,
+      "attempts": 84,
+      "environment_invalid": 0,
+      "algorithm_failures": 0
+    },
+    "assessment": {
+      "planned": 144,
+      "completed": 144,
+      "attempts": 144,
+      "environment_invalid": 0,
+      "algorithm_failures": 0
+    },
+    "public": {
+      "planned": 36,
+      "completed": 36,
+      "attempts": 36,
+      "environment_invalid": 0,
+      "algorithm_failures": 0
+    },
+    "causal": {
+      "planned": 12,
+      "completed": 12,
+      "attempts": 12,
+      "environment_invalid": 0,
+      "algorithm_failures": 0
+    },
+    "controller": {
+      "planned": 36,
+      "completed": 36,
+      "attempts": 36,
+      "environment_invalid": 0,
+      "algorithm_failures": 0
+    }
+  },
+  "timed_runs": 408,
+  "primary_timed_runs": 372,
+  "controller_timed_runs": 36,
+  "winner": "r4_a",
+  "default_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+  "remaining_required_work": [],
+  "power_samples": 28086,
+  "maximum_power_sample_gap_s": 0.5075094699859619
+}

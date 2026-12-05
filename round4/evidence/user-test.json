@@ -1,0 +1,39 @@
+{
+  "source": "user supplied screenshots",
+  "instance": "P-G-N",
+  "n": 600,
+  "budget": 12000,
+  "display_seed": "#1; numeric seed unavailable",
+  "status": "OK",
+  "FE": 6440,
+  "wall_s": 42.8,
+  "fitness_display": 1.2255,
+  "makespan_s": 1918.0,
+  "cost": 7599.1,
+  "DI": 0.406,
+  "late_tasks": 23,
+  "checkpoints_display": [
+    1.2467,
+    1.2387,
+    1.2247
+  ],
+  "cloudsim_display": "match",
+  "solver_sha256": "not present in screenshot",
+  "images": [
+    {
+      "path": "/home/fedora/.codex/attachments/e1396332-cbf7-4f58-b91f-bd228a3c6af7/image-1.png",
+      "sha256": "51b30886af8e494e0622309a83962045a86f15be4343478da7e40a30a92f4bec",
+      "local_copy": "round4/evidence/user-test-image-1.png"
+    },
+    {
+      "path": "/home/fedora/.codex/attachments/e1396332-cbf7-4f58-b91f-bd228a3c6af7/image-2.png",
+      "sha256": "d549aec4c9aaf96e9c86f3006b66fb2d84f16b6e631a19e09afd10baa4450ad2",
+      "local_copy": "round4/evidence/user-test-image-2.png"
+    },
+    {
+      "path": "/home/fedora/.codex/attachments/e1396332-cbf7-4f58-b91f-bd228a3c6af7/image-3.png",
+      "sha256": "a4c8c50b433160f10edfc236e33ff9c85e475e43389774fa6cd60a0e0459a496",
+      "local_copy": "round4/evidence/user-test-image-3.png"
+    }
+  ]
+}

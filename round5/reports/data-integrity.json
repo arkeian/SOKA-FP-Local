@@ -1,0 +1,135 @@
+{
+  "all_passed": true,
+  "checks": {
+    "mapping_frozen_input_hashes": true,
+    "mapping_unique_fixture_bytes": true,
+    "mapping_unchanged_original_limits": true,
+    "screen_frozen_input_hashes": true,
+    "screen_unique_fixture_bytes": true,
+    "screen_unchanged_original_limits": true,
+    "probes_frozen_input_hashes": true,
+    "probes_unique_fixture_bytes": true,
+    "probes_unchanged_original_limits": true,
+    "selection_frozen_input_hashes": true,
+    "selection_unique_fixture_bytes": true,
+    "selection_unchanged_original_limits": true,
+    "hybrid_frozen_input_hashes": true,
+    "hybrid_unique_fixture_bytes": true,
+    "hybrid_unchanged_original_limits": true,
+    "assessment_frozen_input_hashes": true,
+    "assessment_unique_fixture_bytes": true,
+    "assessment_unchanged_original_limits": true,
+    "causal_frozen_input_hashes": true,
+    "causal_unique_fixture_bytes": true,
+    "causal_unchanged_original_limits": true,
+    "independent_roles_no_identical_fixture": true,
+    "causal_actual_and_resources_fixed": true
+  },
+  "causal": [
+    {
+      "base_id": "r5-assessment-003",
+      "variants": 3,
+      "actual_and_resources_fixed": true,
+      "estimate_variants": 3
+    },
+    {
+      "base_id": "r5-assessment-005",
+      "variants": 3,
+      "actual_and_resources_fixed": true,
+      "estimate_variants": 3
+    }
+  ],
+  "factor_margins": {
+    "selection": {
+      "n": {
+        "300": 4,
+        "600": 4,
+        "1000": 4
+      },
+      "error": {
+        "over_short": 3,
+        "under": 3,
+        "positive": 3,
+        "negative": 3
+      },
+      "tier": {
+        "tight": 6,
+        "normal": 6
+      },
+      "distribution": {
+        "lognormal": 4,
+        "mixed": 5,
+        "weibull-withheld": 2,
+        "pareto": 1
+      },
+      "ram": {
+        "loose": 4,
+        "restricted": 8
+      }
+    },
+    "hybrid": {
+      "n": {
+        "300": 4,
+        "600": 4,
+        "1000": 4
+      },
+      "error": {
+        "under": 3,
+        "positive": 3,
+        "over_short": 3,
+        "negative": 3
+      },
+      "tier": {
+        "tight": 6,
+        "normal": 6
+      },
+      "distribution": {
+        "lognormal": 6,
+        "mixed": 3,
+        "pareto": 1,
+        "weibull-withheld": 2
+      },
+      "ram": {
+        "loose": 4,
+        "restricted": 8
+      }
+    },
+    "assessment": {
+      "n": {
+        "300": 4,
+        "600": 4,
+        "1000": 4
+      },
+      "error": {
+        "under": 3,
+        "positive": 3,
+        "negative": 3,
+        "over_short": 3
+      },
+      "tier": {
+        "tight": 6,
+        "normal": 6
+      },
+      "distribution": {
+        "pareto": 2,
+        "mixed": 6,
+        "weibull-withheld": 2,
+        "SDSC-fresh-custom-records": 2
+      },
+      "ram": {
+        "loose": 4,
+        "restricted": 8
+      }
+    }
+  },
+  "overlap": {
+    "old_fixture_hashes": 156,
+    "exact_fixture_overlap": 0,
+    "old_custom_indices_excluded": 8967,
+    "raw_sha256": "e03fe48be50c4ab04d6bb2285296d9c3399e9c1f27ee79b754ad32a14abd9bac",
+    "public_record_overlap": "not reconstructible",
+    "raw_pool_previously_consumed": true,
+    "fresh_SDSC_index_count": 1600
+  },
+  "limitation": "Generator streams and non-overlap do not establish hidden-set similarity. Factors are not fully crossed."
+}

@@ -1,0 +1,878 @@
+{
+  "role": "screen",
+  "created_epoch": 1796401814.4947453,
+  "jobs": [
+    {
+      "method": "F",
+      "path": "round5/fixtures/screen/r5-screen-000.json",
+      "seed": 510001,
+      "solver_path": "round5/control/fallback_solver.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "b47807f468ea6ecfeb2a615bb98726b8ffac1fd93df18514aab51b84c2d850c4"
+    },
+    {
+      "method": "tabu",
+      "path": "round5/fixtures/screen/r5-screen-000.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/tabu.py",
+      "solver_sha256": "77654aea1f2f5b8b05d2e8013aae39eea0c7d408da7c49f71307978518900295",
+      "data_sha256": "b47807f468ea6ecfeb2a615bb98726b8ffac1fd93df18514aab51b84c2d850c4"
+    },
+    {
+      "method": "tesb",
+      "path": "round5/fixtures/screen/r5-screen-000.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/tesb.py",
+      "solver_sha256": "7873e5ab7b5f1c46b1cd220f70c634d124116fbe292cb0cee1381831b595126e",
+      "data_sha256": "b47807f468ea6ecfeb2a615bb98726b8ffac1fd93df18514aab51b84c2d850c4"
+    },
+    {
+      "method": "random",
+      "path": "round5/fixtures/screen/r5-screen-000.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/random.py",
+      "solver_sha256": "ca123ec045060f787e394bbb1b51ce7ed27289cb32725e3f1b1e4003106bde17",
+      "data_sha256": "b47807f468ea6ecfeb2a615bb98726b8ffac1fd93df18514aab51b84c2d850c4"
+    },
+    {
+      "method": "sqa",
+      "path": "round5/fixtures/screen/r5-screen-000.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/sqa.py",
+      "solver_sha256": "3c89e9354f2169fb9001abc5697c92c7deae30daa2eb88e9311e943787f4a483",
+      "data_sha256": "b47807f468ea6ecfeb2a615bb98726b8ffac1fd93df18514aab51b84c2d850c4"
+    },
+    {
+      "method": "A",
+      "path": "round5/fixtures/screen/r5-screen-000.json",
+      "seed": 510001,
+      "solver_path": "round5/control/solver.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "b47807f468ea6ecfeb2a615bb98726b8ffac1fd93df18514aab51b84c2d850c4"
+    },
+    {
+      "method": "dsb",
+      "path": "round5/fixtures/screen/r5-screen-000.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/dsb.py",
+      "solver_sha256": "61d82a5840cfb0a792470deb0210b6ef6604e55ae71bd7eda44264558e580d7c",
+      "data_sha256": "b47807f468ea6ecfeb2a615bb98726b8ffac1fd93df18514aab51b84c2d850c4"
+    },
+    {
+      "method": "sa",
+      "path": "round5/fixtures/screen/r5-screen-000.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/sa.py",
+      "solver_sha256": "b31725ebcc84767030b214d7f8595532145014f02b4655a4684cd487febd3429",
+      "data_sha256": "b47807f468ea6ecfeb2a615bb98726b8ffac1fd93df18514aab51b84c2d850c4"
+    },
+    {
+      "method": "simcim",
+      "path": "round5/fixtures/screen/r5-screen-000.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/simcim.py",
+      "solver_sha256": "e49b342cc473b0d3e67d623dfa40b58abf38cbdd561d7cb2770f035d057e351b",
+      "data_sha256": "b47807f468ea6ecfeb2a615bb98726b8ffac1fd93df18514aab51b84c2d850c4"
+    },
+    {
+      "method": "random",
+      "path": "round5/fixtures/screen/r5-screen-000.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/random.py",
+      "solver_sha256": "ca123ec045060f787e394bbb1b51ce7ed27289cb32725e3f1b1e4003106bde17",
+      "data_sha256": "b47807f468ea6ecfeb2a615bb98726b8ffac1fd93df18514aab51b84c2d850c4"
+    },
+    {
+      "method": "sa",
+      "path": "round5/fixtures/screen/r5-screen-000.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/sa.py",
+      "solver_sha256": "b31725ebcc84767030b214d7f8595532145014f02b4655a4684cd487febd3429",
+      "data_sha256": "b47807f468ea6ecfeb2a615bb98726b8ffac1fd93df18514aab51b84c2d850c4"
+    },
+    {
+      "method": "tesb",
+      "path": "round5/fixtures/screen/r5-screen-000.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/tesb.py",
+      "solver_sha256": "7873e5ab7b5f1c46b1cd220f70c634d124116fbe292cb0cee1381831b595126e",
+      "data_sha256": "b47807f468ea6ecfeb2a615bb98726b8ffac1fd93df18514aab51b84c2d850c4"
+    },
+    {
+      "method": "F",
+      "path": "round5/fixtures/screen/r5-screen-000.json",
+      "seed": 510002,
+      "solver_path": "round5/control/fallback_solver.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "b47807f468ea6ecfeb2a615bb98726b8ffac1fd93df18514aab51b84c2d850c4"
+    },
+    {
+      "method": "tabu",
+      "path": "round5/fixtures/screen/r5-screen-000.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/tabu.py",
+      "solver_sha256": "77654aea1f2f5b8b05d2e8013aae39eea0c7d408da7c49f71307978518900295",
+      "data_sha256": "b47807f468ea6ecfeb2a615bb98726b8ffac1fd93df18514aab51b84c2d850c4"
+    },
+    {
+      "method": "A",
+      "path": "round5/fixtures/screen/r5-screen-000.json",
+      "seed": 510002,
+      "solver_path": "round5/control/solver.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "b47807f468ea6ecfeb2a615bb98726b8ffac1fd93df18514aab51b84c2d850c4"
+    },
+    {
+      "method": "dsb",
+      "path": "round5/fixtures/screen/r5-screen-000.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/dsb.py",
+      "solver_sha256": "61d82a5840cfb0a792470deb0210b6ef6604e55ae71bd7eda44264558e580d7c",
+      "data_sha256": "b47807f468ea6ecfeb2a615bb98726b8ffac1fd93df18514aab51b84c2d850c4"
+    },
+    {
+      "method": "sqa",
+      "path": "round5/fixtures/screen/r5-screen-000.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/sqa.py",
+      "solver_sha256": "3c89e9354f2169fb9001abc5697c92c7deae30daa2eb88e9311e943787f4a483",
+      "data_sha256": "b47807f468ea6ecfeb2a615bb98726b8ffac1fd93df18514aab51b84c2d850c4"
+    },
+    {
+      "method": "simcim",
+      "path": "round5/fixtures/screen/r5-screen-000.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/simcim.py",
+      "solver_sha256": "e49b342cc473b0d3e67d623dfa40b58abf38cbdd561d7cb2770f035d057e351b",
+      "data_sha256": "b47807f468ea6ecfeb2a615bb98726b8ffac1fd93df18514aab51b84c2d850c4"
+    },
+    {
+      "method": "A",
+      "path": "round5/fixtures/screen/r5-screen-001.json",
+      "seed": 510001,
+      "solver_path": "round5/control/solver.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "7c5ec669fdbfe5a6cbff49c38ef59729d75ff99e7d17b753c0916c88ddfab4f4"
+    },
+    {
+      "method": "dsb",
+      "path": "round5/fixtures/screen/r5-screen-001.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/dsb.py",
+      "solver_sha256": "61d82a5840cfb0a792470deb0210b6ef6604e55ae71bd7eda44264558e580d7c",
+      "data_sha256": "7c5ec669fdbfe5a6cbff49c38ef59729d75ff99e7d17b753c0916c88ddfab4f4"
+    },
+    {
+      "method": "F",
+      "path": "round5/fixtures/screen/r5-screen-001.json",
+      "seed": 510001,
+      "solver_path": "round5/control/fallback_solver.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "7c5ec669fdbfe5a6cbff49c38ef59729d75ff99e7d17b753c0916c88ddfab4f4"
+    },
+    {
+      "method": "random",
+      "path": "round5/fixtures/screen/r5-screen-001.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/random.py",
+      "solver_sha256": "ca123ec045060f787e394bbb1b51ce7ed27289cb32725e3f1b1e4003106bde17",
+      "data_sha256": "7c5ec669fdbfe5a6cbff49c38ef59729d75ff99e7d17b753c0916c88ddfab4f4"
+    },
+    {
+      "method": "simcim",
+      "path": "round5/fixtures/screen/r5-screen-001.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/simcim.py",
+      "solver_sha256": "e49b342cc473b0d3e67d623dfa40b58abf38cbdd561d7cb2770f035d057e351b",
+      "data_sha256": "7c5ec669fdbfe5a6cbff49c38ef59729d75ff99e7d17b753c0916c88ddfab4f4"
+    },
+    {
+      "method": "tabu",
+      "path": "round5/fixtures/screen/r5-screen-001.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/tabu.py",
+      "solver_sha256": "77654aea1f2f5b8b05d2e8013aae39eea0c7d408da7c49f71307978518900295",
+      "data_sha256": "7c5ec669fdbfe5a6cbff49c38ef59729d75ff99e7d17b753c0916c88ddfab4f4"
+    },
+    {
+      "method": "sqa",
+      "path": "round5/fixtures/screen/r5-screen-001.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/sqa.py",
+      "solver_sha256": "3c89e9354f2169fb9001abc5697c92c7deae30daa2eb88e9311e943787f4a483",
+      "data_sha256": "7c5ec669fdbfe5a6cbff49c38ef59729d75ff99e7d17b753c0916c88ddfab4f4"
+    },
+    {
+      "method": "sa",
+      "path": "round5/fixtures/screen/r5-screen-001.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/sa.py",
+      "solver_sha256": "b31725ebcc84767030b214d7f8595532145014f02b4655a4684cd487febd3429",
+      "data_sha256": "7c5ec669fdbfe5a6cbff49c38ef59729d75ff99e7d17b753c0916c88ddfab4f4"
+    },
+    {
+      "method": "tesb",
+      "path": "round5/fixtures/screen/r5-screen-001.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/tesb.py",
+      "solver_sha256": "7873e5ab7b5f1c46b1cd220f70c634d124116fbe292cb0cee1381831b595126e",
+      "data_sha256": "7c5ec669fdbfe5a6cbff49c38ef59729d75ff99e7d17b753c0916c88ddfab4f4"
+    },
+    {
+      "method": "sa",
+      "path": "round5/fixtures/screen/r5-screen-001.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/sa.py",
+      "solver_sha256": "b31725ebcc84767030b214d7f8595532145014f02b4655a4684cd487febd3429",
+      "data_sha256": "7c5ec669fdbfe5a6cbff49c38ef59729d75ff99e7d17b753c0916c88ddfab4f4"
+    },
+    {
+      "method": "tesb",
+      "path": "round5/fixtures/screen/r5-screen-001.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/tesb.py",
+      "solver_sha256": "7873e5ab7b5f1c46b1cd220f70c634d124116fbe292cb0cee1381831b595126e",
+      "data_sha256": "7c5ec669fdbfe5a6cbff49c38ef59729d75ff99e7d17b753c0916c88ddfab4f4"
+    },
+    {
+      "method": "A",
+      "path": "round5/fixtures/screen/r5-screen-001.json",
+      "seed": 510002,
+      "solver_path": "round5/control/solver.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "7c5ec669fdbfe5a6cbff49c38ef59729d75ff99e7d17b753c0916c88ddfab4f4"
+    },
+    {
+      "method": "F",
+      "path": "round5/fixtures/screen/r5-screen-001.json",
+      "seed": 510002,
+      "solver_path": "round5/control/fallback_solver.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "7c5ec669fdbfe5a6cbff49c38ef59729d75ff99e7d17b753c0916c88ddfab4f4"
+    },
+    {
+      "method": "dsb",
+      "path": "round5/fixtures/screen/r5-screen-001.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/dsb.py",
+      "solver_sha256": "61d82a5840cfb0a792470deb0210b6ef6604e55ae71bd7eda44264558e580d7c",
+      "data_sha256": "7c5ec669fdbfe5a6cbff49c38ef59729d75ff99e7d17b753c0916c88ddfab4f4"
+    },
+    {
+      "method": "random",
+      "path": "round5/fixtures/screen/r5-screen-001.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/random.py",
+      "solver_sha256": "ca123ec045060f787e394bbb1b51ce7ed27289cb32725e3f1b1e4003106bde17",
+      "data_sha256": "7c5ec669fdbfe5a6cbff49c38ef59729d75ff99e7d17b753c0916c88ddfab4f4"
+    },
+    {
+      "method": "sqa",
+      "path": "round5/fixtures/screen/r5-screen-001.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/sqa.py",
+      "solver_sha256": "3c89e9354f2169fb9001abc5697c92c7deae30daa2eb88e9311e943787f4a483",
+      "data_sha256": "7c5ec669fdbfe5a6cbff49c38ef59729d75ff99e7d17b753c0916c88ddfab4f4"
+    },
+    {
+      "method": "simcim",
+      "path": "round5/fixtures/screen/r5-screen-001.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/simcim.py",
+      "solver_sha256": "e49b342cc473b0d3e67d623dfa40b58abf38cbdd561d7cb2770f035d057e351b",
+      "data_sha256": "7c5ec669fdbfe5a6cbff49c38ef59729d75ff99e7d17b753c0916c88ddfab4f4"
+    },
+    {
+      "method": "tabu",
+      "path": "round5/fixtures/screen/r5-screen-001.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/tabu.py",
+      "solver_sha256": "77654aea1f2f5b8b05d2e8013aae39eea0c7d408da7c49f71307978518900295",
+      "data_sha256": "7c5ec669fdbfe5a6cbff49c38ef59729d75ff99e7d17b753c0916c88ddfab4f4"
+    },
+    {
+      "method": "random",
+      "path": "round5/fixtures/screen/r5-screen-002.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/random.py",
+      "solver_sha256": "ca123ec045060f787e394bbb1b51ce7ed27289cb32725e3f1b1e4003106bde17",
+      "data_sha256": "f8c03f4618e18c5dcc3bb793ea877e4366d643aa662c37d4ec3570339296045a"
+    },
+    {
+      "method": "dsb",
+      "path": "round5/fixtures/screen/r5-screen-002.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/dsb.py",
+      "solver_sha256": "61d82a5840cfb0a792470deb0210b6ef6604e55ae71bd7eda44264558e580d7c",
+      "data_sha256": "f8c03f4618e18c5dcc3bb793ea877e4366d643aa662c37d4ec3570339296045a"
+    },
+    {
+      "method": "simcim",
+      "path": "round5/fixtures/screen/r5-screen-002.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/simcim.py",
+      "solver_sha256": "e49b342cc473b0d3e67d623dfa40b58abf38cbdd561d7cb2770f035d057e351b",
+      "data_sha256": "f8c03f4618e18c5dcc3bb793ea877e4366d643aa662c37d4ec3570339296045a"
+    },
+    {
+      "method": "sqa",
+      "path": "round5/fixtures/screen/r5-screen-002.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/sqa.py",
+      "solver_sha256": "3c89e9354f2169fb9001abc5697c92c7deae30daa2eb88e9311e943787f4a483",
+      "data_sha256": "f8c03f4618e18c5dcc3bb793ea877e4366d643aa662c37d4ec3570339296045a"
+    },
+    {
+      "method": "sa",
+      "path": "round5/fixtures/screen/r5-screen-002.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/sa.py",
+      "solver_sha256": "b31725ebcc84767030b214d7f8595532145014f02b4655a4684cd487febd3429",
+      "data_sha256": "f8c03f4618e18c5dcc3bb793ea877e4366d643aa662c37d4ec3570339296045a"
+    },
+    {
+      "method": "tesb",
+      "path": "round5/fixtures/screen/r5-screen-002.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/tesb.py",
+      "solver_sha256": "7873e5ab7b5f1c46b1cd220f70c634d124116fbe292cb0cee1381831b595126e",
+      "data_sha256": "f8c03f4618e18c5dcc3bb793ea877e4366d643aa662c37d4ec3570339296045a"
+    },
+    {
+      "method": "F",
+      "path": "round5/fixtures/screen/r5-screen-002.json",
+      "seed": 510001,
+      "solver_path": "round5/control/fallback_solver.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "f8c03f4618e18c5dcc3bb793ea877e4366d643aa662c37d4ec3570339296045a"
+    },
+    {
+      "method": "A",
+      "path": "round5/fixtures/screen/r5-screen-002.json",
+      "seed": 510001,
+      "solver_path": "round5/control/solver.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "f8c03f4618e18c5dcc3bb793ea877e4366d643aa662c37d4ec3570339296045a"
+    },
+    {
+      "method": "tabu",
+      "path": "round5/fixtures/screen/r5-screen-002.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/tabu.py",
+      "solver_sha256": "77654aea1f2f5b8b05d2e8013aae39eea0c7d408da7c49f71307978518900295",
+      "data_sha256": "f8c03f4618e18c5dcc3bb793ea877e4366d643aa662c37d4ec3570339296045a"
+    },
+    {
+      "method": "simcim",
+      "path": "round5/fixtures/screen/r5-screen-002.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/simcim.py",
+      "solver_sha256": "e49b342cc473b0d3e67d623dfa40b58abf38cbdd561d7cb2770f035d057e351b",
+      "data_sha256": "f8c03f4618e18c5dcc3bb793ea877e4366d643aa662c37d4ec3570339296045a"
+    },
+    {
+      "method": "tabu",
+      "path": "round5/fixtures/screen/r5-screen-002.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/tabu.py",
+      "solver_sha256": "77654aea1f2f5b8b05d2e8013aae39eea0c7d408da7c49f71307978518900295",
+      "data_sha256": "f8c03f4618e18c5dcc3bb793ea877e4366d643aa662c37d4ec3570339296045a"
+    },
+    {
+      "method": "dsb",
+      "path": "round5/fixtures/screen/r5-screen-002.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/dsb.py",
+      "solver_sha256": "61d82a5840cfb0a792470deb0210b6ef6604e55ae71bd7eda44264558e580d7c",
+      "data_sha256": "f8c03f4618e18c5dcc3bb793ea877e4366d643aa662c37d4ec3570339296045a"
+    },
+    {
+      "method": "random",
+      "path": "round5/fixtures/screen/r5-screen-002.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/random.py",
+      "solver_sha256": "ca123ec045060f787e394bbb1b51ce7ed27289cb32725e3f1b1e4003106bde17",
+      "data_sha256": "f8c03f4618e18c5dcc3bb793ea877e4366d643aa662c37d4ec3570339296045a"
+    },
+    {
+      "method": "F",
+      "path": "round5/fixtures/screen/r5-screen-002.json",
+      "seed": 510002,
+      "solver_path": "round5/control/fallback_solver.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "f8c03f4618e18c5dcc3bb793ea877e4366d643aa662c37d4ec3570339296045a"
+    },
+    {
+      "method": "sqa",
+      "path": "round5/fixtures/screen/r5-screen-002.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/sqa.py",
+      "solver_sha256": "3c89e9354f2169fb9001abc5697c92c7deae30daa2eb88e9311e943787f4a483",
+      "data_sha256": "f8c03f4618e18c5dcc3bb793ea877e4366d643aa662c37d4ec3570339296045a"
+    },
+    {
+      "method": "sa",
+      "path": "round5/fixtures/screen/r5-screen-002.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/sa.py",
+      "solver_sha256": "b31725ebcc84767030b214d7f8595532145014f02b4655a4684cd487febd3429",
+      "data_sha256": "f8c03f4618e18c5dcc3bb793ea877e4366d643aa662c37d4ec3570339296045a"
+    },
+    {
+      "method": "tesb",
+      "path": "round5/fixtures/screen/r5-screen-002.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/tesb.py",
+      "solver_sha256": "7873e5ab7b5f1c46b1cd220f70c634d124116fbe292cb0cee1381831b595126e",
+      "data_sha256": "f8c03f4618e18c5dcc3bb793ea877e4366d643aa662c37d4ec3570339296045a"
+    },
+    {
+      "method": "A",
+      "path": "round5/fixtures/screen/r5-screen-002.json",
+      "seed": 510002,
+      "solver_path": "round5/control/solver.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "f8c03f4618e18c5dcc3bb793ea877e4366d643aa662c37d4ec3570339296045a"
+    },
+    {
+      "method": "tabu",
+      "path": "round5/fixtures/screen/r5-screen-003.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/tabu.py",
+      "solver_sha256": "77654aea1f2f5b8b05d2e8013aae39eea0c7d408da7c49f71307978518900295",
+      "data_sha256": "eecdc0e0d52d632b0fed004786e5a826e0fb9860be515f77e8f3aab4050f9a6b"
+    },
+    {
+      "method": "F",
+      "path": "round5/fixtures/screen/r5-screen-003.json",
+      "seed": 510001,
+      "solver_path": "round5/control/fallback_solver.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "eecdc0e0d52d632b0fed004786e5a826e0fb9860be515f77e8f3aab4050f9a6b"
+    },
+    {
+      "method": "tesb",
+      "path": "round5/fixtures/screen/r5-screen-003.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/tesb.py",
+      "solver_sha256": "7873e5ab7b5f1c46b1cd220f70c634d124116fbe292cb0cee1381831b595126e",
+      "data_sha256": "eecdc0e0d52d632b0fed004786e5a826e0fb9860be515f77e8f3aab4050f9a6b"
+    },
+    {
+      "method": "random",
+      "path": "round5/fixtures/screen/r5-screen-003.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/random.py",
+      "solver_sha256": "ca123ec045060f787e394bbb1b51ce7ed27289cb32725e3f1b1e4003106bde17",
+      "data_sha256": "eecdc0e0d52d632b0fed004786e5a826e0fb9860be515f77e8f3aab4050f9a6b"
+    },
+    {
+      "method": "sa",
+      "path": "round5/fixtures/screen/r5-screen-003.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/sa.py",
+      "solver_sha256": "b31725ebcc84767030b214d7f8595532145014f02b4655a4684cd487febd3429",
+      "data_sha256": "eecdc0e0d52d632b0fed004786e5a826e0fb9860be515f77e8f3aab4050f9a6b"
+    },
+    {
+      "method": "dsb",
+      "path": "round5/fixtures/screen/r5-screen-003.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/dsb.py",
+      "solver_sha256": "61d82a5840cfb0a792470deb0210b6ef6604e55ae71bd7eda44264558e580d7c",
+      "data_sha256": "eecdc0e0d52d632b0fed004786e5a826e0fb9860be515f77e8f3aab4050f9a6b"
+    },
+    {
+      "method": "sqa",
+      "path": "round5/fixtures/screen/r5-screen-003.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/sqa.py",
+      "solver_sha256": "3c89e9354f2169fb9001abc5697c92c7deae30daa2eb88e9311e943787f4a483",
+      "data_sha256": "eecdc0e0d52d632b0fed004786e5a826e0fb9860be515f77e8f3aab4050f9a6b"
+    },
+    {
+      "method": "A",
+      "path": "round5/fixtures/screen/r5-screen-003.json",
+      "seed": 510001,
+      "solver_path": "round5/control/solver.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "eecdc0e0d52d632b0fed004786e5a826e0fb9860be515f77e8f3aab4050f9a6b"
+    },
+    {
+      "method": "simcim",
+      "path": "round5/fixtures/screen/r5-screen-003.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/simcim.py",
+      "solver_sha256": "e49b342cc473b0d3e67d623dfa40b58abf38cbdd561d7cb2770f035d057e351b",
+      "data_sha256": "eecdc0e0d52d632b0fed004786e5a826e0fb9860be515f77e8f3aab4050f9a6b"
+    },
+    {
+      "method": "random",
+      "path": "round5/fixtures/screen/r5-screen-003.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/random.py",
+      "solver_sha256": "ca123ec045060f787e394bbb1b51ce7ed27289cb32725e3f1b1e4003106bde17",
+      "data_sha256": "eecdc0e0d52d632b0fed004786e5a826e0fb9860be515f77e8f3aab4050f9a6b"
+    },
+    {
+      "method": "sqa",
+      "path": "round5/fixtures/screen/r5-screen-003.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/sqa.py",
+      "solver_sha256": "3c89e9354f2169fb9001abc5697c92c7deae30daa2eb88e9311e943787f4a483",
+      "data_sha256": "eecdc0e0d52d632b0fed004786e5a826e0fb9860be515f77e8f3aab4050f9a6b"
+    },
+    {
+      "method": "F",
+      "path": "round5/fixtures/screen/r5-screen-003.json",
+      "seed": 510002,
+      "solver_path": "round5/control/fallback_solver.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "eecdc0e0d52d632b0fed004786e5a826e0fb9860be515f77e8f3aab4050f9a6b"
+    },
+    {
+      "method": "A",
+      "path": "round5/fixtures/screen/r5-screen-003.json",
+      "seed": 510002,
+      "solver_path": "round5/control/solver.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "eecdc0e0d52d632b0fed004786e5a826e0fb9860be515f77e8f3aab4050f9a6b"
+    },
+    {
+      "method": "dsb",
+      "path": "round5/fixtures/screen/r5-screen-003.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/dsb.py",
+      "solver_sha256": "61d82a5840cfb0a792470deb0210b6ef6604e55ae71bd7eda44264558e580d7c",
+      "data_sha256": "eecdc0e0d52d632b0fed004786e5a826e0fb9860be515f77e8f3aab4050f9a6b"
+    },
+    {
+      "method": "sa",
+      "path": "round5/fixtures/screen/r5-screen-003.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/sa.py",
+      "solver_sha256": "b31725ebcc84767030b214d7f8595532145014f02b4655a4684cd487febd3429",
+      "data_sha256": "eecdc0e0d52d632b0fed004786e5a826e0fb9860be515f77e8f3aab4050f9a6b"
+    },
+    {
+      "method": "tabu",
+      "path": "round5/fixtures/screen/r5-screen-003.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/tabu.py",
+      "solver_sha256": "77654aea1f2f5b8b05d2e8013aae39eea0c7d408da7c49f71307978518900295",
+      "data_sha256": "eecdc0e0d52d632b0fed004786e5a826e0fb9860be515f77e8f3aab4050f9a6b"
+    },
+    {
+      "method": "tesb",
+      "path": "round5/fixtures/screen/r5-screen-003.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/tesb.py",
+      "solver_sha256": "7873e5ab7b5f1c46b1cd220f70c634d124116fbe292cb0cee1381831b595126e",
+      "data_sha256": "eecdc0e0d52d632b0fed004786e5a826e0fb9860be515f77e8f3aab4050f9a6b"
+    },
+    {
+      "method": "simcim",
+      "path": "round5/fixtures/screen/r5-screen-003.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/simcim.py",
+      "solver_sha256": "e49b342cc473b0d3e67d623dfa40b58abf38cbdd561d7cb2770f035d057e351b",
+      "data_sha256": "eecdc0e0d52d632b0fed004786e5a826e0fb9860be515f77e8f3aab4050f9a6b"
+    },
+    {
+      "method": "sa",
+      "path": "round5/fixtures/screen/r5-screen-004.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/sa.py",
+      "solver_sha256": "b31725ebcc84767030b214d7f8595532145014f02b4655a4684cd487febd3429",
+      "data_sha256": "06b33058cf2220cf9bb9d48a56adec2a81a7b6e822d5f8248606be5283db097c"
+    },
+    {
+      "method": "dsb",
+      "path": "round5/fixtures/screen/r5-screen-004.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/dsb.py",
+      "solver_sha256": "61d82a5840cfb0a792470deb0210b6ef6604e55ae71bd7eda44264558e580d7c",
+      "data_sha256": "06b33058cf2220cf9bb9d48a56adec2a81a7b6e822d5f8248606be5283db097c"
+    },
+    {
+      "method": "sqa",
+      "path": "round5/fixtures/screen/r5-screen-004.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/sqa.py",
+      "solver_sha256": "3c89e9354f2169fb9001abc5697c92c7deae30daa2eb88e9311e943787f4a483",
+      "data_sha256": "06b33058cf2220cf9bb9d48a56adec2a81a7b6e822d5f8248606be5283db097c"
+    },
+    {
+      "method": "simcim",
+      "path": "round5/fixtures/screen/r5-screen-004.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/simcim.py",
+      "solver_sha256": "e49b342cc473b0d3e67d623dfa40b58abf38cbdd561d7cb2770f035d057e351b",
+      "data_sha256": "06b33058cf2220cf9bb9d48a56adec2a81a7b6e822d5f8248606be5283db097c"
+    },
+    {
+      "method": "A",
+      "path": "round5/fixtures/screen/r5-screen-004.json",
+      "seed": 510001,
+      "solver_path": "round5/control/solver.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "06b33058cf2220cf9bb9d48a56adec2a81a7b6e822d5f8248606be5283db097c"
+    },
+    {
+      "method": "F",
+      "path": "round5/fixtures/screen/r5-screen-004.json",
+      "seed": 510001,
+      "solver_path": "round5/control/fallback_solver.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "06b33058cf2220cf9bb9d48a56adec2a81a7b6e822d5f8248606be5283db097c"
+    },
+    {
+      "method": "tesb",
+      "path": "round5/fixtures/screen/r5-screen-004.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/tesb.py",
+      "solver_sha256": "7873e5ab7b5f1c46b1cd220f70c634d124116fbe292cb0cee1381831b595126e",
+      "data_sha256": "06b33058cf2220cf9bb9d48a56adec2a81a7b6e822d5f8248606be5283db097c"
+    },
+    {
+      "method": "tabu",
+      "path": "round5/fixtures/screen/r5-screen-004.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/tabu.py",
+      "solver_sha256": "77654aea1f2f5b8b05d2e8013aae39eea0c7d408da7c49f71307978518900295",
+      "data_sha256": "06b33058cf2220cf9bb9d48a56adec2a81a7b6e822d5f8248606be5283db097c"
+    },
+    {
+      "method": "random",
+      "path": "round5/fixtures/screen/r5-screen-004.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/random.py",
+      "solver_sha256": "ca123ec045060f787e394bbb1b51ce7ed27289cb32725e3f1b1e4003106bde17",
+      "data_sha256": "06b33058cf2220cf9bb9d48a56adec2a81a7b6e822d5f8248606be5283db097c"
+    },
+    {
+      "method": "dsb",
+      "path": "round5/fixtures/screen/r5-screen-004.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/dsb.py",
+      "solver_sha256": "61d82a5840cfb0a792470deb0210b6ef6604e55ae71bd7eda44264558e580d7c",
+      "data_sha256": "06b33058cf2220cf9bb9d48a56adec2a81a7b6e822d5f8248606be5283db097c"
+    },
+    {
+      "method": "simcim",
+      "path": "round5/fixtures/screen/r5-screen-004.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/simcim.py",
+      "solver_sha256": "e49b342cc473b0d3e67d623dfa40b58abf38cbdd561d7cb2770f035d057e351b",
+      "data_sha256": "06b33058cf2220cf9bb9d48a56adec2a81a7b6e822d5f8248606be5283db097c"
+    },
+    {
+      "method": "F",
+      "path": "round5/fixtures/screen/r5-screen-004.json",
+      "seed": 510002,
+      "solver_path": "round5/control/fallback_solver.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "06b33058cf2220cf9bb9d48a56adec2a81a7b6e822d5f8248606be5283db097c"
+    },
+    {
+      "method": "tesb",
+      "path": "round5/fixtures/screen/r5-screen-004.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/tesb.py",
+      "solver_sha256": "7873e5ab7b5f1c46b1cd220f70c634d124116fbe292cb0cee1381831b595126e",
+      "data_sha256": "06b33058cf2220cf9bb9d48a56adec2a81a7b6e822d5f8248606be5283db097c"
+    },
+    {
+      "method": "tabu",
+      "path": "round5/fixtures/screen/r5-screen-004.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/tabu.py",
+      "solver_sha256": "77654aea1f2f5b8b05d2e8013aae39eea0c7d408da7c49f71307978518900295",
+      "data_sha256": "06b33058cf2220cf9bb9d48a56adec2a81a7b6e822d5f8248606be5283db097c"
+    },
+    {
+      "method": "sa",
+      "path": "round5/fixtures/screen/r5-screen-004.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/sa.py",
+      "solver_sha256": "b31725ebcc84767030b214d7f8595532145014f02b4655a4684cd487febd3429",
+      "data_sha256": "06b33058cf2220cf9bb9d48a56adec2a81a7b6e822d5f8248606be5283db097c"
+    },
+    {
+      "method": "sqa",
+      "path": "round5/fixtures/screen/r5-screen-004.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/sqa.py",
+      "solver_sha256": "3c89e9354f2169fb9001abc5697c92c7deae30daa2eb88e9311e943787f4a483",
+      "data_sha256": "06b33058cf2220cf9bb9d48a56adec2a81a7b6e822d5f8248606be5283db097c"
+    },
+    {
+      "method": "random",
+      "path": "round5/fixtures/screen/r5-screen-004.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/random.py",
+      "solver_sha256": "ca123ec045060f787e394bbb1b51ce7ed27289cb32725e3f1b1e4003106bde17",
+      "data_sha256": "06b33058cf2220cf9bb9d48a56adec2a81a7b6e822d5f8248606be5283db097c"
+    },
+    {
+      "method": "A",
+      "path": "round5/fixtures/screen/r5-screen-004.json",
+      "seed": 510002,
+      "solver_path": "round5/control/solver.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "06b33058cf2220cf9bb9d48a56adec2a81a7b6e822d5f8248606be5283db097c"
+    },
+    {
+      "method": "tabu",
+      "path": "round5/fixtures/screen/r5-screen-005.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/tabu.py",
+      "solver_sha256": "77654aea1f2f5b8b05d2e8013aae39eea0c7d408da7c49f71307978518900295",
+      "data_sha256": "ba5c386871964de5284e1388149256493bb1253efd27b49d671560c1d449b782"
+    },
+    {
+      "method": "simcim",
+      "path": "round5/fixtures/screen/r5-screen-005.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/simcim.py",
+      "solver_sha256": "e49b342cc473b0d3e67d623dfa40b58abf38cbdd561d7cb2770f035d057e351b",
+      "data_sha256": "ba5c386871964de5284e1388149256493bb1253efd27b49d671560c1d449b782"
+    },
+    {
+      "method": "F",
+      "path": "round5/fixtures/screen/r5-screen-005.json",
+      "seed": 510001,
+      "solver_path": "round5/control/fallback_solver.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "ba5c386871964de5284e1388149256493bb1253efd27b49d671560c1d449b782"
+    },
+    {
+      "method": "random",
+      "path": "round5/fixtures/screen/r5-screen-005.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/random.py",
+      "solver_sha256": "ca123ec045060f787e394bbb1b51ce7ed27289cb32725e3f1b1e4003106bde17",
+      "data_sha256": "ba5c386871964de5284e1388149256493bb1253efd27b49d671560c1d449b782"
+    },
+    {
+      "method": "tesb",
+      "path": "round5/fixtures/screen/r5-screen-005.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/tesb.py",
+      "solver_sha256": "7873e5ab7b5f1c46b1cd220f70c634d124116fbe292cb0cee1381831b595126e",
+      "data_sha256": "ba5c386871964de5284e1388149256493bb1253efd27b49d671560c1d449b782"
+    },
+    {
+      "method": "sa",
+      "path": "round5/fixtures/screen/r5-screen-005.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/sa.py",
+      "solver_sha256": "b31725ebcc84767030b214d7f8595532145014f02b4655a4684cd487febd3429",
+      "data_sha256": "ba5c386871964de5284e1388149256493bb1253efd27b49d671560c1d449b782"
+    },
+    {
+      "method": "A",
+      "path": "round5/fixtures/screen/r5-screen-005.json",
+      "seed": 510001,
+      "solver_path": "round5/control/solver.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "ba5c386871964de5284e1388149256493bb1253efd27b49d671560c1d449b782"
+    },
+    {
+      "method": "sqa",
+      "path": "round5/fixtures/screen/r5-screen-005.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/sqa.py",
+      "solver_sha256": "3c89e9354f2169fb9001abc5697c92c7deae30daa2eb88e9311e943787f4a483",
+      "data_sha256": "ba5c386871964de5284e1388149256493bb1253efd27b49d671560c1d449b782"
+    },
+    {
+      "method": "dsb",
+      "path": "round5/fixtures/screen/r5-screen-005.json",
+      "seed": 510001,
+      "solver_path": "round5/solvers/dsb.py",
+      "solver_sha256": "61d82a5840cfb0a792470deb0210b6ef6604e55ae71bd7eda44264558e580d7c",
+      "data_sha256": "ba5c386871964de5284e1388149256493bb1253efd27b49d671560c1d449b782"
+    },
+    {
+      "method": "A",
+      "path": "round5/fixtures/screen/r5-screen-005.json",
+      "seed": 510002,
+      "solver_path": "round5/control/solver.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "ba5c386871964de5284e1388149256493bb1253efd27b49d671560c1d449b782"
+    },
+    {
+      "method": "tabu",
+      "path": "round5/fixtures/screen/r5-screen-005.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/tabu.py",
+      "solver_sha256": "77654aea1f2f5b8b05d2e8013aae39eea0c7d408da7c49f71307978518900295",
+      "data_sha256": "ba5c386871964de5284e1388149256493bb1253efd27b49d671560c1d449b782"
+    },
+    {
+      "method": "dsb",
+      "path": "round5/fixtures/screen/r5-screen-005.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/dsb.py",
+      "solver_sha256": "61d82a5840cfb0a792470deb0210b6ef6604e55ae71bd7eda44264558e580d7c",
+      "data_sha256": "ba5c386871964de5284e1388149256493bb1253efd27b49d671560c1d449b782"
+    },
+    {
+      "method": "sqa",
+      "path": "round5/fixtures/screen/r5-screen-005.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/sqa.py",
+      "solver_sha256": "3c89e9354f2169fb9001abc5697c92c7deae30daa2eb88e9311e943787f4a483",
+      "data_sha256": "ba5c386871964de5284e1388149256493bb1253efd27b49d671560c1d449b782"
+    },
+    {
+      "method": "sa",
+      "path": "round5/fixtures/screen/r5-screen-005.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/sa.py",
+      "solver_sha256": "b31725ebcc84767030b214d7f8595532145014f02b4655a4684cd487febd3429",
+      "data_sha256": "ba5c386871964de5284e1388149256493bb1253efd27b49d671560c1d449b782"
+    },
+    {
+      "method": "random",
+      "path": "round5/fixtures/screen/r5-screen-005.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/random.py",
+      "solver_sha256": "ca123ec045060f787e394bbb1b51ce7ed27289cb32725e3f1b1e4003106bde17",
+      "data_sha256": "ba5c386871964de5284e1388149256493bb1253efd27b49d671560c1d449b782"
+    },
+    {
+      "method": "simcim",
+      "path": "round5/fixtures/screen/r5-screen-005.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/simcim.py",
+      "solver_sha256": "e49b342cc473b0d3e67d623dfa40b58abf38cbdd561d7cb2770f035d057e351b",
+      "data_sha256": "ba5c386871964de5284e1388149256493bb1253efd27b49d671560c1d449b782"
+    },
+    {
+      "method": "F",
+      "path": "round5/fixtures/screen/r5-screen-005.json",
+      "seed": 510002,
+      "solver_path": "round5/control/fallback_solver.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "ba5c386871964de5284e1388149256493bb1253efd27b49d671560c1d449b782"
+    },
+    {
+      "method": "tesb",
+      "path": "round5/fixtures/screen/r5-screen-005.json",
+      "seed": 510002,
+      "solver_path": "round5/solvers/tesb.py",
+      "solver_sha256": "7873e5ab7b5f1c46b1cd220f70c634d124116fbe292cb0cee1381831b595126e",
+      "data_sha256": "ba5c386871964de5284e1388149256493bb1253efd27b49d671560c1d449b782"
+    }
+  ],
+  "runner_sha256": "2f049a215f3a586b7cc7a1719a930be590be09237f5aea97e6867f4b2941cb40",
+  "harness_adapter_sha256": "d89b6223f1628e221e67abbcd8e3fb95e388322befecd6d385b0065e51bac44f",
+  "rule": "First environmentally valid attempt per job is retained, regardless of fitness/status. Invalid environmental attempts retained separately. Original limits.",
+  "screen_limits": {
+    "budget_fe": 256,
+    "cpu_time_limit_s": 1.5,
+    "wall_time_limit_s": 6.0
+  }
+}

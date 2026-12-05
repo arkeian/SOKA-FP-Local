@@ -1,0 +1,26 @@
+{
+  "observed_WIB": "2026-12-04T17:13:32.408469+07:00",
+  "python": "3.12.16 (main, Oct 29 2026, 00:00:00) [GCC 16.2.1 20260819 (Red Hat 16.2.1-2)]",
+  "executable": "/home/fedora/Cofiles/SOKA-FP/.venv/bin/python",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "platform": "Linux-7.3.4-200.fc44.x86_64-x86_64-with-glibc2.43",
+  "cpu_model": "AMD Ryzen 5 7535HS with Radeon Graphics",
+  "logical_cpus": 12,
+  "memory": "MemTotal:       25679492 kB",
+  "profile": "performance",
+  "mains": [
+    {
+      "device": "ADP1",
+      "online": "1"
+    }
+  ],
+  "sdk_sha256": "3b7b4117b9c6e33226307cad32358e7df643ac038a48607c658350b976428039",
+  "serial_optimizers": true,
+  "thread_limits_in_solver": [
+    "OPENBLAS_NUM_THREADS",
+    "OMP_NUM_THREADS",
+    "MKL_NUM_THREADS",
+    "NUMEXPR_NUM_THREADS"
+  ]
+}

@@ -1,0 +1,1812 @@
+{
+  "role": "assessment",
+  "runs": 144,
+  "methods": [
+    {
+      "method": "r4_a",
+      "runs": 24,
+      "failures": 0,
+      "mean_FE_fraction": 0.8368944444444445,
+      "mean_wall_s": 32.125791666666665,
+      "mean_child_CPU_s": 5.146530708333334,
+      "peak_RSS_kib": 43456,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 997.0470641561717
+    },
+    {
+      "method": "r4_b",
+      "runs": 24,
+      "failures": 0,
+      "mean_FE_fraction": 0.8409208333333333,
+      "mean_wall_s": 31.875125,
+      "mean_child_CPU_s": 4.664401375,
+      "peak_RSS_kib": 43456,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 1112.3435248251265
+    },
+    {
+      "method": "r4_c",
+      "runs": 24,
+      "failures": 0,
+      "mean_FE_fraction": 0.840175,
+      "mean_wall_s": 31.929583333333333,
+      "mean_child_CPU_s": 4.7717521666666665,
+      "peak_RSS_kib": 43456,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 1085.5201930891003
+    },
+    {
+      "method": "r4_d",
+      "runs": 24,
+      "failures": 0,
+      "mean_FE_fraction": 0.8320972222222223,
+      "mean_wall_s": 32.677083333333336,
+      "mean_child_CPU_s": 6.0642941666666665,
+      "peak_RSS_kib": 52188,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 834.5296574086047
+    },
+    {
+      "method": "r4_e",
+      "runs": 24,
+      "failures": 0,
+      "mean_FE_fraction": 0.8314527777777778,
+      "mean_wall_s": 32.616791666666664,
+      "mean_child_CPU_s": 6.1591423333333335,
+      "peak_RSS_kib": 52032,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 820.595854606813
+    },
+    {
+      "method": "r4_f",
+      "runs": 24,
+      "failures": 0,
+      "mean_FE_fraction": 0.839875,
+      "mean_wall_s": 31.891083333333334,
+      "mean_child_CPU_s": 4.693624375,
+      "peak_RSS_kib": 43464,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 1102.2398868465054
+    }
+  ],
+  "comparisons": [
+    {
+      "method": "r4_a",
+      "control": "r4_f",
+      "workloads": 12,
+      "improvement_pct": -0.0023759208246598718,
+      "low_pct": -0.008921202113554294,
+      "high_pct": 0.0017931103212243116,
+      "wins": 1,
+      "ties": 10,
+      "losses": 1,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": -7.172505590553917e-05,
+          "improvement_pct": 0.007172248372522283,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": 0.00035683216791942464,
+          "improvement_pct": -0.03568958400905764,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_a",
+      "control": "r4_c",
+      "workloads": 12,
+      "improvement_pct": -0.6251105577357752,
+      "low_pct": -1.3472959013095658,
+      "high_pct": 0.022739407407328643,
+      "wins": 2,
+      "ties": 2,
+      "losses": 8,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": 0.00671121285129938,
+          "improvement_pct": -0.6733783504167645,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": -0.01459316881722485,
+          "improvement_pct": 1.4487204606593918,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": 0.007112626982755289,
+          "improvement_pct": -0.7137981791505155,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": 0.03273738465451764,
+          "improvement_pct": -3.32791486465962,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": 0.028935932716700186,
+          "improvement_pct": -2.935864415065237,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": 0.0054365155675325655,
+          "improvement_pct": -0.5451320234732826,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": 0.002452781146037391,
+          "improvement_pct": -0.24557916745986397,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": -0.0006606005201247859,
+          "improvement_pct": 0.06603823716401225,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": 0.0026329306704064724,
+          "improvement_pct": -0.26363998764222796,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": 0.004014166273503426,
+          "improvement_pct": -0.40222338301649785,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_a",
+      "control": "r4_d",
+      "workloads": 12,
+      "improvement_pct": -0.5093994976855809,
+      "low_pct": -2.499159331535417,
+      "high_pct": 1.0838703691356129,
+      "wins": 8,
+      "ties": 0,
+      "losses": 4,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": -0.01437803802988945,
+          "improvement_pct": 1.4275167655971477,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": 0.08087307317568228,
+          "improvement_pct": -8.423326954694165,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": -0.016227801046829877,
+          "improvement_pct": 1.6096839645560745,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": -0.014145757465475566,
+          "improvement_pct": 1.404617634147154,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": 0.057474914895903034,
+          "improvement_pct": -5.915870121520994,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": 0.017382011780740392,
+          "improvement_pct": -1.753395804808,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": -0.0014850970495428849,
+          "improvement_pct": 0.14839948386171642,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": -0.018600284785258197,
+          "improvement_pct": 1.8428367044651672,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": -0.02274679914201143,
+          "improvement_pct": 2.249004119822884,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": 0.011492679228521506,
+          "improvement_pct": -1.1558973790407823,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": -0.004096591506455437,
+          "improvement_pct": 0.4088211921953522,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": -0.014569536321962118,
+          "improvement_pct": 1.4463914204921324,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_b",
+      "control": "r4_a",
+      "workloads": 12,
+      "improvement_pct": -1.8827671564933368,
+      "low_pct": -3.527755185664783,
+      "high_pct": -0.5152971411072669,
+      "wins": 3,
+      "ties": 0,
+      "losses": 9,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": 0.015468698377002632,
+          "improvement_pct": -1.5588957978089901,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": 0.009814833098999566,
+          "improvement_pct": -0.9863156539489992,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": 0.05318372720999601,
+          "improvement_pct": -5.462339033377961,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": -0.004845032932304696,
+          "improvement_pct": 0.48333146929708803,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": 0.008999048881524044,
+          "improvement_pct": -0.9039662057145792,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": 0.011087564034315111,
+          "improvement_pct": -1.1149258876761436,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": 0.056998962800816226,
+          "improvement_pct": -5.8654712359127,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": -0.00941695213447203,
+          "improvement_pct": 0.9372751494635012,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": 0.07387838852412462,
+          "improvement_pct": -7.66758613936851,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": 0.007501593932079295,
+          "improvement_pct": -0.7529801377325285,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": -0.002306428814222336,
+          "improvement_pct": 0.23037710509913323,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": 0.0034670933451994637,
+          "improvement_pct": -0.34731106655256916,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_b",
+      "control": "r4_f",
+      "workloads": 12,
+      "improvement_pct": -1.8851878103749442,
+      "low_pct": -3.5290272429460385,
+      "high_pct": -0.519000893391483,
+      "wins": 3,
+      "ties": 0,
+      "losses": 9,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": 0.015468698377002632,
+          "improvement_pct": -1.5588957978089901,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": 0.009814833098999566,
+          "improvement_pct": -0.9863156539489992,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": 0.05318372720999601,
+          "improvement_pct": -5.462339033377961,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": -0.004845032932304696,
+          "improvement_pct": 0.48333146929708803,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": 0.008999048881524044,
+          "improvement_pct": -0.9039662057145792,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": 0.011087564034315111,
+          "improvement_pct": -1.1149258876761436,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": 0.056998962800816226,
+          "improvement_pct": -5.8654712359127,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": -0.009488677190377555,
+          "improvement_pct": 0.9443801741343738,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": 0.07387838852412462,
+          "improvement_pct": -7.66758613936851,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": 0.007501593932079295,
+          "improvement_pct": -0.7529801377325285,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": -0.002306428814222336,
+          "improvement_pct": 0.23037710509913323,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": 0.003823925513118823,
+          "improvement_pct": -0.3831246044365022,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_b",
+      "control": "r4_c",
+      "workloads": 12,
+      "improvement_pct": -2.519647090501942,
+      "low_pct": -4.1261382111731555,
+      "high_pct": -1.0385192300528918,
+      "wins": 2,
+      "ties": 0,
+      "losses": 10,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": 0.022179911228301954,
+          "improvement_pct": -2.2427714150337508,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": -0.004778335718225245,
+          "improvement_pct": 0.47669376339584124,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": 0.05318372720999601,
+          "improvement_pct": -5.462339033377961,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": 0.0022675940504504766,
+          "improvement_pct": -0.22701669862630336,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": 0.04173643353604172,
+          "improvement_pct": -4.2619642961057025,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": 0.04002349675101542,
+          "improvement_pct": -4.083523015132018,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": 0.056998962800816226,
+          "improvement_pct": -5.8654712359127,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": -0.00398043656693939,
+          "improvement_pct": 0.3972525129779858,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": 0.07633116967016201,
+          "improvement_pct": -7.931995301033701,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": 0.006840993411954634,
+          "improvement_pct": -0.6864446457593765,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": 0.00032650185618435706,
+          "improvement_pct": -0.0326555163716824,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": 0.007481259618702915,
+          "improvement_pct": -0.7509314158905545,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_b",
+      "control": "r4_d",
+      "workloads": 12,
+      "improvement_pct": -2.4017574606166825,
+      "low_pct": -4.560921518316864,
+      "high_pct": -0.3795868114137241,
+      "wins": 4,
+      "ties": 0,
+      "losses": 8,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": 0.001090660347113229,
+          "improvement_pct": -0.10912553333992658,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": 0.09068790627468186,
+          "improvement_pct": -9.492723200980603,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": 0.03695592616316618,
+          "improvement_pct": -3.7647286733119234,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": -0.01899079039778031,
+          "improvement_pct": 1.881160144395122,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": 0.06647396377742712,
+          "improvement_pct": -6.873313793908098,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": 0.028469575815055593,
+          "improvement_pct": -2.887870756225386,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": 0.05551386575127332,
+          "improvement_pct": -5.7083674230108405,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": -0.02801723691973016,
+          "improvement_pct": 2.7628394034525217,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": 0.0511315893821132,
+          "improvement_pct": -5.246137691380248,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": 0.01899427316060081,
+          "improvement_pct": -1.9175811944500687,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": -0.006403020320677735,
+          "improvement_pct": 0.6382564668668711,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": -0.01110244297676261,
+          "improvement_pct": 1.1041038314085982,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_c",
+      "control": "r4_a",
+      "workloads": 12,
+      "improvement_pct": 0.6212272009153419,
+      "low_pct": -0.022744579390379105,
+      "high_pct": 1.3293851493626616,
+      "wins": 8,
+      "ties": 2,
+      "losses": 2,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": -0.006711212851299395,
+          "improvement_pct": 0.6688742957179028,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": 0.014593168817224876,
+          "improvement_pct": -1.4700168962099358,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": -0.007112626982755236,
+          "improvement_pct": 0.7087392115634361,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": -0.03273738465451764,
+          "improvement_pct": 3.220731657092446,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": -0.028935932716700214,
+          "improvement_pct": 2.85212975258754,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": -0.005436515567532643,
+          "improvement_pct": 0.5421764460421974,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": -0.0024527811460373352,
+          "improvement_pct": 0.2449775536232046,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": 0.0006606005201247108,
+          "improvement_pct": -0.06608187647032526,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": -0.0026329306704065514,
+          "improvement_pct": 0.2629467548502351,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": -0.004014166273503487,
+          "improvement_pct": 0.40061202776565663,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_c",
+      "control": "r4_f",
+      "workloads": 12,
+      "improvement_pct": 0.6188660399571,
+      "low_pct": -0.02619997943927976,
+      "high_pct": 1.3272832667013543,
+      "wins": 8,
+      "ties": 2,
+      "losses": 2,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": -0.006711212851299395,
+          "improvement_pct": 0.6688742957179028,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": 0.014593168817224876,
+          "improvement_pct": -1.4700168962099358,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": -0.007112626982755236,
+          "improvement_pct": 0.7087392115634361,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": -0.03273738465451764,
+          "improvement_pct": 3.220731657092446,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": -0.028935932716700214,
+          "improvement_pct": 2.85212975258754,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": -0.0055082406234381485,
+          "improvement_pct": 0.5493098081733816,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": -0.0024527811460373352,
+          "improvement_pct": 0.2449775536232046,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": 0.0006606005201247108,
+          "improvement_pct": -0.06608187647032526,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": -0.0026329306704065514,
+          "improvement_pct": 0.2629467548502351,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": -0.00365733410558408,
+          "improvement_pct": 0.3650654205227921,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_c",
+      "control": "r4_d",
+      "workloads": 12,
+      "improvement_pct": 0.11499223147070081,
+      "low_pct": -2.008781728739213,
+      "high_pct": 1.6117860494154037,
+      "wins": 9,
+      "ties": 0,
+      "losses": 3,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": -0.02108925088118878,
+          "improvement_pct": 2.0868427686029034,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": 0.09546624199290712,
+          "improvement_pct": -10.017168180361114,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": -0.016227801046829877,
+          "improvement_pct": 1.6096839645560745,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": -0.02125838444823084,
+          "improvement_pct": 2.1034017697648677,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": 0.02473753024138539,
+          "improvement_pct": -2.504604162632229,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": -0.011553920935959815,
+          "improvement_pct": 1.1487430712090907,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": -0.0014850970495428849,
+          "improvement_pct": 0.14839948386171642,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": -0.0240368003527908,
+          "improvement_pct": 2.3750217239567273,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": -0.02519958028804882,
+          "improvement_pct": 2.488472118172469,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": 0.012153279748646176,
+          "improvement_pct": -1.222743094189238,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": -0.0067295221768619564,
+          "improvement_pct": 0.6706929649875626,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": -0.018583702595465566,
+          "improvement_pct": 1.841209030258728,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_d",
+      "control": "r4_a",
+      "workloads": 12,
+      "improvement_pct": 0.5068177705084387,
+      "low_pct": -1.0957468484785748,
+      "high_pct": 2.438224218450299,
+      "wins": 4,
+      "ties": 0,
+      "losses": 8,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": 0.014378038029889465,
+          "improvement_pct": -1.448189919495646,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": -0.08087307317568218,
+          "improvement_pct": 7.768925000995342,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": 0.016227801046829887,
+          "improvement_pct": -1.6360186951490219,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": 0.014145757465475518,
+          "improvement_pct": -1.424628213251511,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": -0.05747491489590303,
+          "improvement_pct": 5.585442592062451,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": -0.017382011780740364,
+          "improvement_pct": 1.7231816107361242,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": 0.0014850970495428155,
+          "improvement_pct": -0.14862003522690959,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": 0.018600284785258245,
+          "improvement_pct": -1.8774347613497167,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": 0.022746799142011442,
+          "improvement_pct": -2.3007480379838796,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": -0.011492679228521546,
+          "improvement_pct": 1.1426890660754307,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": 0.004096591506455418,
+          "improvement_pct": -0.41049940073940583,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": 0.014569536321962019,
+          "improvement_pct": -1.4676189348513224,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_d",
+      "control": "r4_f",
+      "workloads": 12,
+      "improvement_pct": 0.504453891272727,
+      "low_pct": -1.1042560355822795,
+      "high_pct": 2.437315935132256,
+      "wins": 4,
+      "ties": 0,
+      "losses": 8,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": 0.014378038029889465,
+          "improvement_pct": -1.448189919495646,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": -0.08087307317568218,
+          "improvement_pct": 7.768925000995342,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": 0.016227801046829887,
+          "improvement_pct": -1.6360186951490219,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": 0.014145757465475518,
+          "improvement_pct": -1.424628213251511,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": -0.05747491489590303,
+          "improvement_pct": 5.585442592062451,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": -0.017382011780740364,
+          "improvement_pct": 1.7231816107361242,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": 0.0014850970495428155,
+          "improvement_pct": -0.14862003522690959,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": 0.018528559729352693,
+          "improvement_pct": -1.8701278586930714,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": 0.022746799142011442,
+          "improvement_pct": -2.3007480379838796,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": -0.011492679228521546,
+          "improvement_pct": 1.1426890660754307,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": 0.004096591506455418,
+          "improvement_pct": -0.41049940073940583,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": 0.01492636848988139,
+          "improvement_pct": -1.503832305953079,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_d",
+      "control": "r4_c",
+      "workloads": 12,
+      "improvement_pct": -0.11512461583542688,
+      "low_pct": -1.6381901700496104,
+      "high_pct": 1.9692243105901543,
+      "wins": 3,
+      "ties": 0,
+      "losses": 9,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": 0.021089250881188897,
+          "improvement_pct": -2.1313200673032107,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": -0.09546624199290712,
+          "improvement_pct": 9.10509545559204,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": 0.016227801046829887,
+          "improvement_pct": -1.6360186951490219,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": 0.02125838444823078,
+          "improvement_pct": -2.148595362647887,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": -0.02473753024138537,
+          "improvement_pct": 2.4434065016811,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": 0.011553920935959822,
+          "improvement_pct": -1.1620925286125683,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": 0.0014850970495428155,
+          "improvement_pct": -0.14862003522690959,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": 0.024036800352790755,
+          "improvement_pct": -2.432801282926933,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": 0.025199580288048893,
+          "improvement_pct": -2.5519773633207787,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": -0.012153279748646273,
+          "improvement_pct": 1.2079726915239397,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": 0.006729522176861931,
+          "improvement_pct": -0.6752216289510171,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": 0.018583702595465535,
+          "improvement_pct": -1.8757454243973903,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_e",
+      "control": "r4_a",
+      "workloads": 12,
+      "improvement_pct": 1.0184820735866351,
+      "low_pct": -1.0097270123245132,
+      "high_pct": 3.5355577405010346,
+      "wins": 4,
+      "ties": 0,
+      "losses": 8,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": 0.002062959327110748,
+          "improvement_pct": -0.2065088691715733,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": -0.1181981205993681,
+          "improvement_pct": 11.147999893968707,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": 0.016227801046829887,
+          "improvement_pct": -1.6360186951490219,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": 0.008018569189541285,
+          "improvement_pct": -0.8050804016926039,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": -0.06949603692599307,
+          "improvement_pct": 6.713616961437152,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": -0.01704434106267286,
+          "improvement_pct": 1.6899908034347377,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": 0.0014850970495428155,
+          "improvement_pct": -0.14862003522690959,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": 0.0045415293458669825,
+          "improvement_pct": -0.45518577198853105,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": 0.030351653052437637,
+          "improvement_pct": -3.081696015618518,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": -0.01360581968586184,
+          "improvement_pct": 1.3513678878311453,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": 0.008276957762546727,
+          "improvement_pct": -0.8311306479673597,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": 0.02453526077455112,
+          "improvement_pct": -2.4838727077410416,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_e",
+      "control": "r4_f",
+      "workloads": 12,
+      "improvement_pct": 1.0161303510896502,
+      "low_pct": -1.0147115406872447,
+      "high_pct": 3.5346310693555734,
+      "wins": 4,
+      "ties": 0,
+      "losses": 8,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": 0.002062959327110748,
+          "improvement_pct": -0.2065088691715733,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": -0.1181981205993681,
+          "improvement_pct": 11.147999893968707,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": 0.016227801046829887,
+          "improvement_pct": -1.6360186951490219,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": 0.008018569189541285,
+          "improvement_pct": -0.8050804016926039,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": -0.06949603692599307,
+          "improvement_pct": 6.713616961437152,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": -0.01704434106267286,
+          "improvement_pct": 1.6899908034347377,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": 0.0014850970495428155,
+          "improvement_pct": -0.14862003522690959,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": 0.004469804289961473,
+          "improvement_pct": -0.447980876561882,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": 0.030351653052437637,
+          "improvement_pct": -3.081696015618518,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": -0.01360581968586184,
+          "improvement_pct": 1.3513678878311453,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": 0.008276957762546727,
+          "improvement_pct": -0.8311306479673597,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": 0.02489209294247044,
+          "improvement_pct": -2.5204487755868143,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_e",
+      "control": "r4_c",
+      "workloads": 12,
+      "improvement_pct": 0.3997381548214829,
+      "low_pct": -1.532653582580588,
+      "high_pct": 3.0802200730833267,
+      "wins": 3,
+      "ties": 0,
+      "losses": 9,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": 0.008774172178410209,
+          "improvement_pct": -0.8812778056050519,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": -0.1327912894165929,
+          "improvement_pct": 12.435216999209885,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": 0.016227801046829887,
+          "improvement_pct": -1.6360186951490219,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": 0.015131196172296583,
+          "improvement_pct": -1.5246252300910923,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": -0.03675865227147543,
+          "improvement_pct": 3.6091255535935063,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": 0.011891591654027476,
+          "improvement_pct": -1.1962577730145973,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": 0.0014850970495428155,
+          "improvement_pct": -0.14862003522690959,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": 0.009978044913399617,
+          "improvement_pct": -1.002799158871226,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": 0.03280443419847495,
+          "improvement_pct": -3.3348431864971717,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": -0.014266420205986508,
+          "improvement_pct": 1.4165137054644283,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": 0.010909888432953336,
+          "improvement_pct": -1.096961828347176,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": 0.028549427048054545,
+          "improvement_pct": -2.8960868075924573,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_e",
+      "control": "r4_d",
+      "workloads": 12,
+      "improvement_pct": 0.514270718467913,
+      "low_pct": -0.09880732748494214,
+      "high_pct": 1.2618543214970055,
+      "wins": 6,
+      "ties": 2,
+      "losses": 4,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": -0.012315078702778658,
+          "improvement_pct": 1.2239558451554333,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": -0.03732504742368581,
+          "improvement_pct": 3.6637054192524943,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": -0.0061271882759342,
+          "improvement_pct": 0.6108455337457741,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": -0.012021122030090078,
+          "improvement_pct": 1.1949156998112054,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": 0.0003376707180675325,
+          "improvement_pct": -0.03377277352418773,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": -0.01405875543939114,
+          "improvement_pct": 1.3960392629563279,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": 0.007604853910426203,
+          "improvement_pct": -0.7633844254439692,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": -0.0021131404573402016,
+          "improvement_pct": 0.21109093478699492,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": 0.004180366256091341,
+          "improvement_pct": -0.41891161754827877,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": 0.009965724452589003,
+          "improvement_pct": -1.0015547655082058,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_f",
+      "control": "r4_a",
+      "workloads": 12,
+      "improvement_pct": 0.002375864376014114,
+      "low_pct": -0.0017931424742378965,
+      "high_pct": 0.00892040630607882,
+      "wins": 1,
+      "ties": 10,
+      "losses": 1,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": 7.1725055905577e-05,
+          "improvement_pct": -0.007172762820895073,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": -0.00035683216791938116,
+          "improvement_pct": 0.03567685108931684,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_f",
+      "control": "r4_c",
+      "workloads": 12,
+      "improvement_pct": -0.6227198415807322,
+      "low_pct": -1.3451370457307525,
+      "high_pct": 0.026193116839233685,
+      "wins": 2,
+      "ties": 2,
+      "losses": 8,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": 0.00671121285129938,
+          "improvement_pct": -0.6733783504167645,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": -0.01459316881722485,
+          "improvement_pct": 1.4487204606593918,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": 0.007112626982755289,
+          "improvement_pct": -0.7137981791505155,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": 0.03273738465451764,
+          "improvement_pct": -3.32791486465962,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": 0.028935932716700186,
+          "improvement_pct": -2.935864415065237,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": 0.0055082406234381685,
+          "improvement_pct": -0.5523438873212827,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": 0.002452781146037391,
+          "improvement_pct": -0.24557916745986397,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": -0.0006606005201247859,
+          "improvement_pct": 0.06603823716401225,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": 0.0026329306704064724,
+          "improvement_pct": -0.26363998764222796,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": 0.003657334105584097,
+          "improvement_pct": -0.3664030312897859,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "r4_f",
+      "control": "r4_d",
+      "workloads": 12,
+      "improvement_pct": -0.5070115306683887,
+      "low_pct": -2.4982050857802696,
+      "high_pct": 1.0921954017534123,
+      "wins": 8,
+      "ties": 0,
+      "losses": 4,
+      "per_workload": [
+        {
+          "base_id": "r4-assessment-000",
+          "log_ratio": -0.01437803802988945,
+          "improvement_pct": 1.4275167655971477,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-001",
+          "log_ratio": 0.08087307317568228,
+          "improvement_pct": -8.423326954694165,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-002",
+          "log_ratio": -0.016227801046829877,
+          "improvement_pct": 1.6096839645560745,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-003",
+          "log_ratio": -0.014145757465475566,
+          "improvement_pct": 1.404617634147154,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-004",
+          "log_ratio": 0.057474914895903034,
+          "improvement_pct": -5.915870121520994,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-005",
+          "log_ratio": 0.017382011780740392,
+          "improvement_pct": -1.753395804808,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-006",
+          "log_ratio": -0.0014850970495428849,
+          "improvement_pct": 0.14839948386171642,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-007",
+          "log_ratio": -0.018528559729352623,
+          "improvement_pct": 1.8357961239502618,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-008",
+          "log_ratio": -0.02274679914201143,
+          "improvement_pct": 2.249004119822884,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-009",
+          "log_ratio": 0.011492679228521506,
+          "improvement_pct": -1.1558973790407823,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-010",
+          "log_ratio": -0.004096591506455437,
+          "improvement_pct": 0.4088211921953522,
+          "paired_runs": 2
+        },
+        {
+          "base_id": "r4-assessment-011",
+          "log_ratio": -0.014926368489881459,
+          "improvement_pct": 1.481552244668194,
+          "paired_runs": 2
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    }
+  ]
+}

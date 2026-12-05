@@ -1,0 +1,101 @@
+{
+  "sha": "e41481fae81c2e3c49841af0b1e27b8c14872fd8",
+  "node_id": "C_kwDOPEry2NoAKGU0MTQ4MWZhZTgxYzJlM2M0OTg0MWFmMGIxZTI3YjhjMTQ4NzJmZDg",
+  "commit": {
+    "author": {
+      "name": "Tao-qubit",
+      "email": "58279541+Tao-qubit@users.noreply.github.com",
+      "date": "2026-03-06T07:29:19Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-03-06T07:29:19Z"
+    },
+    "message": "Update README.md",
+    "tree": {
+      "sha": "1d9fbe7e56e382d24db2a78e5788ce958755345e",
+      "url": "https://api.github.com/repos/Tao-qubit/Tabu-Enhanced-Simulated-Bifurcation/git/trees/1d9fbe7e56e382d24db2a78e5788ce958755345e"
+    },
+    "url": "https://api.github.com/repos/Tao-qubit/Tabu-Enhanced-Simulated-Bifurcation/git/commits/e41481fae81c2e3c49841af0b1e27b8c14872fd8",
+    "comment_count": 0,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJpqoJPCRC1aQ7uu5UhlAAAqFEQAJfyp7nSRZ+GQLhWWDcZO844\n0tvogGZ/9AbZ6r1egXViSi56vDSrwVjlZfhafAXydCrqr0bR1xGOmDjVifg4KefV\nN/WpUI8GefUjZS1qT82i9PBqJo5GYwBXNNMb2LdkuL3ZpI/UUx0J61Uayc71a2zS\nLDXlye7JIxx+zbPF4KZI0SImBHjK6WH68f1d37ojD8RXfS188Lqn1kNon7IPZPK6\nkx3K0+DZ9nmtFxG7q06VS4FR9xIFACnQQZIC7dYlMb9E7eHvCcP9R6Nzv58KOkeM\nqjrAIPG2qP/JnK5kelgVZ+OAx8tOCDRGf8Rddo8/Qji8VoNiHEbnD8ndGTmNoS/6\nw+zRVwNBvBSeGTFUJtxzEgUGIgvnYHfK+x+1eZnQFmkqea4eXGohkuJ4Ig3b6YFG\nhxOMg7AWS1DJUNh2h35axSBrE5hYOdzLB5tuIknk3LD/q7SVD5TjffByK1nPcQhk\nuFyQpsO5URduAWAtvmc6rH9Bz2VGB31aoSOCXkTYdf++iwPs9QtwR+wuv2k5uFVd\nMy269rp6EU35i/WhaYHwRE9Qh5Yr4bnhpEPVWmJW1o4Rg7Kv+zFvkZaHU6ZTvcS/\nPwZtRWDKIgqgC30AVjO11dwTawyWns0649LxhpYTXiC4DwoOgY9F+OqRi9z1JPe5\nQUYHKklQnGyDh4kgK3SB\n=RscN\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 1d9fbe7e56e382d24db2a78e5788ce958755345e\nparent dd7e7130d0c06049a73172558c1d8962cac584cb\nauthor Tao-qubit <58279541+Tao-qubit@users.noreply.github.com> 1772782159 +0800\ncommitter GitHub <noreply@github.com> 1772782159 +0800\n\nUpdate README.md",
+      "verified_at": "2026-03-06T07:29:19Z"
+    }
+  },
+  "url": "https://api.github.com/repos/Tao-qubit/Tabu-Enhanced-Simulated-Bifurcation/commits/e41481fae81c2e3c49841af0b1e27b8c14872fd8",
+  "html_url": "https://github.com/Tao-qubit/Tabu-Enhanced-Simulated-Bifurcation/commit/e41481fae81c2e3c49841af0b1e27b8c14872fd8",
+  "comments_url": "https://api.github.com/repos/Tao-qubit/Tabu-Enhanced-Simulated-Bifurcation/commits/e41481fae81c2e3c49841af0b1e27b8c14872fd8/comments",
+  "author": {
+    "login": "Tao-qubit",
+    "id": 58279541,
+    "node_id": "MDQ6VXNlcjU4Mjc5NTQx",
+    "avatar_url": "https://avatars.githubusercontent.com/u/58279541?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/Tao-qubit",
+    "html_url": "https://github.com/Tao-qubit",
+    "followers_url": "https://api.github.com/users/Tao-qubit/followers",
+    "following_url": "https://api.github.com/users/Tao-qubit/following{/other_user}",
+    "gists_url": "https://api.github.com/users/Tao-qubit/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/Tao-qubit/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/Tao-qubit/subscriptions",
+    "organizations_url": "https://api.github.com/users/Tao-qubit/orgs",
+    "repos_url": "https://api.github.com/users/Tao-qubit/repos",
+    "events_url": "https://api.github.com/users/Tao-qubit/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/Tao-qubit/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "dd7e7130d0c06049a73172558c1d8962cac584cb",
+      "url": "https://api.github.com/repos/Tao-qubit/Tabu-Enhanced-Simulated-Bifurcation/commits/dd7e7130d0c06049a73172558c1d8962cac584cb",
+      "html_url": "https://github.com/Tao-qubit/Tabu-Enhanced-Simulated-Bifurcation/commit/dd7e7130d0c06049a73172558c1d8962cac584cb"
+    }
+  ],
+  "stats": {
+    "total": 2,
+    "additions": 1,
+    "deletions": 1
+  },
+  "files": [
+    {
+      "sha": "070317ae5119f0a2c09f428bc15ea5647ae4daa2",
+      "filename": "README.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/Tao-qubit/Tabu-Enhanced-Simulated-Bifurcation/blob/e41481fae81c2e3c49841af0b1e27b8c14872fd8/README.md",
+      "raw_url": "https://github.com/Tao-qubit/Tabu-Enhanced-Simulated-Bifurcation/raw/e41481fae81c2e3c49841af0b1e27b8c14872fd8/README.md",
+      "contents_url": "https://api.github.com/repos/Tao-qubit/Tabu-Enhanced-Simulated-Bifurcation/contents/README.md?ref=e41481fae81c2e3c49841af0b1e27b8c14872fd8",
+      "patch": "@@ -5,5 +5,5 @@ Data and code for \u300aTabu-Enhanced Simulated Bifurcation for Improved Optimizati\n \n <p align=\"center\">\n \n-  <img src=\"logo.png\" alt=\"Tabu-Enhanced Simulated Bifurcation Logo\" width=\"80%\">\n+  <img src=\"logo.png\" alt=\"Tabu-Enhanced Simulated Bifurcation Logo\" width=\"60%\">\n </p>"
+    }
+  ]
+}

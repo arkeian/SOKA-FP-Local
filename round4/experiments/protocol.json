@@ -1,0 +1,82 @@
+{
+  "created_epoch": 1796377281.7443492,
+  "core_methods": {
+    "r4_a": "original QSNS exact baseline",
+    "r4_f": "equivalent faster engine only; matched parent",
+    "r4_b": "fast engine + queue reversal 2-opt / Or-opt blocks",
+    "r4_c": "fast engine + stagnation-triggered ejection chain",
+    "r4_d": "fast engine + robust scenario screening",
+    "r4_e": "fast engine + chain + robust screening"
+  },
+  "priority_controls": {
+    "r4_g": "fast engine + critical-task guided proposals",
+    "r4_x": "fast engine + 2-for-1 / 3-VM exchange"
+  },
+  "roles": {
+    "training": {
+      "bases": 12,
+      "methods": 8,
+      "seeds": [
+        104001
+      ]
+    },
+    "selection": {
+      "bases": 12,
+      "methods": "all6core; G/X only if training>=0.5%gain vsF, majority wins, zero failures",
+      "seeds": [
+        105001
+      ]
+    },
+    "assessment": {
+      "bases": 12,
+      "methods": "all6core plus any selected priority control",
+      "seeds": [
+        106001,
+        106002
+      ]
+    },
+    "public": {
+      "bases": 6,
+      "methods": "originalA and frozen winner, deduplicate; F if winnerA to keep paired control",
+      "seeds": [
+        107001,
+        107002,
+        107003
+      ]
+    },
+    "causal": {
+      "bases": 2,
+      "estimate_variants": 3,
+      "methods": "same frozen final pair",
+      "seeds": [
+        108001
+      ]
+    }
+  },
+  "selection_rule": ">=1% geometric fitness reduction vsA, positive descriptive95% bootstrap lower bound, majority workload wins, zero failures. Among eligible within1%best mean prefer fewer active mechanisms. Otherwise retainA; keepF as independent final comparison. No final/public reselection.",
+  "comparison": "C/D/E/F forms matched2x2; interaction logE+logF-logC-logD grouped byworkload; main Acomparison. BvsF; GvsF; XvsF isolate added proposals.",
+  "settings": {
+    "pool": 16,
+    "paid_batch": "3screenwinners+1uniformnonwinner",
+    "special_proposals": 4,
+    "stagnation_batches": 24,
+    "chain_depth": [
+      2,
+      3
+    ],
+    "robust_scenarios": "nominal; factorclip(.65*(est/median)^.2,.35,2.5); factorclip(1.35*(est/median)^-.2,.35,2.5)",
+    "robust_rank": ".5mean+.5max of scenario fitness ratios to incumbent",
+    "guard": 0.85,
+    "construct_guard_fraction": 0.2
+  },
+  "analysis": "pairedlogratios; seed aggregation withinbase;10000workloadbootstrap seed2026120404; exploratory intervals; early10/25/50FE reached flag; exact/roundedBKS; no generatedanchors",
+  "limits": "originalmake_limits; serial; mainsperformance preflight3samples/1s then0.5s; firstenvironmentvalid attempt regardlessquality",
+  "exclusions": [
+    "ALNS",
+    "NN/Bayes/deconvolution/MILP",
+    "family-specific routing",
+    "unpaid final overwrites"
+  ],
+  "tuning": "one fixed setting per mechanical candidate; G/X training gate only; no outcome-driven parameter grid or new controller unless core fails and a prospective bounded amendment still fits cutoff",
+  "budget": "fivehours operational ceiling, sourcefreeze beforequality,30min reserve; allocate finalcost beforeselection; report every missing identity if userinterrupts."
+}

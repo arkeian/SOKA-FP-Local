@@ -1,0 +1,4088 @@
+{
+  "schedules": 408,
+  "cases": [
+    {
+      "role": "training",
+      "method": "r4_d",
+      "path": "round4/fixtures/training/r4-training-000.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_e",
+      "path": "round4/fixtures/training/r4-training-000.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_c",
+      "path": "round4/fixtures/training/r4-training-000.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_x",
+      "path": "round4/fixtures/training/r4-training-000.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_b",
+      "path": "round4/fixtures/training/r4-training-000.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_f",
+      "path": "round4/fixtures/training/r4-training-000.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_g",
+      "path": "round4/fixtures/training/r4-training-000.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_a",
+      "path": "round4/fixtures/training/r4-training-000.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_g",
+      "path": "round4/fixtures/training/r4-training-001.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_b",
+      "path": "round4/fixtures/training/r4-training-001.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_a",
+      "path": "round4/fixtures/training/r4-training-001.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 1.1324274851176597e-14,
+      "saved_difference": 1.1324274851176597e-14,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_e",
+      "path": "round4/fixtures/training/r4-training-001.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_c",
+      "path": "round4/fixtures/training/r4-training-001.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_x",
+      "path": "round4/fixtures/training/r4-training-001.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_d",
+      "path": "round4/fixtures/training/r4-training-001.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_f",
+      "path": "round4/fixtures/training/r4-training-001.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 1.1324274851176597e-14,
+      "saved_difference": 1.1324274851176597e-14,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_b",
+      "path": "round4/fixtures/training/r4-training-002.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_f",
+      "path": "round4/fixtures/training/r4-training-002.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_x",
+      "path": "round4/fixtures/training/r4-training-002.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_a",
+      "path": "round4/fixtures/training/r4-training-002.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_e",
+      "path": "round4/fixtures/training/r4-training-002.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_d",
+      "path": "round4/fixtures/training/r4-training-002.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_g",
+      "path": "round4/fixtures/training/r4-training-002.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_c",
+      "path": "round4/fixtures/training/r4-training-002.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_d",
+      "path": "round4/fixtures/training/r4-training-003.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 1.7763568394002505e-15,
+      "saved_difference": 1.7763568394002505e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_f",
+      "path": "round4/fixtures/training/r4-training-003.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 4.440892098500626e-16,
+      "saved_difference": 4.440892098500626e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_x",
+      "path": "round4/fixtures/training/r4-training-003.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_g",
+      "path": "round4/fixtures/training/r4-training-003.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_b",
+      "path": "round4/fixtures/training/r4-training-003.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_e",
+      "path": "round4/fixtures/training/r4-training-003.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_a",
+      "path": "round4/fixtures/training/r4-training-003.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 4.440892098500626e-16,
+      "saved_difference": 4.440892098500626e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_c",
+      "path": "round4/fixtures/training/r4-training-003.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_x",
+      "path": "round4/fixtures/training/r4-training-004.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 3.3306690738754696e-16,
+      "saved_difference": 3.3306690738754696e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_c",
+      "path": "round4/fixtures/training/r4-training-004.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 6.661338147750939e-16,
+      "saved_difference": 6.661338147750939e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_g",
+      "path": "round4/fixtures/training/r4-training-004.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_f",
+      "path": "round4/fixtures/training/r4-training-004.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 6.661338147750939e-16,
+      "saved_difference": 6.661338147750939e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_a",
+      "path": "round4/fixtures/training/r4-training-004.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 6.661338147750939e-16,
+      "saved_difference": 6.661338147750939e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_e",
+      "path": "round4/fixtures/training/r4-training-004.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 1.1102230246251565e-16,
+      "saved_difference": 1.1102230246251565e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_b",
+      "path": "round4/fixtures/training/r4-training-004.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 1.1102230246251565e-16,
+      "saved_difference": 1.1102230246251565e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_d",
+      "path": "round4/fixtures/training/r4-training-004.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 1.1102230246251565e-16,
+      "saved_difference": 1.1102230246251565e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_g",
+      "path": "round4/fixtures/training/r4-training-005.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_d",
+      "path": "round4/fixtures/training/r4-training-005.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_a",
+      "path": "round4/fixtures/training/r4-training-005.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_e",
+      "path": "round4/fixtures/training/r4-training-005.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_x",
+      "path": "round4/fixtures/training/r4-training-005.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_b",
+      "path": "round4/fixtures/training/r4-training-005.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_f",
+      "path": "round4/fixtures/training/r4-training-005.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_c",
+      "path": "round4/fixtures/training/r4-training-005.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_x",
+      "path": "round4/fixtures/training/r4-training-006.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_a",
+      "path": "round4/fixtures/training/r4-training-006.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 4.440892098500626e-16,
+      "saved_difference": 4.440892098500626e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_b",
+      "path": "round4/fixtures/training/r4-training-006.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_g",
+      "path": "round4/fixtures/training/r4-training-006.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_e",
+      "path": "round4/fixtures/training/r4-training-006.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_f",
+      "path": "round4/fixtures/training/r4-training-006.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_d",
+      "path": "round4/fixtures/training/r4-training-006.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_c",
+      "path": "round4/fixtures/training/r4-training-006.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 1.3322676295501878e-15,
+      "saved_difference": 1.3322676295501878e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_f",
+      "path": "round4/fixtures/training/r4-training-007.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_c",
+      "path": "round4/fixtures/training/r4-training-007.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_e",
+      "path": "round4/fixtures/training/r4-training-007.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_d",
+      "path": "round4/fixtures/training/r4-training-007.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_x",
+      "path": "round4/fixtures/training/r4-training-007.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 4.440892098500626e-16,
+      "saved_difference": 4.440892098500626e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_a",
+      "path": "round4/fixtures/training/r4-training-007.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_b",
+      "path": "round4/fixtures/training/r4-training-007.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_g",
+      "path": "round4/fixtures/training/r4-training-007.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_b",
+      "path": "round4/fixtures/training/r4-training-008.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_g",
+      "path": "round4/fixtures/training/r4-training-008.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_e",
+      "path": "round4/fixtures/training/r4-training-008.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_a",
+      "path": "round4/fixtures/training/r4-training-008.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_c",
+      "path": "round4/fixtures/training/r4-training-008.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 1.1102230246251565e-16,
+      "saved_difference": 1.1102230246251565e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_x",
+      "path": "round4/fixtures/training/r4-training-008.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 3.3306690738754696e-16,
+      "saved_difference": 3.3306690738754696e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_f",
+      "path": "round4/fixtures/training/r4-training-008.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_d",
+      "path": "round4/fixtures/training/r4-training-008.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 4.440892098500626e-16,
+      "saved_difference": 4.440892098500626e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_e",
+      "path": "round4/fixtures/training/r4-training-009.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 1.1102230246251565e-15,
+      "saved_difference": 1.1102230246251565e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_x",
+      "path": "round4/fixtures/training/r4-training-009.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_d",
+      "path": "round4/fixtures/training/r4-training-009.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_g",
+      "path": "round4/fixtures/training/r4-training-009.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_f",
+      "path": "round4/fixtures/training/r4-training-009.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_c",
+      "path": "round4/fixtures/training/r4-training-009.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_a",
+      "path": "round4/fixtures/training/r4-training-009.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_b",
+      "path": "round4/fixtures/training/r4-training-009.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_x",
+      "path": "round4/fixtures/training/r4-training-010.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_f",
+      "path": "round4/fixtures/training/r4-training-010.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_b",
+      "path": "round4/fixtures/training/r4-training-010.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_g",
+      "path": "round4/fixtures/training/r4-training-010.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_d",
+      "path": "round4/fixtures/training/r4-training-010.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_e",
+      "path": "round4/fixtures/training/r4-training-010.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_c",
+      "path": "round4/fixtures/training/r4-training-010.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_a",
+      "path": "round4/fixtures/training/r4-training-010.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_g",
+      "path": "round4/fixtures/training/r4-training-011.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_b",
+      "path": "round4/fixtures/training/r4-training-011.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_f",
+      "path": "round4/fixtures/training/r4-training-011.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_a",
+      "path": "round4/fixtures/training/r4-training-011.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_d",
+      "path": "round4/fixtures/training/r4-training-011.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_e",
+      "path": "round4/fixtures/training/r4-training-011.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_x",
+      "path": "round4/fixtures/training/r4-training-011.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "training",
+      "method": "r4_c",
+      "path": "round4/fixtures/training/r4-training-011.json",
+      "seed": 104001,
+      "feasible": true,
+      "fast_detail_difference": 6.661338147750939e-16,
+      "saved_difference": 6.661338147750939e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-000.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-000.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-000.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 1.7763568394002505e-15,
+      "saved_difference": 1.7763568394002505e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-000.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-000.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-000.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-000.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-001.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-001.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-001.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 2.886579864025407e-15,
+      "saved_difference": 2.886579864025407e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-001.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-001.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 2.6645352591003757e-15,
+      "saved_difference": 2.6645352591003757e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-001.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-001.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-002.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-002.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-002.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-002.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-002.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-002.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-002.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-003.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 6.772360450213455e-15,
+      "saved_difference": 6.772360450213455e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-003.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-003.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-003.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-003.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 3.219646771412954e-15,
+      "saved_difference": 3.219646771412954e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-003.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 3.219646771412954e-15,
+      "saved_difference": 3.219646771412954e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-003.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 4.6629367034256575e-15,
+      "saved_difference": 4.6629367034256575e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-004.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-004.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-004.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-004.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-004.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-004.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-004.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-005.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-005.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-005.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-005.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-005.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-005.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-005.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-006.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-006.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 5.551115123125783e-16,
+      "saved_difference": 5.551115123125783e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-006.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 1.1102230246251565e-16,
+      "saved_difference": 1.1102230246251565e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-006.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 3.3306690738754696e-16,
+      "saved_difference": 3.3306690738754696e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-006.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 2.7755575615628914e-16,
+      "saved_difference": 2.7755575615628914e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-006.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 2.7755575615628914e-16,
+      "saved_difference": 2.7755575615628914e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-006.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-007.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-007.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-007.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 1.1102230246251565e-16,
+      "saved_difference": 1.1102230246251565e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-007.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-007.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-007.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-007.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-008.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 2.4424906541753444e-15,
+      "saved_difference": 2.4424906541753444e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-008.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-008.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 1.887379141862766e-15,
+      "saved_difference": 1.887379141862766e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-008.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 4.440892098500626e-16,
+      "saved_difference": 4.440892098500626e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-008.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 4.440892098500626e-16,
+      "saved_difference": 4.440892098500626e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-008.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 1.887379141862766e-15,
+      "saved_difference": 1.887379141862766e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-008.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 3.3306690738754696e-16,
+      "saved_difference": 3.3306690738754696e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-009.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 2.7755575615628914e-16,
+      "saved_difference": 2.7755575615628914e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-009.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-009.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-009.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-009.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-009.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 1.1102230246251565e-16,
+      "saved_difference": 1.1102230246251565e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-009.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-010.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-010.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-010.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-010.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-010.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-010.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-010.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-011.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-011.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-011.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 2.886579864025407e-15,
+      "saved_difference": 2.886579864025407e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-011.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-011.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-011.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "selection",
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-011.json",
+      "seed": 105001,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-000.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-000.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-000.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-000.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 3.1086244689504383e-15,
+      "saved_difference": 3.1086244689504383e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-000.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 3.1086244689504383e-15,
+      "saved_difference": 3.1086244689504383e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-000.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-000.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-000.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-000.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-000.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-000.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-000.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-001.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 8.43769498715119e-15,
+      "saved_difference": 8.43769498715119e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-001.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 4.773959005888173e-15,
+      "saved_difference": 4.773959005888173e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-001.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 1.5543122344752192e-15,
+      "saved_difference": 1.5543122344752192e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-001.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-001.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 1.5543122344752192e-15,
+      "saved_difference": 1.5543122344752192e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-001.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 8.326672684688674e-15,
+      "saved_difference": 8.326672684688674e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-001.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 4.6629367034256575e-15,
+      "saved_difference": 4.6629367034256575e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-001.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 4.773959005888173e-15,
+      "saved_difference": 4.773959005888173e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-001.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 4.6629367034256575e-15,
+      "saved_difference": 4.6629367034256575e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-001.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 4.773959005888173e-15,
+      "saved_difference": 4.773959005888173e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-001.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-001.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 8.326672684688674e-15,
+      "saved_difference": 8.326672684688674e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-002.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-002.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-002.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-002.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-002.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-002.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-002.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-002.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 1.1102230246251565e-16,
+      "saved_difference": 1.1102230246251565e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-002.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-002.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 7.771561172376096e-16,
+      "saved_difference": 7.771561172376096e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-002.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 7.771561172376096e-16,
+      "saved_difference": 7.771561172376096e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-002.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 7.771561172376096e-16,
+      "saved_difference": 7.771561172376096e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-003.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-003.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-003.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-003.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-003.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-003.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-003.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-003.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-003.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-003.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-003.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-003.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-004.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-004.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-004.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-004.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-004.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-004.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-004.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-004.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-004.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-004.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-004.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-004.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-005.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-005.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-005.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-005.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-005.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-005.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-005.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-005.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-005.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-005.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-005.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-005.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 1.1102230246251565e-16,
+      "saved_difference": 1.1102230246251565e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-006.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 1.3322676295501878e-14,
+      "saved_difference": 1.3322676295501878e-14,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-006.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-006.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 2.6645352591003757e-15,
+      "saved_difference": 2.6645352591003757e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-006.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 2.6645352591003757e-15,
+      "saved_difference": 2.6645352591003757e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-006.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 1.3322676295501878e-14,
+      "saved_difference": 1.3322676295501878e-14,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-006.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 2.6645352591003757e-15,
+      "saved_difference": 2.6645352591003757e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-006.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 2.6645352591003757e-15,
+      "saved_difference": 2.6645352591003757e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-006.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 4.440892098500626e-16,
+      "saved_difference": 4.440892098500626e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-006.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 4.440892098500626e-16,
+      "saved_difference": 4.440892098500626e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-006.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 5.329070518200751e-15,
+      "saved_difference": 5.329070518200751e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-006.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 5.329070518200751e-15,
+      "saved_difference": 5.329070518200751e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-006.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 5.329070518200751e-15,
+      "saved_difference": 5.329070518200751e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-007.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-007.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-007.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-007.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-007.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-007.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-007.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-007.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-007.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-007.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-007.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-007.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-008.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 6.661338147750939e-16,
+      "saved_difference": 6.661338147750939e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-008.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-008.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 6.661338147750939e-16,
+      "saved_difference": 6.661338147750939e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-008.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-008.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-008.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-008.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-008.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 6.661338147750939e-16,
+      "saved_difference": 6.661338147750939e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-008.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-008.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 6.661338147750939e-16,
+      "saved_difference": 6.661338147750939e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-008.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-008.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-009.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-009.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 1.1102230246251565e-16,
+      "saved_difference": 1.1102230246251565e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-009.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 1.1102230246251565e-16,
+      "saved_difference": 1.1102230246251565e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-009.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-009.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-009.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-009.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 3.885780586188048e-16,
+      "saved_difference": 3.885780586188048e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-009.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 1.1102230246251565e-16,
+      "saved_difference": 1.1102230246251565e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-009.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 6.661338147750939e-16,
+      "saved_difference": 6.661338147750939e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-009.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 6.106226635438361e-16,
+      "saved_difference": 6.106226635438361e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-009.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 6.106226635438361e-16,
+      "saved_difference": 6.106226635438361e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-009.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-010.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-010.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-010.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-010.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-010.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-010.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-010.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-010.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-010.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-010.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-010.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-010.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-011.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-011.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 1.7763568394002505e-15,
+      "saved_difference": 1.7763568394002505e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-011.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-011.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 1.3322676295501878e-15,
+      "saved_difference": 1.3322676295501878e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-011.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 7.105427357601002e-15,
+      "saved_difference": 7.105427357601002e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-011.json",
+      "seed": 106001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_a",
+      "path": "round4/fixtures/assessment/r4-assessment-011.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 4.440892098500626e-16,
+      "saved_difference": 4.440892098500626e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_b",
+      "path": "round4/fixtures/assessment/r4-assessment-011.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 2.886579864025407e-15,
+      "saved_difference": 2.886579864025407e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_d",
+      "path": "round4/fixtures/assessment/r4-assessment-011.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_c",
+      "path": "round4/fixtures/assessment/r4-assessment-011.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 1.3322676295501878e-15,
+      "saved_difference": 1.3322676295501878e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_f",
+      "path": "round4/fixtures/assessment/r4-assessment-011.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 4.440892098500626e-16,
+      "saved_difference": 4.440892098500626e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "assessment",
+      "method": "r4_e",
+      "path": "round4/fixtures/assessment/r4-assessment-011.json",
+      "seed": 106002,
+      "feasible": true,
+      "fast_detail_difference": 6.661338147750939e-16,
+      "saved_difference": 6.661338147750939e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_f",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 107001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 107001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_f",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 107002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 107002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 107003,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_f",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 107003,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_f",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 107001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 107001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_f",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 107002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 107002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 107003,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_f",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 107003,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_f",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 107001,
+      "feasible": true,
+      "fast_detail_difference": 7.771561172376096e-16,
+      "saved_difference": 7.771561172376096e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 107001,
+      "feasible": true,
+      "fast_detail_difference": 7.771561172376096e-16,
+      "saved_difference": 7.771561172376096e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_f",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 107002,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 107002,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 107003,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_f",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 107003,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_f",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 107001,
+      "feasible": true,
+      "fast_detail_difference": 4.440892098500626e-16,
+      "saved_difference": 4.440892098500626e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 107001,
+      "feasible": true,
+      "fast_detail_difference": 4.440892098500626e-16,
+      "saved_difference": 4.440892098500626e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_f",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 107002,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 107002,
+      "feasible": true,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "saved_difference": 2.220446049250313e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_f",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 107003,
+      "feasible": true,
+      "fast_detail_difference": 1.3322676295501878e-15,
+      "saved_difference": 1.3322676295501878e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 107003,
+      "feasible": true,
+      "fast_detail_difference": 1.3322676295501878e-15,
+      "saved_difference": 1.3322676295501878e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_f",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 107001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 107001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_f",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 107002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 107002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_f",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 107003,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 107003,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 107001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_f",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 107001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_f",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 107002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 107002,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_f",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 107003,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 107003,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "causal",
+      "method": "r4_f",
+      "path": "round4/fixtures/causal/r4-assessment-000-causal--0.35.json",
+      "seed": 108001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "causal",
+      "method": "r4_a",
+      "path": "round4/fixtures/causal/r4-assessment-000-causal--0.35.json",
+      "seed": 108001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "causal",
+      "method": "r4_f",
+      "path": "round4/fixtures/causal/r4-assessment-000-causal-+0.00.json",
+      "seed": 108001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "causal",
+      "method": "r4_a",
+      "path": "round4/fixtures/causal/r4-assessment-000-causal-+0.00.json",
+      "seed": 108001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "causal",
+      "method": "r4_a",
+      "path": "round4/fixtures/causal/r4-assessment-000-causal-+0.35.json",
+      "seed": 108001,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "causal",
+      "method": "r4_f",
+      "path": "round4/fixtures/causal/r4-assessment-000-causal-+0.35.json",
+      "seed": 108001,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "causal",
+      "method": "r4_f",
+      "path": "round4/fixtures/causal/r4-assessment-005-causal--0.35.json",
+      "seed": 108001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "causal",
+      "method": "r4_a",
+      "path": "round4/fixtures/causal/r4-assessment-005-causal--0.35.json",
+      "seed": 108001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "causal",
+      "method": "r4_f",
+      "path": "round4/fixtures/causal/r4-assessment-005-causal-+0.00.json",
+      "seed": 108001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "causal",
+      "method": "r4_a",
+      "path": "round4/fixtures/causal/r4-assessment-005-causal-+0.00.json",
+      "seed": 108001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "causal",
+      "method": "r4_a",
+      "path": "round4/fixtures/causal/r4-assessment-005-causal-+0.35.json",
+      "seed": 108001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "causal",
+      "method": "r4_f",
+      "path": "round4/fixtures/causal/r4-assessment-005-causal-+0.35.json",
+      "seed": 108001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-000.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 1.1102230246251565e-16,
+      "saved_difference": 1.1102230246251565e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-000.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 1.1102230246251565e-16,
+      "saved_difference": 1.1102230246251565e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-000.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-001.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 6.661338147750939e-15,
+      "saved_difference": 6.661338147750939e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-001.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-001.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "saved_difference": 8.881784197001252e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-002.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-002.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-002.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-003.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 1.2878587085651816e-14,
+      "saved_difference": 1.2878587085651816e-14,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-003.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 1.7985612998927536e-14,
+      "saved_difference": 1.7985612998927536e-14,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-003.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 1.7985612998927536e-14,
+      "saved_difference": 1.7985612998927536e-14,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-004.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-004.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-004.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-005.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-005.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-005.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-006.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-006.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-006.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-007.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 6.661338147750939e-16,
+      "saved_difference": 6.661338147750939e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-007.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 6.661338147750939e-16,
+      "saved_difference": 6.661338147750939e-16,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-007.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-008.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 1.1102230246251565e-15,
+      "saved_difference": 1.1102230246251565e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-008.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 1.1102230246251565e-15,
+      "saved_difference": 1.1102230246251565e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-008.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-009.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-009.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-009.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-010.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-010.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-010.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 0.0,
+      "saved_difference": 0.0,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_l",
+      "path": "round4/fixtures/controller/r4-controller-011.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 1.3322676295501878e-15,
+      "saved_difference": 1.3322676295501878e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_f",
+      "path": "round4/fixtures/controller/r4-controller-011.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 1.7763568394002505e-15,
+      "saved_difference": 1.7763568394002505e-15,
+      "late_count_parity": true
+    },
+    {
+      "role": "controller",
+      "method": "r4_a",
+      "path": "round4/fixtures/controller/r4-controller-011.json",
+      "seed": 110001,
+      "feasible": true,
+      "fast_detail_difference": 1.7763568394002505e-15,
+      "saved_difference": 1.7763568394002505e-15,
+      "late_count_parity": true
+    }
+  ],
+  "maximum_fitness_difference": 1.7985612998927536e-14,
+  "maximum_saved_difference": 1.7985612998927536e-14,
+  "late_count_mismatches": 0
+}

@@ -1,0 +1,344 @@
+                                                                           Theory of Quantum Annealing of an Ising Spin Glass
+
+
+
+
+arXiv:cond-mat/0205280v1 [cond-mat.dis-nn] 14 May 2002
+                                                                    Giuseppe E. Santoro(1) , Roman Martoňák(2,3), Erio Tosatti(1,4) , and Roberto Car(5)
+                                                                  (1)
+                                                                      International School for Advanced Studies (SISSA) and INFM (UdR SISSA), Trieste, Italy
+                                                         (2)
+                                                               Swiss Centre for Scientific Computing, Manno, and ETH-Zürich, Physical Chemistry, Zürich, Switzerland
+                                                                             (3)
+                                                                                 Dept. of Physics, Slovak Technical University (FEI), Bratislava, Slovakia
+                                                                        (4)
+                                                                            International Center for Theoretical Physics (ICTP), P.O.Box 586, Trieste, Italy
+                                                                 (5)
+                                                                     Princeton University, Dept. of Chemistry and Princeton Materials Institute, Princeton, USA
+                                                                                                            (May 28, 2018)
+
+                                                                            Probing the lowest energy configuration of a complex system by quantum anneal-
+                                                                        ing was recently found to be more effective than its classical, thermal counterpart.
+                                                                        Comparing classical and quantum Monte Carlo annealing protocols on the random
+                                                                        two-dimensional Ising model we confirm the superiority of quantum annealing relative
+                                                                        to classical annealing. We also propose a theory of quantum annealing, based on a
+                                                                        cascade of Landau-Zener tunneling events. For both classical and quantum annealing,
+                                                                        the residual energy after annealing is inversely proportional to a power of the logarithm
+                                                                        of the annealing time, but the quantum case has a larger power which makes it faster
+
+                                                            The annealing of disordered and complex systems towards their optimal (or lowest energy) state
+                                                         is a central problem in statistical physics, with impact in a large variety of areas. The unknown
+                                                         ground state of a system can be approximated by slow-rate cooling of a real or fictitious temperature:
+                                                         the slower the cooling, the closer the approximation. [1,2] Although this kind of standard classical
+                                                         annealing (CA) has been extensively investigated over the last two decades [1–3], and is routinely used
+                                                         in a variety of technological applications, such as chip circuitry design, the premium on any alternative
+                                                         better optimization algorithms would certainly be enormous.
+                                                            Recent results of Brooke et al. [4,5], on the spin 1/2 disordered Ising ferromagnet LiHo0.44 Y0.56 F4
+                                                         suggested however that a different, quantum annealing (QA) procedure works surprisingly better than
+                                                         classical annealing. In QA, temperature is replaced by a quantum mechanical kinetic Hamiltonian
+                                                         term – in the specific case a transverse magnetic field Γ mixing the up and down spin states at each
+                                                         site. Initially the quantum perturbation starts out so large in magnitude as to completely disorder
+                                                         the system even at zero temperature. When the transverse field is subsequently reduced to zero at
+                                                         some slow rate 1/τ , the system is “annealed” towards its ground state, much in the same way as
+                                                         when its temperature is reduced to zero in CA. The question is which of the two, CA or QA, works
+                                                         better, and how and why. Experimental comparison of the properties displayed by the same system
+                                                         transported from the same initial state A – a classical high-T state – to the same nominal final state
+                                                         B – a low-T glassy state – through two different routes in the [T,Γ] plane, presents evidence that QA,
+                                                         the “quantum route” from A to B, yields with the same “cooling” rate, a state B apparently closer
+                                                         to the ground state than CA, the classical one. The data however do not clarify how, and even less
+                                                         why, that should be so.
+
+                                                            Theoretical suggestions and exemplifications of QA made by various groups over the past decade
+                                                         [6–10] have stimulated considerable interest in understanding the mechanism of QA better. A theo-
+                                                         retical discussion of the relative merits of CA and QA is therefore desirable. For this, it is necessary to
+                                                         carry out a direct comparative test on a sufficiently representative benchmark system, such as a spin
+                                                         glass, and to lay the bases of a theory of the processes underlying QA. The issues are pressing, both
+                                                         because the physical underpinnings of QA call to be explored, and because of the practical potential
+                                                         of QA in the fields of optimization in complex systems, should QA turn out to be (as recently shown
+                                                         in a protein folding model [9]) actually superior. Our work is meant as a step aimed at filling these
+                                                         gaps.
+                                                            En route, open issues are found even in the context of plain CA, where the very rate of decay
+                                                         of the residual energy above the actual ground state energy as a function of the annealing rate
+                                                         1/τ is controversial. Whereas general theoretical arguments by Huse and Fisher [3] predict a slow
+
+
+                                                                                                                   1
+logarithmic convergence ǫres (τ ) = Ef inal (τ ) − EGS ∼ log−ζ (τ ), with ζ ≤ 2, early simulations [11], but
+also more recent studies [12,13], favor a different form, such as power-law, ǫres (τ ) ∼ τ −α , or stretched
+exponential. The question remains whether the discrepancy between simulations and theory is real,
+or only apparent.
+
+   Our work proceeded in three steps. First, we chose a benchmark system, the Ising spin glass, where
+we carried out CA and QA, and compared the results to find that QA is indeed faster. Second, we
+focused on the residual energy in CA, to find deviations from power law decay versus rate 1/τ that
+are quite compatible at very slow rates with the Huse-Fisher asymptotically logarithmic decay. Third,
+we built a theory of QA of a spin glass based on the idea of a cascade of level crossings, each with its
+associated Landau-Zener probability to miss the ground state. That theory suggests an asymptotic
+decay of residual energy with QA rate that is again logarithmic as in CA, but governed by somewhat
+different exponents that makes it faster.
+   Step 1. Benchmarking quantum versus classical annealing. At the outset, inspired by Brooke
+et al.’s experimental system [4,5], we selected the two-dimensional (2D) random Ising model as an
+appropriate realistic test case. This choice is dictated by the fact the 2D random Ising model is
+technically a polynomial problem [14] – where EGS can be calculated up to sufficiently large lattice
+sizes [15] (thus avoiding an extra fitting parameter in ǫres (τ )) – which is nonetheless of prohibitively
+large complexity for any physical dynamics as a true glass [3,16].
+  The Edwards-Anderson Hamiltonian of an Ising spin glass in transverse field
+                                    X                   X
+                             H =−       Jij σiz σjz − Γ   σix ,                                         (1)
+                                           hiji               i
+
+
+
+where nearest-neighbor spins hiji of a d-dimensional cubic lattice interact with a random exchange
+coupling Jij , Γ is the transverse field inducing transitions between the two states, ↑ and ↓, of each
+spin, and σix , σiz are Pauli matrices of the spin 1/2 on site i. The problem is to anneal this system
+as close as possible to its classical, Γ = 0, ground state. In CA [1,2], there is no tranverse field and
+no quantum mechanics (Γ = 0): one starts with a sufficiently high temperature T0 , which is then
+reduced linearly to zero in a time τ . In QA, T is instead fixed to zero or some small value, and one
+starts with a transverse field Γ0 sufficiently large to throw the system in a “disordered” quantum
+paramagnetic state, decreasing Γ linearly to zero, again in a time τ . Because real time annealing is
+computationally out of the question for the large systems addressed here, we carried out annealing
+as a function, as customary, of the fictitious “time’ represented by the number of Monte Carlo steps.
+Our implementation of CA was a standard Metropolis Monte Carlo (MC). That for QA was a path-
+integral Monte Carlo (PIMC) [17] scheme for a quantum system at a small finite temperature T . The
+2D quantum Ising model is first mapped on a (2+1)D classical model consisting of P copies (Trotter
+replicas) of the original lattice, with a nearest-neighbors uniform ferromagnetic coupling in the third
+(Trotter) direction J ⊥ = −(P T /2) log tanh (Γ/P T ), at temperature P T [17]. At the beginning of
+the annealing, when Γ is large, the replicas are only weakly coupled; as Γ decreases to zero the
+ferromagnetic coupling J ⊥ increases, eventually forcing all replicas into the same configuration. At
+the end of either annealing cycle the system, unable to negotiate all barriers in the finite time τ ,
+remains generally trapped at energy Ef inal = EGS + ǫres , higher than the ground state value EGS .
+The efficiency of each protocol is measured by the decrease of the average residual energy ǫres (τ ) as
+a function of τ [11].
+   For a given 2D lattice size L × L, (L up to 80) we took a realization of the random couplings Jij ,
+drawn from a flat distribution in the interval (−2, 2), and for that we got at the outset the exact
+classical ground state energy EGS by the Branch and Cut algorithm [15]. Keeping the couplings fixed,
+we then carried out a sufficient number of repeated annealings, (45 for the 80 × 80 lattice), both CA
+and QA. The annealing parameters T (CA) or Γ (QA) were decreased stepwise from the initial value
+of T0 = 3 or Γ0 = 2.5 down to zero, with a total of τ MC steps per spin. In QA we used fixed values
+of P T = 1, 1.5, 2 at several P values, and prepared the initial state (same for all replicas) by classical
+annealing from a temperature of 3.0 down to the corresponding value of P T . In all cases the residual
+
+
+                                                     2
+energy ǫres (τ ) was calculated by subtracting EGS from the averaged final annealed energies.
+   Fig. 1 shows the residual energy, for both CA and QA for the 80 × 80 lattice, plotted against
+the inverse annealing rate τ , actually the actual Monte Carlo computer time. QA appears definitely
+superior to CA, with a lower residual energy for large τ . This theoretical finding goes very much in the
+same direction as the experimental evidence of a significantly faster frequency-dependent relaxations
+observed after QA of the disordered magnet [4]. The τ dependence of our QA data does depend on
+the chosen values of P and T , particularly upon the value of P T , whose optimal value appears to be
+around P T = 1. An increase of P for a fixed value of P T , see inset in Fig. 1, ceases to be effective
+beyond a certain characteristic length (which depends on P T ) in the imaginary time direction, . The
+computational cost increases linearly with P , and the choice P = 20 (corresponding to T = 0.05),
+was found to be optimal up to the largest values of τ used. Another property (not shown in Fig.
+1) of the CA results is that residual energies obtained for different sizes 32 < L < 80, or even for
+different realizations of the couplings Jij are remarkably size independent and self-averaging, and all
+fall essentially on top of the CA curve in Fig. 1.
+   Step 2. Asymptotic behavior of classical annealing. A feature evident in our ǫres (τ ) CA data, is
+its gentle but consistent deviation from a pure power law, suggesting serious reconsideration of all
+the earlier power law claims [11,12]. Since the slope (or apparent power) systematically declines for
+increasing τ , it is natural to ask whether it will asymptotically extrapolate to zero in accordance with
+                                                                    −1/ζ
+the Huse-Fisher logarithmic law [3]. Writing that in the form ǫres = A log(γτ ) and replacing time
+with number of Monte Carlo steps, we can plot the CA data as in Fig. 2. The extrapolated behavior
+is indeed compatible with a Huse-Fisher straight line. However, as Fig. 2 shows, it proves impossible
+to extract a value for the exponent ζ, in particular to establish if ζ ≤ 2 [3] is any better, as one could
+have expected.
+   Step 3. Landau-Zener theory of quantum annealing. In order to shed some light on the actual
+asymptotic form of residual energy in QA, and eventually rationalize why that might be superior, we
+start off with a cartoon of the instantaneous energy spectrum of (1) versus Γ in Fig. 3, suggested
+by small-systems exact diagonalizations. For sufficiently large initial Γ >> |Jij | the ground state,
+generally nondegenerate [18], must have a finite excitation gap. Imagine following the Schrödinger
+evolution of an initial ground state wavefunction |ΨΓ0 (t = 0)i while reducing Γ gradually to zero as
+a function of time [10]. The instantaneous gap of our disordered magnet will close as Γ decreases
+through the quantum phase transition at Γc [19–21]. After that, ground state level crossings begin.
+The arrows in the cartoon point to two crossings [really avoided crossings [18], the problem possessing
+no symmetry]. Each instantaneous ground state crossing is associated with tunneling of the whole
+system between two valleys – say from a broader but shallower valley to a narrower but deeper one,
+taking place when kinetic energy diminishes – and represents a major crisis in the otherwise quasi-
+adiabatic evolution caused by the time-dependent decrease of Γ(t).
+    For sufficiently slow annealing, each tunneling event can be treated as a Landau-Zener (LZ) problem
+[22,23], see inset in Fig. 3. The probability P (τ ) that the system, starting in the lower state |bi at
+high Γ will continue nonadiabatically onto the higher branch as Γ is reduced with time is given by
+P (τ ) = exp (−τ /τc ) where τc , the characteristic tunneling time, is τc = (h̄αΓ0 )/(2π∆2 ). Here ∆ is the
+tunneling amplitude between the two states |ai and |bi (whose splitting at crossing is 2|∆|), and α is the
+relative slope of the two crossing branches as a function of Γ [22,23]. One can estimate ∆ ∼ e−dab /ξ(Γ) ,
+where dab is a suitable distance between states a and b (in the Ising case, the number of spins that are
+flipped in the tunneling process, Nf lip [20]), and ξ(Γ) is a typical wavefunction localization length,
+which must vanish as Γ → 0, ξ(Γ) ∼ Γφ , with some exponent φ > 0. The tunneling time becomes
+                                                  φ
+exponentially large for small Γ, τΓ ∼ e2dab /Γ , and an exceedingly small width ∼ ∆ of each tunneling
+event justifies treating the multiple crossings as a cascade of independent LZ events. Once the system
+fails, with a probability PΓ (τ ) = e−τ /τΓ , to follow the ground state at the LZ crossing occurring at Γ,
+it will eventually attain an average excitation energy Eex (Γ) > 0. Letting Z(Γ)dΓ be the number of
+LZ crossings which take place between Γ and Γ + dΓ, the average residual energy can be estimated as
+
+
+
+
+                                                     3
+                                             Z Γc
+                               ǫres (τ ) =          dΓ Z(Γ)Eex (Γ) e−τ /τΓ ,                          (2)
+                                              0
+
+
+where Γc marks the first level crossing. The large τ behavior of this expression is dominated by the
+Γ → 0 behavior of Z(Γ)Eex (Γ), and τΓ . If we assume that, for small Γ, Z(Γ)Eex (Γ) ∼ Γω , and
+            φ
+τΓ ∼ eA/Γ we get finally a residual energy which vanishes as the inverse power of the rate logarithm
+ǫres (τ ) ∼ log−ζQA (τ ), with an exponent ζQA = (1 + ω)/φ. The exponents ω and φ are not obvious.
+A semiclassical (WKB) expression for the decay of a wavefunction inside a barrier suggests φ = 1/2.
+The average excitation energy attained by missing the ground state “track” at Γ should scale as Γ2
+for small Γ, because all eigenvalues start out as Γ2 for Γ → 0. The total number of LZ crossings
+occurring from 0 to Γ should not be larger than the total number of classical states in the energy
+window (EGS , EGS + Γ), which is approximately equal to ρ(0)Γ [where ρ(0) s the density of classical
+states at the ground state energy [16]], so that the density of crossings Z(Γ → 0) → ρ(0), at most.
+This yields ω = 2 as our most reasonable estimate.
+   We conclude that ζQA = (1 + ω)/φ can be as large as 6 for a spin glass, and in any case above
+the classical Huse-Fisher bound ζ ≤ 2 [3]. Hence, quantum annealing of the Ising spin glass is
+predicted to be again logarithmically accurate, not fundamentally different in that from classical
+annealing. We therefore expect that a quantum computation based on QA will not transform a
+hard nonpolynomial (NP-complete) computational problem into a polynomial one. On the contrary,
+the above reasoning suggests a logarithmically slow annealing to apply also to the present 2D Ising
+case, which is not NP-complete [14]. The slowing down effect of the LZ cascade illustrated above
+is particularly severe in problems, like the Ising spin glass we have considered, where the classical
+spectrum has a gapless continuum of excitations above the ground state. Satisfiability problems, for
+which much more encouraging results were recently presented [10] differ from the Ising spin glass in
+that they possess a discrete classical spectrum and a finite excitation gap. We observe that in general
+a gap will cut off the LZ cascade precisely in the dangerous low-Γ region, and that may eliminate the
+logarithmic slowing down of QA. Nonetheless, even in the gapless case, the advantage of QA over CA
+is far from negligible, due to the generally larger exponent ζQA of the logarithm. To get an idea of
+the order of magnitudes involved, consider the relative increase of annealing time (τ ′ /τ ) needed to
+improve the accuracy of a certain annealing, say with τ ∼ 106 (in appropriate units) by a factor 10.
+                                                  1/ζ
+In CA (ζ = 2), this would require (τ ′ /τ ) ∼ τ 10 −1 ∼ 1013 . In QA (ζ = 6), the same result would
+                          ′         2.8
+be accomplished with (τ /τ ) ∼ 10 , an enormous saving of computer effort. Moreover, the PIMC
+version of QA is easy to implement on a parallel computer, and that provides an extra advantage.
+  In summary, our test of QA in the disordered Ising magnet indicates a faster convergence than
+CA, and a time-dependent cascade of Landau-Zener tunneling events across barriers is pinpointed as
+the crucial ingredient of QA. Optimization by QA of a vast variety of problems beyond statistical
+mechanics, of course after a suitable fictitious kinetic energy operator is identified case by case, is an
+open avenue, and stands as a worthy challenge for the future.
+   This project was sponsored by MIUR under project COFIN, by INFM/F, INFM/G, and by INFM’s
+“Iniziativa Trasversale Calcolo Parallelo”. R.M acknowledges European Union support through
+CINECA under project MINOS3, which also provided much of the computer resources. We are grate-
+ful to G. Aeppli, L. Arrachea, J. Berg, C. Micheletti, M. Parrinello, F. Ricci Tersenghi, R. Zecchina,
+for helpful discussions and suggestions.
+
+
+
+
+ [1] S. Kirkpatrick, C.D. Gelatt, Jr., M.P. Vecchi, Science 220, 671 (1983).
+ [2] V. Černý, J. Opt. Theor. Appl. 45, 41 (1985).
+ [3] D.A. Huse, D.S. Fisher, Phys. Rev. Lett. 57, 2203 (1986).
+ [4] J. Brooke, D. Bitko, T.F. Rosenbaum, G. Aeppli, Science 284, 779 (1999).
+
+
+                                                         4
+ [5] J. Brooke, T.F. Rosenbaum, G. Aeppli, Nature 413, 610 (2001).
+ [6] A.B. Finnila, M.A. Gomez, C. Sebenik, C. Stenson, J.D. Doll, Chem. Phys. Lett. 219, 343 (1994).
+ [7] T. Kadowaki, H. Nishimori, Phys. Rev. E 58, 5355 (1998).
+ [8] Y.H. Lee, B.J. Berne, J. Phys. Chem. A 104, 86 (2000).
+ [9] Y.H. Lee, B.J. Berne, J. Phys. Chem. A 105, 459 (2001).
+[10] E. Farhi, J. Goldstone, S. Gutmann, J. Lapan, A. Lundgren, D. Preda, Science 292, 472 (2001).
+[11] G.S. Grest, C.M. Soukoulis, K. Levin, Phys. Rev. Lett. 56, 1148 (1986).
+[12] A. Chakrabarti, R. Toral, Phys. Rev. B 39 542 (1989).
+[13] P. Ocampo-Alfaro, H. Guo, Phys. Rev. B 53, 1982 (1996).
+[14] F. Barahona, J. Phys. A 15, 3241 (1982).
+[15] C. De Simone et al., J. Stat. Phys. 80, 487 (1995). For each set of couplings, EGS is calculated using the
+     Spin Glass Ground State Server at www.informatik.uni-koeln.de/ls juenger/projects/sgs.html.
+[16] D.S. Fisher, D.A. Huse, Phys. Rev. Lett. 56, 1601 (1986).
+[17] M. Suzuki, Prog. Theor. Phys. 56, 1454 (1976). See also Quantum Monte Carlo Methods in Equilib-
+     rium and Nonequilibrium Systems, Proceedings of the Ninth Taniguchi International Symposium, Susono,
+     Japan, 1986, ed. by M. Suzuki (Springer-Verlag Berlin Heidelberg 1987)
+[18] E. Lieb, D. Mattis, J. Math. Phys. 3, 749 (1962).
+[19] H. Rieger, A.P. Young, Phys. Rev. Lett. 72, 4141 (1994).
+[20] M.J. Thill, D.A. Huse, Physica A 214, 321 (1995).
+[21] W. Wu, D. Bitko, T.F.Rosenbaum, G. Aeppli, Phys. Rev. Lett. 71, 1919 (1993).
+[22] L.D. Landau, Phys. Z. Sowjetunion 2, 46 (1932).
+[23] C. Zener, Proc. Royal Soc. A 137, 696 (1932).
+
+
+
+
+                                                      5
+                   0.1
+
+                                                                         CA
+                                                                         QA (PT=1), P=20
+
+
+
+                           0.1
+                                 QA (PT=1)     P=10
+          εres    0.01                         P=20
+                                               P=30
+                          0.01
+
+
+
+
+                         0.001 1  2  3  4  5  6
+                             10 10 10 10 10 10
+                 0.001
+                     10           100        1000      10000        1e+05        1e+06        1e+07
+                                                      τ [MCS]
+
+
+
+
+  FIG. 1. Comparison of the residual energy per site for an 80 × 80 disordered 2D Ising model after classical
+and quantum annealing. The QA data shown correspond to the optimal value of P T = 1, with T = 0.05 and
+P = 20 Trotter replicas. For fair comparison, the actual inverse annealing rate τ used in the QA has been
+rescaled (multiplied by P ) so that points at the same τ require the same computer time (MCS, Monte Carlo
+steps). The lower residual energy signifies that QA is superior to CA. Inset: τ -unrescaled QA data for the
+same system for increasing values of P . Note the satisfactory convergence for P = 20.
+
+
+
+                                                      6
+                 40
+                               −1/ζ
+                           ε          = A ln γτ                            ζ=1.5
+                                                                           ζ=2
+                 30                                                        ζ=2.5
+
+
+
+          −1/ζ   20
+           ε
+
+
+                 10
+
+
+
+                  0
+                   4             6          8            10         12          14          16
+                                                          ln τ
+
+
+
+
+  FIG. 2. The same CA data as in Fig. 1 re-plotted (see text) so as to fall on a straight line if obeying the
+Huse-Fisher logarithmic law. Although the Huse-Fisher form is seen to be asymptotically compatible with the
+data, extraction of a value for the exponent ζ is impossible.
+
+
+
+
+                                                     7
+  FIG. 3. Cartoon of the lowest instantaneous eigenvalues of a (finite-size) Ising glass as a function of the
+transverse field Γ, or of a generic complex system as a function of its zero-point kinetic energy Γ. Note the
+two avoided crossing of the ground state, marked by arrows and enlarged in the upper insets. Lower inset:
+Schematic of a Landau-Zener crossing. At each crossing the system will follow adiabatically the ground state
+only if Γ is reduced sufficiently slowly. The infinite system will exhibit an infinite cascade of crossings as
+Γ → 0.
+
+
+
+
+                                                      8
+

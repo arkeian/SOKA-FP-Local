@@ -1,0 +1,78 @@
+{
+  "created_epoch": 1796377950.032924,
+  "cloudsim_cases": [
+    {
+      "role": "assessment",
+      "path": "round4/fixtures/assessment/r4-assessment-000.json",
+      "seed": 106001,
+      "method_role": "winner"
+    },
+    {
+      "role": "assessment",
+      "path": "round4/fixtures/assessment/r4-assessment-000.json",
+      "seed": 106001,
+      "method_role": "control"
+    },
+    {
+      "role": "assessment",
+      "path": "round4/fixtures/assessment/r4-assessment-001.json",
+      "seed": 106001,
+      "method_role": "winner"
+    },
+    {
+      "role": "assessment",
+      "path": "round4/fixtures/assessment/r4-assessment-001.json",
+      "seed": 106001,
+      "method_role": "control"
+    },
+    {
+      "role": "assessment",
+      "path": "round4/fixtures/assessment/r4-assessment-004.json",
+      "seed": 106001,
+      "method_role": "winner"
+    },
+    {
+      "role": "assessment",
+      "path": "round4/fixtures/assessment/r4-assessment-004.json",
+      "seed": 106001,
+      "method_role": "control"
+    },
+    {
+      "role": "public",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 107001,
+      "method_role": "winner"
+    },
+    {
+      "role": "public",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 107001,
+      "method_role": "winner"
+    },
+    {
+      "role": "public",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 107001,
+      "method_role": "winner"
+    },
+    {
+      "role": "public",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 107001,
+      "method_role": "winner"
+    },
+    {
+      "role": "public",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 107001,
+      "method_role": "winner"
+    },
+    {
+      "role": "public",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 107001,
+      "method_role": "winner"
+    }
+  ],
+  "rule": "Paths/seed/method roles fixed before final outcomes; resolve winner/control only from frozen selection."
+}

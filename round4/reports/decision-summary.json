@@ -1,0 +1,580 @@
+{
+  "created_epoch": 1796392640.580895,
+  "winner": "r4_a",
+  "control": "r4_f",
+  "default_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+  "assessment": {
+    "method": "r4_a",
+    "control": "r4_f",
+    "workloads": 12,
+    "improvement_pct": -0.0023759208246598718,
+    "low_pct": -0.008921202113554294,
+    "high_pct": 0.0017931103212243116,
+    "wins": 1,
+    "ties": 10,
+    "losses": 1,
+    "per_workload": [
+      {
+        "base_id": "r4-assessment-000",
+        "log_ratio": 0.0,
+        "improvement_pct": 0.0,
+        "paired_runs": 2
+      },
+      {
+        "base_id": "r4-assessment-001",
+        "log_ratio": 0.0,
+        "improvement_pct": 0.0,
+        "paired_runs": 2
+      },
+      {
+        "base_id": "r4-assessment-002",
+        "log_ratio": 0.0,
+        "improvement_pct": 0.0,
+        "paired_runs": 2
+      },
+      {
+        "base_id": "r4-assessment-003",
+        "log_ratio": 0.0,
+        "improvement_pct": 0.0,
+        "paired_runs": 2
+      },
+      {
+        "base_id": "r4-assessment-004",
+        "log_ratio": 0.0,
+        "improvement_pct": 0.0,
+        "paired_runs": 2
+      },
+      {
+        "base_id": "r4-assessment-005",
+        "log_ratio": 0.0,
+        "improvement_pct": 0.0,
+        "paired_runs": 2
+      },
+      {
+        "base_id": "r4-assessment-006",
+        "log_ratio": 0.0,
+        "improvement_pct": 0.0,
+        "paired_runs": 2
+      },
+      {
+        "base_id": "r4-assessment-007",
+        "log_ratio": -7.172505590553917e-05,
+        "improvement_pct": 0.007172248372522283,
+        "paired_runs": 2
+      },
+      {
+        "base_id": "r4-assessment-008",
+        "log_ratio": 0.0,
+        "improvement_pct": 0.0,
+        "paired_runs": 2
+      },
+      {
+        "base_id": "r4-assessment-009",
+        "log_ratio": 0.0,
+        "improvement_pct": 0.0,
+        "paired_runs": 2
+      },
+      {
+        "base_id": "r4-assessment-010",
+        "log_ratio": 0.0,
+        "improvement_pct": 0.0,
+        "paired_runs": 2
+      },
+      {
+        "base_id": "r4-assessment-011",
+        "log_ratio": 0.00035683216791942464,
+        "improvement_pct": -0.03568958400905764,
+        "paired_runs": 2
+      }
+    ],
+    "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+  },
+  "public": {
+    "method": "r4_a",
+    "control": "r4_f",
+    "workloads": 6,
+    "improvement_pct": -0.0023487148828049698,
+    "low_pct": -0.007046310143565826,
+    "high_pct": 0.0,
+    "wins": 0,
+    "ties": 5,
+    "losses": 1,
+    "per_workload": [
+      {
+        "base_id": "P-G-N",
+        "log_ratio": 0.0,
+        "improvement_pct": 0.0,
+        "paired_runs": 3
+      },
+      {
+        "base_id": "P-G-T",
+        "log_ratio": 0.0,
+        "improvement_pct": 0.0,
+        "paired_runs": 3
+      },
+      {
+        "base_id": "P-R-N",
+        "log_ratio": 0.0001409212380559171,
+        "improvement_pct": -0.014093116792013305,
+        "paired_runs": 3
+      },
+      {
+        "base_id": "P-R-T",
+        "log_ratio": 0.0,
+        "improvement_pct": 0.0,
+        "paired_runs": 3
+      },
+      {
+        "base_id": "P-S-N",
+        "log_ratio": 0.0,
+        "improvement_pct": 0.0,
+        "paired_runs": 3
+      },
+      {
+        "base_id": "P-S-T",
+        "log_ratio": 0.0,
+        "improvement_pct": 0.0,
+        "paired_runs": 3
+      }
+    ],
+    "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+  },
+  "scores": {
+    "r4_f": {
+      "Q": 71.97970906362576,
+      "S": 82.39460673139492,
+      "E": 62.22699010790148,
+      "K": 72.55434735553925,
+      "nilai": 72,
+      "cpmk": {
+        "CPMK-1": 72.55434735553925,
+        "CPMK-2": 62.22699010790148,
+        "CPMK-3": 73.4675515875928
+      }
+    },
+    "r4_a": {
+      "Q": 71.972511805608,
+      "S": 82.36085069749525,
+      "E": 62.22699010790148,
+      "K": 72.55367645990891,
+      "nilai": 72,
+      "cpmk": {
+        "CPMK-1": 72.55367645990891,
+        "CPMK-2": 62.22699010790148,
+        "CPMK-3": 73.45656021873475
+      }
+    }
+  },
+  "exact_BKS_hits": 0,
+  "rounded_BKS_hits": 0,
+  "timed_runs": 408,
+  "primary_timed_runs": 372,
+  "controller_timed_runs": 36,
+  "controller": {
+    "r4_a": {
+      "method": "r4_l",
+      "control": "r4_a",
+      "workloads": 12,
+      "improvement_pct": 3.0613102747715004,
+      "low_pct": 0.2516673082148155,
+      "high_pct": 6.459695852547759,
+      "wins": 7,
+      "ties": 0,
+      "losses": 5,
+      "per_workload": [
+        {
+          "base_id": "r4-controller-000",
+          "log_ratio": 0.0016221980485897308,
+          "improvement_pct": -0.1623514523608982,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-001",
+          "log_ratio": -0.0696250478983014,
+          "improvement_pct": 6.725651152128076,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-002",
+          "log_ratio": 0.005813132118546908,
+          "improvement_pct": -0.5830061158746069,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-003",
+          "log_ratio": -0.18487828505843615,
+          "improvement_pct": 16.87945521820736,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-004",
+          "log_ratio": -0.060627813481044276,
+          "improvement_pct": 5.882653332660337,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-005",
+          "log_ratio": -0.0030703935114870513,
+          "improvement_pct": 0.30656846738903454,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-006",
+          "log_ratio": -0.0858792336745987,
+          "improvement_pct": 8.229494760473678,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-007",
+          "log_ratio": -0.003385253905493125,
+          "improvement_pct": 0.3379530393825769,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-008",
+          "log_ratio": -0.00870583127897653,
+          "improvement_pct": 0.8668045262248403,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-009",
+          "log_ratio": 0.002612421739372521,
+          "improvement_pct": -0.26158370865061453,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-010",
+          "log_ratio": 0.03147177472799832,
+          "improvement_pct": -3.1972247487189964,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-011",
+          "log_ratio": 0.0015546680517808703,
+          "improvement_pct": -0.1555877174670206,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    "r4_f": {
+      "method": "r4_l",
+      "control": "r4_f",
+      "workloads": 12,
+      "improvement_pct": 3.0613102747715004,
+      "low_pct": 0.2516673082148155,
+      "high_pct": 6.459695852547759,
+      "wins": 7,
+      "ties": 0,
+      "losses": 5,
+      "per_workload": [
+        {
+          "base_id": "r4-controller-000",
+          "log_ratio": 0.0016221980485897308,
+          "improvement_pct": -0.1623514523608982,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-001",
+          "log_ratio": -0.0696250478983014,
+          "improvement_pct": 6.725651152128076,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-002",
+          "log_ratio": 0.005813132118546908,
+          "improvement_pct": -0.5830061158746069,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-003",
+          "log_ratio": -0.18487828505843615,
+          "improvement_pct": 16.87945521820736,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-004",
+          "log_ratio": -0.060627813481044276,
+          "improvement_pct": 5.882653332660337,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-005",
+          "log_ratio": -0.0030703935114870513,
+          "improvement_pct": 0.30656846738903454,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-006",
+          "log_ratio": -0.0858792336745987,
+          "improvement_pct": 8.229494760473678,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-007",
+          "log_ratio": -0.003385253905493125,
+          "improvement_pct": 0.3379530393825769,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-008",
+          "log_ratio": -0.00870583127897653,
+          "improvement_pct": 0.8668045262248403,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-009",
+          "log_ratio": 0.002612421739372521,
+          "improvement_pct": -0.26158370865061453,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-010",
+          "log_ratio": 0.03147177472799832,
+          "improvement_pct": -3.1972247487189964,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-controller-011",
+          "log_ratio": 0.0015546680517808703,
+          "improvement_pct": -0.1555877174670206,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    }
+  },
+  "engine": {
+    "micro_speedup_min": 1.4639599351821095,
+    "micro_speedup_max": 1.608762434437017,
+    "assessment_child_CPU_reduction_pct": 8.800225996902766,
+    "assessment_FE_per_child_CPU_ratio": 1.1055043703271534
+  },
+  "interaction": {
+    "training": {
+      "bases": 12,
+      "paired_environments": 12,
+      "formula": "log(E)+log(F)-log(C)-log(D); positive percentage means better-than-multiplicative interaction",
+      "interaction_pct": -5.6604047842580885,
+      "low_pct": -16.323948048578334,
+      "high_pct": -0.1537800532392275,
+      "missing_or_failed_pairs": [],
+      "scope": "Workload-clustered exploratory interaction, not confirmatory synergy proof"
+    },
+    "selection": {
+      "bases": 12,
+      "paired_environments": 12,
+      "formula": "log(E)+log(F)-log(C)-log(D); positive percentage means better-than-multiplicative interaction",
+      "interaction_pct": -0.6224377829814776,
+      "low_pct": -3.6049394843670286,
+      "high_pct": 1.682429690928312,
+      "missing_or_failed_pairs": [],
+      "scope": "Workload-clustered exploratory interaction, not confirmatory synergy proof"
+    },
+    "assessment": {
+      "bases": 12,
+      "paired_environments": 24,
+      "formula": "log(E)+log(F)-log(C)-log(D); positive percentage means better-than-multiplicative interaction",
+      "interaction_pct": -0.1052466573094657,
+      "low_pct": -1.0488690629110264,
+      "high_pct": 1.0653088022304649,
+      "missing_or_failed_pairs": [],
+      "scope": "Workload-clustered exploratory interaction, not confirmatory synergy proof"
+    },
+    "public": {
+      "bases": 0,
+      "missing_or_failed_pairs": [
+        [
+          "P-G-N",
+          "soka-kit/instances/P-G-N.json",
+          107001
+        ],
+        [
+          "P-G-N",
+          "soka-kit/instances/P-G-N.json",
+          107002
+        ],
+        [
+          "P-G-N",
+          "soka-kit/instances/P-G-N.json",
+          107003
+        ],
+        [
+          "P-G-T",
+          "soka-kit/instances/P-G-T.json",
+          107001
+        ],
+        [
+          "P-G-T",
+          "soka-kit/instances/P-G-T.json",
+          107002
+        ],
+        [
+          "P-G-T",
+          "soka-kit/instances/P-G-T.json",
+          107003
+        ],
+        [
+          "P-R-N",
+          "soka-kit/instances/P-R-N.json",
+          107001
+        ],
+        [
+          "P-R-N",
+          "soka-kit/instances/P-R-N.json",
+          107002
+        ],
+        [
+          "P-R-N",
+          "soka-kit/instances/P-R-N.json",
+          107003
+        ],
+        [
+          "P-R-T",
+          "soka-kit/instances/P-R-T.json",
+          107001
+        ],
+        [
+          "P-R-T",
+          "soka-kit/instances/P-R-T.json",
+          107002
+        ],
+        [
+          "P-R-T",
+          "soka-kit/instances/P-R-T.json",
+          107003
+        ],
+        [
+          "P-S-N",
+          "soka-kit/instances/P-S-N.json",
+          107001
+        ],
+        [
+          "P-S-N",
+          "soka-kit/instances/P-S-N.json",
+          107002
+        ],
+        [
+          "P-S-N",
+          "soka-kit/instances/P-S-N.json",
+          107003
+        ],
+        [
+          "P-S-T",
+          "soka-kit/instances/P-S-T.json",
+          107001
+        ],
+        [
+          "P-S-T",
+          "soka-kit/instances/P-S-T.json",
+          107002
+        ],
+        [
+          "P-S-T",
+          "soka-kit/instances/P-S-T.json",
+          107003
+        ]
+      ]
+    },
+    "causal": {
+      "bases": 0,
+      "missing_or_failed_pairs": [
+        [
+          "r4-assessment-000",
+          "round4/fixtures/causal/r4-assessment-000-causal-+0.00.json",
+          108001
+        ],
+        [
+          "r4-assessment-000",
+          "round4/fixtures/causal/r4-assessment-000-causal-+0.35.json",
+          108001
+        ],
+        [
+          "r4-assessment-000",
+          "round4/fixtures/causal/r4-assessment-000-causal--0.35.json",
+          108001
+        ],
+        [
+          "r4-assessment-005",
+          "round4/fixtures/causal/r4-assessment-005-causal-+0.00.json",
+          108001
+        ],
+        [
+          "r4-assessment-005",
+          "round4/fixtures/causal/r4-assessment-005-causal-+0.35.json",
+          108001
+        ],
+        [
+          "r4-assessment-005",
+          "round4/fixtures/causal/r4-assessment-005-causal--0.35.json",
+          108001
+        ]
+      ]
+    },
+    "controller": {
+      "bases": 0,
+      "missing_or_failed_pairs": [
+        [
+          "r4-controller-000",
+          "round4/fixtures/controller/r4-controller-000.json",
+          110001
+        ],
+        [
+          "r4-controller-001",
+          "round4/fixtures/controller/r4-controller-001.json",
+          110001
+        ],
+        [
+          "r4-controller-002",
+          "round4/fixtures/controller/r4-controller-002.json",
+          110001
+        ],
+        [
+          "r4-controller-003",
+          "round4/fixtures/controller/r4-controller-003.json",
+          110001
+        ],
+        [
+          "r4-controller-004",
+          "round4/fixtures/controller/r4-controller-004.json",
+          110001
+        ],
+        [
+          "r4-controller-005",
+          "round4/fixtures/controller/r4-controller-005.json",
+          110001
+        ],
+        [
+          "r4-controller-006",
+          "round4/fixtures/controller/r4-controller-006.json",
+          110001
+        ],
+        [
+          "r4-controller-007",
+          "round4/fixtures/controller/r4-controller-007.json",
+          110001
+        ],
+        [
+          "r4-controller-008",
+          "round4/fixtures/controller/r4-controller-008.json",
+          110001
+        ],
+        [
+          "r4-controller-009",
+          "round4/fixtures/controller/r4-controller-009.json",
+          110001
+        ],
+        [
+          "r4-controller-010",
+          "round4/fixtures/controller/r4-controller-010.json",
+          110001
+        ],
+        [
+          "r4-controller-011",
+          "round4/fixtures/controller/r4-controller-011.json",
+          110001
+        ]
+      ]
+    }
+  }
+}

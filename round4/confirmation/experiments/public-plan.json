@@ -1,0 +1,297 @@
+{
+  "role": "public",
+  "created_epoch": 1796394252.2798238,
+  "jobs": [
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 112001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "608104c1eee48ca777b6a900502a7a34057dbcfd8c16ac06b9a94f193c12d7de"
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 112001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "608104c1eee48ca777b6a900502a7a34057dbcfd8c16ac06b9a94f193c12d7de"
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 112002,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "608104c1eee48ca777b6a900502a7a34057dbcfd8c16ac06b9a94f193c12d7de"
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 112002,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "608104c1eee48ca777b6a900502a7a34057dbcfd8c16ac06b9a94f193c12d7de"
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 112003,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "608104c1eee48ca777b6a900502a7a34057dbcfd8c16ac06b9a94f193c12d7de"
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 112003,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "608104c1eee48ca777b6a900502a7a34057dbcfd8c16ac06b9a94f193c12d7de"
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 112001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "243cc1710a57f7e4ccaa8c9529d86d8747c09fc7488cdb0837653ee11b9c7515"
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 112001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "243cc1710a57f7e4ccaa8c9529d86d8747c09fc7488cdb0837653ee11b9c7515"
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 112002,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "243cc1710a57f7e4ccaa8c9529d86d8747c09fc7488cdb0837653ee11b9c7515"
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 112002,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "243cc1710a57f7e4ccaa8c9529d86d8747c09fc7488cdb0837653ee11b9c7515"
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 112003,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "243cc1710a57f7e4ccaa8c9529d86d8747c09fc7488cdb0837653ee11b9c7515"
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 112003,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "243cc1710a57f7e4ccaa8c9529d86d8747c09fc7488cdb0837653ee11b9c7515"
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 112001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "655bca02f2c265cf98b21c124b51b497a0c44ee3c9652ce60ccd5597efb483c1"
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 112001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "655bca02f2c265cf98b21c124b51b497a0c44ee3c9652ce60ccd5597efb483c1"
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 112002,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "655bca02f2c265cf98b21c124b51b497a0c44ee3c9652ce60ccd5597efb483c1"
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 112002,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "655bca02f2c265cf98b21c124b51b497a0c44ee3c9652ce60ccd5597efb483c1"
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 112003,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "655bca02f2c265cf98b21c124b51b497a0c44ee3c9652ce60ccd5597efb483c1"
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 112003,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "655bca02f2c265cf98b21c124b51b497a0c44ee3c9652ce60ccd5597efb483c1"
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 112001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "019fae8d5444b9b50b4728a927a21cb15a3f34ad304b54a72be2748318142223"
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 112001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "019fae8d5444b9b50b4728a927a21cb15a3f34ad304b54a72be2748318142223"
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 112002,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "019fae8d5444b9b50b4728a927a21cb15a3f34ad304b54a72be2748318142223"
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 112002,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "019fae8d5444b9b50b4728a927a21cb15a3f34ad304b54a72be2748318142223"
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 112003,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "019fae8d5444b9b50b4728a927a21cb15a3f34ad304b54a72be2748318142223"
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 112003,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "019fae8d5444b9b50b4728a927a21cb15a3f34ad304b54a72be2748318142223"
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 112001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "c4792757c2c406686b1031303eac5dcbaec22875295e7e97a003567f3c8cd62c"
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 112001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "c4792757c2c406686b1031303eac5dcbaec22875295e7e97a003567f3c8cd62c"
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 112002,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "c4792757c2c406686b1031303eac5dcbaec22875295e7e97a003567f3c8cd62c"
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 112002,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "c4792757c2c406686b1031303eac5dcbaec22875295e7e97a003567f3c8cd62c"
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 112003,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "c4792757c2c406686b1031303eac5dcbaec22875295e7e97a003567f3c8cd62c"
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 112003,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "c4792757c2c406686b1031303eac5dcbaec22875295e7e97a003567f3c8cd62c"
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 112001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "14bce6254f45cdbd36b9d0320ab5a6e3764b48130d1c0815ecef75dda627b266"
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 112001,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "14bce6254f45cdbd36b9d0320ab5a6e3764b48130d1c0815ecef75dda627b266"
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 112002,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "14bce6254f45cdbd36b9d0320ab5a6e3764b48130d1c0815ecef75dda627b266"
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 112002,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "14bce6254f45cdbd36b9d0320ab5a6e3764b48130d1c0815ecef75dda627b266"
+    },
+    {
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 112003,
+      "solver_path": "round4/solvers/r4_l.py",
+      "solver_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "data_sha256": "14bce6254f45cdbd36b9d0320ab5a6e3764b48130d1c0815ecef75dda627b266"
+    },
+    {
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 112003,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "14bce6254f45cdbd36b9d0320ab5a6e3764b48130d1c0815ecef75dda627b266"
+    }
+  ],
+  "runner_sha256": "0af7f73a79039d4425daa663cf774e9e1a73222d667892d77ee54a57239f707b",
+  "harness_adapter_sha256": "3b610f9c8f829c796592da03ce12bd29ffb720661bed0eaa8f49f138a4394717",
+  "rule": "First environmentally valid attempt per job is retained, regardless of fitness/status. Invalid environmental attempts retained separately. Original limits."
+}

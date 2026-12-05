@@ -1,0 +1,189 @@
+{
+  "created_epoch": 1796381160.9247732,
+  "raw_sha256": "e8134ddc0197f20c766b20e42e00a4ba92f12b54c2b8bdcfc655047091a44bcf",
+  "methods": [
+    "r4_a",
+    "r4_f",
+    "r4_b",
+    "r4_c",
+    "r4_d",
+    "r4_e",
+    "r4_x"
+  ],
+  "priority_controls": [
+    {
+      "method": "r4_g",
+      "control": "r4_f",
+      "workloads": 12,
+      "improvement_pct": -7.900388522644719,
+      "low_pct": -25.987602151636544,
+      "high_pct": 0.6712971522684812,
+      "wins": 7,
+      "ties": 0,
+      "losses": 5,
+      "per_workload": [
+        {
+          "base_id": "r4-training-000",
+          "log_ratio": -0.0075408718169408615,
+          "improvement_pct": 0.7512510776826353,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-001",
+          "log_ratio": 0.9095048815439664,
+          "improvement_pct": -148.30928039038,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-002",
+          "log_ratio": -0.015054647026179577,
+          "improvement_pct": 1.4941892363998788,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-003",
+          "log_ratio": -0.01113980103266587,
+          "improvement_pct": 1.1077983208163666,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-004",
+          "log_ratio": 0.03848947265639187,
+          "improvement_pct": -3.923978786605886,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-005",
+          "log_ratio": -0.0013619617664867708,
+          "improvement_pct": 0.13610347174762838,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-006",
+          "log_ratio": 0.001204893448742705,
+          "improvement_pct": -0.12056196244796258,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-007",
+          "log_ratio": 0.0062013609154391155,
+          "improvement_pct": -0.6220629163235403,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-008",
+          "log_ratio": 0.02740895968688295,
+          "improvement_pct": -2.7788040702752204,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-009",
+          "log_ratio": -0.01586673897683719,
+          "improvement_pct": 1.5741525392421019,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-010",
+          "log_ratio": -0.0013986659051193593,
+          "improvement_pct": 0.13976882278300407,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-011",
+          "log_ratio": -0.017987437301757826,
+          "improvement_pct": 1.7826628971521208,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim",
+      "advanced": false
+    },
+    {
+      "method": "r4_x",
+      "control": "r4_f",
+      "workloads": 12,
+      "improvement_pct": 6.271251672461952,
+      "low_pct": 0.4400933415617822,
+      "high_pct": 16.293886956151773,
+      "wins": 9,
+      "ties": 0,
+      "losses": 3,
+      "per_workload": [
+        {
+          "base_id": "r4-training-000",
+          "log_ratio": -0.03629358866790645,
+          "improvement_pct": 3.5642872406467463,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-001",
+          "log_ratio": -0.6708939569717943,
+          "improvement_pct": 48.87486632567368,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-002",
+          "log_ratio": -0.01314247699482172,
+          "improvement_pct": 1.3056491742629128,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-003",
+          "log_ratio": -0.012558401496649881,
+          "improvement_pct": 1.2479873843575406,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-004",
+          "log_ratio": 0.016047421403132527,
+          "improvement_pct": -1.6176872796667796,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-005",
+          "log_ratio": -0.014057562119040669,
+          "improvement_pct": 1.395921596773142,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-006",
+          "log_ratio": 0.0004292034572680567,
+          "improvement_pct": -0.042929557825099884,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-007",
+          "log_ratio": -0.004911211839916599,
+          "improvement_pct": 0.4899171557904536,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-008",
+          "log_ratio": 0.0016360623186682016,
+          "improvement_pct": -0.16374013987967562,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-009",
+          "log_ratio": -0.011466450425731644,
+          "improvement_pct": 1.1400961231578632,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-010",
+          "log_ratio": -0.012668687067170382,
+          "improvement_pct": 1.2588777058752054,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r4-training-011",
+          "log_ratio": -0.01930312768381451,
+          "improvement_pct": 1.9118015310715664,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim",
+      "advanced": true
+    }
+  ]
+}

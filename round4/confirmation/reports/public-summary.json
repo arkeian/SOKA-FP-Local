@@ -1,0 +1,86 @@
+{
+  "role": "public",
+  "runs": 36,
+  "methods": [
+    {
+      "method": "r4_a",
+      "runs": 18,
+      "failures": 0,
+      "mean_FE_fraction": 0.8245046296296297,
+      "mean_wall_s": 28.862944444444445,
+      "mean_child_CPU_s": 4.504746777777777,
+      "peak_RSS_kib": 40704,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 1158.82700620908
+    },
+    {
+      "method": "r4_l",
+      "runs": 18,
+      "failures": 0,
+      "mean_FE_fraction": 0.8296574074074075,
+      "mean_wall_s": 28.838944444444444,
+      "mean_child_CPU_s": 4.257209888888889,
+      "peak_RSS_kib": 40712,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 1242.3890879600356
+    }
+  ],
+  "comparisons": [
+    {
+      "method": "r4_l",
+      "control": "r4_a",
+      "workloads": 6,
+      "improvement_pct": 1.1783643303997726,
+      "low_pct": -0.264172262498219,
+      "high_pct": 2.8143977947159393,
+      "wins": 3,
+      "ties": 0,
+      "losses": 3,
+      "per_workload": [
+        {
+          "base_id": "P-G-N",
+          "log_ratio": -0.044757097263045734,
+          "improvement_pct": 4.377027555700053,
+          "paired_runs": 3
+        },
+        {
+          "base_id": "P-G-T",
+          "log_ratio": 0.0019578157804137084,
+          "improvement_pct": -0.19597335530729953,
+          "paired_runs": 3
+        },
+        {
+          "base_id": "P-R-N",
+          "log_ratio": 0.0001273942952933945,
+          "improvement_pct": -0.012740241029129962,
+          "paired_runs": 3
+        },
+        {
+          "base_id": "P-R-T",
+          "log_ratio": 0.011531622006575641,
+          "improvement_pct": -1.1598367474057625,
+          "paired_runs": 3
+        },
+        {
+          "base_id": "P-S-N",
+          "log_ratio": -0.028849036483861376,
+          "improvement_pct": 2.84368760184448,
+          "paired_runs": 3
+        },
+        {
+          "base_id": "P-S-T",
+          "log_ratio": -0.011132422521896586,
+          "improvement_pct": 1.1070686409493047,
+          "paired_runs": 3
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    }
+  ]
+}

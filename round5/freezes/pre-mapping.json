@@ -1,0 +1,29 @@
+{
+  "epoch": 1796401711.2639637,
+  "files": {
+    "round5/src/physics.py": "348e7e22e2bf4acf5d7009c295d265bfd79729bbef27321e6140f30d2f557552",
+    "round5/src/kernels.py": "e3208d2f349e69501e9b3ae7de2a6cd27917ea925084c198047bf6f982b59511",
+    "round5/src/mapping.py": "aad158848cefcad84a7b7ab2514fcdba1e16f758e7dd3d02761ad7b03dadd432",
+    "round5/src/scheduler.py": "99ed39d7b88aaf0a7f076cdaf34eacc1f85842595c7b7c877d2e0eceeae90edc",
+    "round5/tests/test_contracts.py": "530c359909ececc72970e71bbf47c2b43160db924f238b853e75205b60717d1a",
+    "round5/experiments/build.py": "d2fe2b88a22efce9145734a1a160ea5e150b3bf3bea0fd56235bb8b2acd51749",
+    "round5/experiments/build-manifest.json": "209c3000b60c1779aaf0eb379d89cd49aa23f25f386b874afa96717d4762c431",
+    "round5/experiments/harness.py": "d89b6223f1628e221e67abbcd8e3fb95e388322befecd6d385b0065e51bac44f",
+    "round5/experiments/runner.py": "2f049a215f3a586b7cc7a1719a930be590be09237f5aea97e6867f4b2941cb40",
+    "round5/experiments/setup.py": "d9adac8fd9f8b732de60942cd307b5fced674c204d7f23fdc70b0c5ac0aaa360",
+    "round5/experiments/data-manifest.json": "a14f6c65f28747aba8b0dfbb8b699eeaaac488ceab855bcd6ecde145b2e8770b",
+    "round5/experiments/mapping_gate.py": "8497c01ebb4c4a5384c8c6d825a8c9e9349a22ec9584a2eaa1040dc027ab5aa9",
+    "round5/experiments/governing-prompt.md": "c82c8c04c36511436014b0d100a16a257ce85908b8c1f09de2d73d5e0b25fb42",
+    "round5/control/solver.py": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+    "round5/control/fallback_solver.py": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+    "round5/control/README.md": "6194b15619fdf95d2a9348015bb849123cea2dacb0fb2103f037aeba1e471bc6",
+    "round5/control/.gitignore": "cb8eac4c2df286a2bf4a976d492b509d23bcdd7812105593e384e72d152f3e6c",
+    "round5/control/requirements.txt": "4b81b6b6a549771115529e6900b9589835cdbfff0c6acf179aef53d283b744d5",
+    "round5/control/preserved-files.json": "f9f7afeaa1fe4a2b7249a2d1fbdd4af784be1ccec72c2fbe4b954eb43d986a5d",
+    "round5/control/identity.json": "7ab04728b655b36e2419ea44c799914f1e7a1cb251b23da853cff7b6afb49396",
+    "round5/control/runner-recheck.json": "e6ad96a809ad23fc7941b913c7cb6d1d09acaedae7842b1edb919cb0a6ddd465",
+    "round5/control/tools/verify_handoff.py": "889daf9e468ff1f617f2b4aceb646e208ffc5216b19d473ab99527361f97dff3",
+    "round5/control/evidence/handoff-manifest.json": "ca316980d2d1251e03b070bec9e2322c47ebcfee10829d229334c17ace86b5e9",
+    "round5/PROTOCOL.json": "396959568df6abdf0d26391dbbf5d5ad977aa826b6428b721c31a5dd5ccea010"
+  }
+}

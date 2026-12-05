@@ -1,0 +1,141 @@
+{
+  "created_epoch": 1796401711.2629037,
+  "session_started_epoch": 1796400565.5078156,
+  "ceiling_minutes": 300,
+  "final_delivery_reserve_minutes": 30,
+  "strategy": "stage A independent wrapper screen; stage B <=3 eligible; select one; diagnose then <=2 justified hybrid designs; freeze then fresh assessment/public",
+  "control": {
+    "A": "round5/control/solver.py",
+    "F": "round5/control/fallback_solver.py",
+    "identity": "control/identity.json",
+    "new_same_session_pairs": true
+  },
+  "candidate_status": {
+    "dsb": "CPU paper Eq17/18 + fields; source equations checked",
+    "tesb": "CPU Eq9/10; alpha.9,beta1,minibatch2,c0check.05; reduced64iterations8samples vs paper10000/100; dSB ablation",
+    "simcim": "paper Eq5/6, beta.9; local tanh schedule/noise; NumPy CPU port",
+    "sqa": "paper PIMC coupling, PT1/P8/Gamma2.5->1e-6 with classical warmup; dense local field extension",
+    "CQGA": "full author-upload methods inspected via ResearchGate; binary measurement text contradicts Algorithm2, encoding120qubits/3genes vs task/VM underspecified; PDF403; defer named reproduction within source rescue cap",
+    "FOG-QIEA": "full supplied PDF and Algorithm4 inspected; corr(t,j),theta initialization/update, binary-vs-categorical representation unresolved; no code supplied; defer named reproduction, do not invent"
+  },
+  "mapping": {
+    "bits": 10,
+    "auxiliaries": 0,
+    "couplings_max": 45,
+    "matrix_bytes": 800,
+    "energy": "degree2 anchored expansion of exact nominal fitness from Hamming0/1/2; higher-order approximation",
+    "decoder": "distinct task toggles eligibleVM/insertion key; all other relative queue order fixed; multi-toggle states not pre-enumerated",
+    "fit_nominal_calls": 56,
+    "queue_order_scope": "selected task insertion changes only; restricted local neighborhood",
+    "fields": "retained explicitly with verified sign/factor/offset",
+    "tiny_gate": {
+      "fixtures": 6,
+      "bits": 8,
+      "enumeration": 256,
+      "median_spearman_min": 0.5,
+      "predicted_min_nonworse_min": 4
+    },
+    "matched_controls": [
+      "sa",
+      "tabu",
+      "random",
+      "tiny exhaustive enumeration"
+    ]
+  },
+  "screen": {
+    "fixtures": 6,
+    "sizes": [
+      50,
+      100,
+      150
+    ],
+    "seeds": [
+      510001,
+      510002
+    ],
+    "methods": [
+      "A",
+      "F",
+      "dsb",
+      "tesb",
+      "simcim",
+      "sqa",
+      "sa",
+      "tabu",
+      "random"
+    ],
+    "limits": {
+      "budget_fe": 256,
+      "cpu_time_limit_s": 1.5,
+      "wall_time_limit_s": 6.0
+    },
+    "classification": "reduced pilot limits, not official performance",
+    "rescue_minutes_per_candidate_max": 8,
+    "parameter_search": "none before screen; one common fixed configuration",
+    "promotion": {
+      "max_survivors": 3,
+      "zero_algorithm_failures": true,
+      "zero_invalid_unpaid_archive": true,
+      "initial_to_final_improves_workloads_min": 4,
+      "max_geometric_fitness_ratio_to_A": 1.5,
+      "rank": "paired geometric fitness ratio to A across workload means; within0.5% choose lowerCPU; stable methodname last tie"
+    },
+    "probes": "every provisional survivor+A/F: original-limit300tight and1000/64normal; correctness/resource gate before final advancement"
+  },
+  "standalone": {
+    "selection_cases": 12,
+    "seeds": [
+      520001,
+      520002
+    ],
+    "methods": "survivors+A+F+best screen matched classical(SA/tabu/random)",
+    "refinement": "no tuning unless a prospective equal-cost branch is declared before new data",
+    "selection": "choose quantum finalist by geometric paired workload fitness; zero failures mandatory; within0.5% use early checkpoint fitness thenCPU; freeze before hybrid/final"
+  },
+  "hybrid": {
+    "cases": 12,
+    "seeds": [
+      530001,
+      530002
+    ],
+    "max_designs": 2,
+    "rule": "diagnose standalone traces; new data only; full parents plus classical replacement at shared total limits; if no complement retain standalone/classical",
+    "promotion": "geometric reduction>=1%,workload bootstrap lower>0,majoritywins,zero failures against strongestclassical and parents; simpler within1%"
+  },
+  "final": {
+    "assessment_cases": 12,
+    "seeds": [
+      540001,
+      540002
+    ],
+    "methods": "chosen artifact+strongestclassical+essentialparent only",
+    "causal": "two assessment bases x3estimate-only variants, source frozen before outcomes",
+    "public": "all6x3seeds550001/2/3, chosen+strongestclassical only, source-selection fixed",
+    "original_CLI": "packaged primary/fallback each tight300+largest1000/64",
+    "CloudSim": "fixed limited sample selected prospectively from final-plan before run"
+  },
+  "analysis": {
+    "metric": "100*(1-exp(mean_by_workload(mean_by_seed(log(method/control)))))",
+    "bootstrap_workload": 10000,
+    "bootstrap_seed": 2026120505,
+    "interval": "descriptive no multiplicity correction",
+    "family_size_tier_losses": true,
+    "early_FE": [
+      0.1,
+      0.25,
+      0.5
+    ],
+    "public_scoring": "unchanged kit Q/S/E/K"
+  },
+  "environment": {
+    "serial": true,
+    "native_threads": 1,
+    "Mains_type": "Mains not device-name pattern",
+    "profile": "performance",
+    "sample_seconds": 0.5,
+    "max_gap_seconds": 2,
+    "retention": "first environmentally valid regardless of quality; invalid attempts retained",
+    "actual_info": "only documented rounded scalar viaSDK; no offline actual components in controller"
+  },
+  "stopping": "no optimizer dispatch after255min; final30min protected; reduce unstarted exploratory work prospectively with forecast; no inherited time extensions"
+}

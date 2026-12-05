@@ -1,0 +1,506 @@
+{
+  "epoch": 1796401712.2859807,
+  "passed": true,
+  "median_rank_correlation": 0.9910820266478824,
+  "rows": [
+    {
+      "base": "r5-mapping-000",
+      "path": "round5/fixtures/mapping/r5-mapping-000.json",
+      "bits": 8,
+      "states": 256,
+      "nominal_fit_calls": 37,
+      "couplings": 28,
+      "matrix_bytes": 512,
+      "auxiliaries": 0,
+      "fit_cpu_s": 0.0007854579999999611,
+      "enumeration_and_kernel_cpu_s": 0.054712112000000035,
+      "rank_correlation": 0.9837949359179952,
+      "max_abs_proxy_error": 0.03366021862418722,
+      "initial_nominal": 1.2073354641209217,
+      "energy_min_decoded_nominal": 1.1716916811884004,
+      "enumerated_best_nominal": 1.1716916811884004,
+      "predicted_min_nonworse": true,
+      "kernels": [
+        {
+          "method": "dsb",
+          "cpu_s": 0.0014731980000000089,
+          "energy": 1.1716916811884004,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.1716916811884004,
+          "nominal_gap": 0.0,
+          "unique_states": 27
+        },
+        {
+          "method": "tesb",
+          "cpu_s": 0.0027487400000000273,
+          "energy": 1.1716916811884004,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.1716916811884004,
+          "nominal_gap": 0.0,
+          "unique_states": 19
+        },
+        {
+          "method": "simcim",
+          "cpu_s": 0.0012579149999999428,
+          "energy": 1.1769780862507129,
+          "energy_gap": 0.0052864050623124825,
+          "best_decoded_nominal": 1.1769780862507129,
+          "nominal_gap": 0.0052864050623124825,
+          "unique_states": 17
+        },
+        {
+          "method": "sqa",
+          "cpu_s": 0.021700374000000022,
+          "energy": 1.1716916811884004,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.1716916811884004,
+          "nominal_gap": 0.0,
+          "unique_states": 55
+        },
+        {
+          "method": "sa",
+          "cpu_s": 0.00783436500000001,
+          "energy": 1.1716916811884004,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.1716916811884004,
+          "nominal_gap": 0.0,
+          "unique_states": 56
+        },
+        {
+          "method": "tabu",
+          "cpu_s": 0.010653482000000047,
+          "energy": 1.1716916811884004,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.1716916811884004,
+          "nominal_gap": 0.0,
+          "unique_states": 44
+        },
+        {
+          "method": "random",
+          "cpu_s": 0.00025244099999999214,
+          "energy": 1.1898122542116059,
+          "energy_gap": 0.018120573023205466,
+          "best_decoded_nominal": 1.1898122542116059,
+          "nominal_gap": 0.018120573023205466,
+          "unique_states": 54
+        }
+      ]
+    },
+    {
+      "base": "r5-mapping-001",
+      "path": "round5/fixtures/mapping/r5-mapping-001.json",
+      "bits": 8,
+      "states": 256,
+      "nominal_fit_calls": 37,
+      "couplings": 28,
+      "matrix_bytes": 512,
+      "auxiliaries": 0,
+      "fit_cpu_s": 0.0008394589999999313,
+      "enumeration_and_kernel_cpu_s": 0.05524748099999999,
+      "rank_correlation": 0.9983691173777695,
+      "max_abs_proxy_error": 0.012985409112118873,
+      "initial_nominal": 1.9010364694189539,
+      "energy_min_decoded_nominal": 1.8745212390642245,
+      "enumerated_best_nominal": 1.8745212390642245,
+      "predicted_min_nonworse": true,
+      "kernels": [
+        {
+          "method": "dsb",
+          "cpu_s": 0.0012511769999999922,
+          "energy": 1.8615381248126064,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.8745212390642245,
+          "nominal_gap": 0.0,
+          "unique_states": 9
+        },
+        {
+          "method": "tesb",
+          "cpu_s": 0.002731751999999976,
+          "energy": 1.8615381248126064,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.8745212390642245,
+          "nominal_gap": 0.0,
+          "unique_states": 14
+        },
+        {
+          "method": "simcim",
+          "cpu_s": 0.0013017419999999946,
+          "energy": 1.8615381248126064,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.8745212390642245,
+          "nominal_gap": 0.0,
+          "unique_states": 12
+        },
+        {
+          "method": "sqa",
+          "cpu_s": 0.021850489999999945,
+          "energy": 1.8642623959054851,
+          "energy_gap": 0.0027242710928787606,
+          "best_decoded_nominal": 1.8772389452362475,
+          "nominal_gap": 0.002717706172022938,
+          "unique_states": 49
+        },
+        {
+          "method": "sa",
+          "cpu_s": 0.008061938000000102,
+          "energy": 1.8615381248126064,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.8745212390642245,
+          "nominal_gap": 0.0,
+          "unique_states": 46
+        },
+        {
+          "method": "tabu",
+          "cpu_s": 0.010121017999999982,
+          "energy": 1.8615381248126064,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.8745212390642245,
+          "nominal_gap": 0.0,
+          "unique_states": 43
+        },
+        {
+          "method": "random",
+          "cpu_s": 0.0002644760000000135,
+          "energy": 1.8691333041030858,
+          "energy_gap": 0.00759517929047937,
+          "best_decoded_nominal": 1.878141402072523,
+          "nominal_gap": 0.0036201630082983716,
+          "unique_states": 60
+        }
+      ]
+    },
+    {
+      "base": "r5-mapping-002",
+      "path": "round5/fixtures/mapping/r5-mapping-002.json",
+      "bits": 8,
+      "states": 256,
+      "nominal_fit_calls": 37,
+      "couplings": 28,
+      "matrix_bytes": 512,
+      "auxiliaries": 0,
+      "fit_cpu_s": 0.0012275489999999945,
+      "enumeration_and_kernel_cpu_s": 0.059511068000000056,
+      "rank_correlation": 0.9560117302052785,
+      "max_abs_proxy_error": 0.004766738335961085,
+      "initial_nominal": 1.2010781258811776,
+      "energy_min_decoded_nominal": 1.200778919681973,
+      "enumerated_best_nominal": 1.200778919681973,
+      "predicted_min_nonworse": true,
+      "kernels": [
+        {
+          "method": "dsb",
+          "cpu_s": 0.0011976000000000209,
+          "energy": 1.200778919681973,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.200778919681973,
+          "nominal_gap": 0.0,
+          "unique_states": 28
+        },
+        {
+          "method": "tesb",
+          "cpu_s": 0.0026554469999999775,
+          "energy": 1.200778919681973,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.200778919681973,
+          "nominal_gap": 0.0,
+          "unique_states": 23
+        },
+        {
+          "method": "simcim",
+          "cpu_s": 0.0012397710000000561,
+          "energy": 1.200778919681973,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.200778919681973,
+          "nominal_gap": 0.0,
+          "unique_states": 47
+        },
+        {
+          "method": "sqa",
+          "cpu_s": 0.02164867600000009,
+          "energy": 1.200778919681973,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.200778919681973,
+          "nominal_gap": 0.0,
+          "unique_states": 28
+        },
+        {
+          "method": "sa",
+          "cpu_s": 0.007899780999999995,
+          "energy": 1.200778919681973,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.200778919681973,
+          "nominal_gap": 0.0,
+          "unique_states": 38
+        },
+        {
+          "method": "tabu",
+          "cpu_s": 0.010073290000000013,
+          "energy": 1.200778919681973,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.200778919681973,
+          "nominal_gap": 0.0,
+          "unique_states": 42
+        },
+        {
+          "method": "random",
+          "cpu_s": 0.000246237000000038,
+          "energy": 1.200778919681973,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.200778919681973,
+          "nominal_gap": 0.0,
+          "unique_states": 58
+        }
+      ]
+    },
+    {
+      "base": "r5-mapping-003",
+      "path": "round5/fixtures/mapping/r5-mapping-003.json",
+      "bits": 8,
+      "states": 256,
+      "nominal_fit_calls": 37,
+      "couplings": 28,
+      "matrix_bytes": 512,
+      "auxiliaries": 0,
+      "fit_cpu_s": 0.0008409389999999295,
+      "enumeration_and_kernel_cpu_s": 0.05404901299999998,
+      "rank_correlation": 0.5326061455710688,
+      "max_abs_proxy_error": 0.4417466291019718,
+      "initial_nominal": 1.261137416688353,
+      "energy_min_decoded_nominal": 1.4296044950902607,
+      "enumerated_best_nominal": 1.2488397411499461,
+      "predicted_min_nonworse": false,
+      "kernels": [
+        {
+          "method": "dsb",
+          "cpu_s": 0.0012785060000000126,
+          "energy": 0.9878578659882888,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.261137416688353,
+          "nominal_gap": 0.012297675538406994,
+          "unique_states": 7
+        },
+        {
+          "method": "tesb",
+          "cpu_s": 0.0027359860000000236,
+          "energy": 0.9878578659882888,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.261137416688353,
+          "nominal_gap": 0.012297675538406994,
+          "unique_states": 7
+        },
+        {
+          "method": "simcim",
+          "cpu_s": 0.0013369570000000275,
+          "energy": 0.9878578659882888,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.261137416688353,
+          "nominal_gap": 0.012297675538406994,
+          "unique_states": 10
+        },
+        {
+          "method": "sqa",
+          "cpu_s": 0.02195946400000004,
+          "energy": 0.9878578659882888,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.2841765492862567,
+          "nominal_gap": 0.03533680813631057,
+          "unique_states": 43
+        },
+        {
+          "method": "sa",
+          "cpu_s": 0.007842687999999987,
+          "energy": 0.9878578659882888,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.2584067573540074,
+          "nominal_gap": 0.009567016204061307,
+          "unique_states": 43
+        },
+        {
+          "method": "tabu",
+          "cpu_s": 0.010321721000000061,
+          "energy": 0.9878578659882888,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.2957369874153142,
+          "nominal_gap": 0.046897246265368064,
+          "unique_states": 32
+        },
+        {
+          "method": "random",
+          "cpu_s": 0.0002917529999999502,
+          "energy": 0.9878578659882888,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.2592148398501963,
+          "nominal_gap": 0.010375098700250218,
+          "unique_states": 57
+        }
+      ]
+    },
+    {
+      "base": "r5-mapping-004",
+      "path": "round5/fixtures/mapping/r5-mapping-004.json",
+      "bits": 8,
+      "states": 256,
+      "nominal_fit_calls": 37,
+      "couplings": 28,
+      "matrix_bytes": 512,
+      "auxiliaries": 0,
+      "fit_cpu_s": 0.0011399590000000792,
+      "enumeration_and_kernel_cpu_s": 0.057328692000000014,
+      "rank_correlation": 1.0,
+      "max_abs_proxy_error": 4.440892098500626e-16,
+      "initial_nominal": 1.107860100800873,
+      "energy_min_decoded_nominal": 1.0973586964039046,
+      "enumerated_best_nominal": 1.0973586964039046,
+      "predicted_min_nonworse": true,
+      "kernels": [
+        {
+          "method": "dsb",
+          "cpu_s": 0.00143216200000007,
+          "energy": 1.0973586964039046,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.0973586964039046,
+          "nominal_gap": 0.0,
+          "unique_states": 16
+        },
+        {
+          "method": "tesb",
+          "cpu_s": 0.0027532430000000163,
+          "energy": 1.0973586964039046,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.0973586964039046,
+          "nominal_gap": 0.0,
+          "unique_states": 27
+        },
+        {
+          "method": "simcim",
+          "cpu_s": 0.0012636529999999757,
+          "energy": 1.0973586964039046,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.0973586964039046,
+          "nominal_gap": 0.0,
+          "unique_states": 35
+        },
+        {
+          "method": "sqa",
+          "cpu_s": 0.021412247999999967,
+          "energy": 1.0973586964039046,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.0973586964039046,
+          "nominal_gap": 0.0,
+          "unique_states": 31
+        },
+        {
+          "method": "sa",
+          "cpu_s": 0.00807358800000002,
+          "energy": 1.0973586964039046,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.0973586964039046,
+          "nominal_gap": 0.0,
+          "unique_states": 39
+        },
+        {
+          "method": "tabu",
+          "cpu_s": 0.01002924999999999,
+          "energy": 1.0973586964039046,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.0973586964039046,
+          "nominal_gap": 0.0,
+          "unique_states": 37
+        },
+        {
+          "method": "random",
+          "cpu_s": 0.00024309600000005371,
+          "energy": 1.0973586964039046,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.0973586964039046,
+          "nominal_gap": 0.0,
+          "unique_states": 57
+        }
+      ]
+    },
+    {
+      "base": "r5-mapping-005",
+      "path": "round5/fixtures/mapping/r5-mapping-005.json",
+      "bits": 8,
+      "states": 256,
+      "nominal_fit_calls": 37,
+      "couplings": 28,
+      "matrix_bytes": 512,
+      "auxiliaries": 0,
+      "fit_cpu_s": 0.0013530269999999511,
+      "enumeration_and_kernel_cpu_s": 0.060420598999999964,
+      "rank_correlation": 0.9999999999999998,
+      "max_abs_proxy_error": 0.00015922003790080907,
+      "initial_nominal": 1.743228776404121,
+      "energy_min_decoded_nominal": 1.6020490736896074,
+      "enumerated_best_nominal": 1.6020490736896074,
+      "predicted_min_nonworse": true,
+      "kernels": [
+        {
+          "method": "dsb",
+          "cpu_s": 0.0012979439999999398,
+          "energy": 1.6020490736896074,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.6020490736896074,
+          "nominal_gap": 0.0,
+          "unique_states": 23
+        },
+        {
+          "method": "tesb",
+          "cpu_s": 0.0026904499999999,
+          "energy": 1.6020490736896074,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.6020490736896074,
+          "nominal_gap": 0.0,
+          "unique_states": 22
+        },
+        {
+          "method": "simcim",
+          "cpu_s": 0.0012571810000000516,
+          "energy": 1.6020490736896074,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.6020490736896074,
+          "nominal_gap": 0.0,
+          "unique_states": 47
+        },
+        {
+          "method": "sqa",
+          "cpu_s": 0.02089517800000007,
+          "energy": 1.6020503860839328,
+          "energy_gap": 1.3123943254367276e-06,
+          "best_decoded_nominal": 1.602050386155262,
+          "nominal_gap": 1.3124656546015245e-06,
+          "unique_states": 34
+        },
+        {
+          "method": "sa",
+          "cpu_s": 0.009179409000000027,
+          "energy": 1.6020490736896074,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.6020490736896074,
+          "nominal_gap": 0.0,
+          "unique_states": 33
+        },
+        {
+          "method": "tabu",
+          "cpu_s": 0.010641967999999946,
+          "energy": 1.6020490736896074,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.6020490736896074,
+          "nominal_gap": 0.0,
+          "unique_states": 41
+        },
+        {
+          "method": "random",
+          "cpu_s": 0.00044494299999997544,
+          "energy": 1.6020490736896074,
+          "energy_gap": 0.0,
+          "best_decoded_nominal": 1.6020490736896074,
+          "nominal_gap": 0.0,
+          "unique_states": 61
+        }
+      ]
+    }
+  ],
+  "interpretation": "QUBO is exact only at Hamming0/1/2; higher-order scheduling effects remain. Direct enumeration baseline included; Ising is not an exact full SOKA formulation."
+}

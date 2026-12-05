@@ -1,0 +1,4 @@
+{"role": "default", "label": "tight", "status": "OK", "FE": 1500, "wall_s": 4.136}
+{"role": "default", "label": "largest", "status": "OK", "FE": 7980, "wall_s": 68.067}
+{"role": "control", "label": "tight", "status": "OK", "FE": 1500, "wall_s": 4.103}
+{"role": "control", "label": "largest", "status": "OK", "FE": 8096, "wall_s": 68.08}

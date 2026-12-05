@@ -1,0 +1,10 @@
+method,control,workloads,improvement_pct,low_pct,high_pct,wins,ties,losses,interval_status
+A,F,2,-0.029193456558940234,-0.058395435696945164,0.0,0,1,1,descriptive/exploratory; no multiplicity-controlled superiority claim
+A,dsb,2,0.4999811934083498,-0.7274764072883855,1.7124810862854667,1,0,1,descriptive/exploratory; no multiplicity-controlled superiority claim
+F,A,2,0.029184936467196998,0.0,0.05836135532922837,1,1,0,descriptive/exploratory; no multiplicity-controlled superiority claim
+F,dsb,2,0.5290202106818964,-0.7274764072883855,1.7698430144429733,1,0,1,descriptive/exploratory; no multiplicity-controlled superiority claim
+dsb,A,2,-0.5024935667401476,-1.742317951670791,0.7222224096500307,1,0,1,descriptive/exploratory; no multiplicity-controlled superiority claim
+dsb,F,2,-0.5318337185401978,-1.8017308215268368,0.7222224096500307,1,0,1,descriptive/exploratory; no multiplicity-controlled superiority claim
+sqa_fixed,A,2,0.10046345823837566,-1.7104768819247385,1.8791602673890684,1,0,1,descriptive/exploratory; no multiplicity-controlled superiority claim
+sqa_fixed,F,2,0.07129933043545922,-1.7104768819247385,1.8218621755176967,1,0,1,descriptive/exploratory; no multiplicity-controlled superiority claim
+sqa_fixed,dsb,2,0.5999423532492831,-2.450396604981253,3.559461089514504,1,0,1,descriptive/exploratory; no multiplicity-controlled superiority claim

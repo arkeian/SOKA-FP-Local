@@ -1,0 +1,18 @@
+{
+  "created_epoch": 1796392195.714442,
+  "jobs": [
+    {
+      "label": "tight",
+      "path": "soka-kit/instances/P-G-T.json",
+      "source_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "seed": 109001
+    },
+    {
+      "label": "largest",
+      "path": "round4/fixtures/assessment/r4-assessment-005.json",
+      "source_sha256": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+      "seed": 109001
+    }
+  ],
+  "purpose": "Exact export functional/resource verification; no controller tuning or deployment selection."
+}

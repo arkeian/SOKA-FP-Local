@@ -1,0 +1,30 @@
+{
+  "epoch": 1796402420.8809907,
+  "cases": 12,
+  "seeds": [
+    520001,
+    520002
+  ],
+  "methods": [
+    "A",
+    "F",
+    "random",
+    "tesb",
+    "simcim",
+    "sqa"
+  ],
+  "jobs": 144,
+  "estimated_minutes": 97.74499999999999,
+  "by_method_seconds": {
+    "A": 885.844,
+    "F": 879.592,
+    "random": 1328.8,
+    "tesb": 902.2239999999999,
+    "simcim": 895.8879999999999,
+    "sqa": 972.352
+  },
+  "elapsed_minutes": 30.922884945074717,
+  "reserve_remaining_minutes": 171.33211505492528,
+  "parameter_search_cost": 0,
+  "rule": "Fixed configurations; no refinement because stage A mapping/correctness already feasible; retain independent fresh selection"
+}

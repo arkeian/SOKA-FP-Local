@@ -1,0 +1,89 @@
+{
+  "role": "probes",
+  "created_epoch": 1796402013.9615097,
+  "jobs": [
+    {
+      "method": "simcim",
+      "path": "round5/fixtures/probes/r5-probes-000.json",
+      "seed": 511001,
+      "solver_path": "round5/solvers/simcim.py",
+      "solver_sha256": "e49b342cc473b0d3e67d623dfa40b58abf38cbdd561d7cb2770f035d057e351b",
+      "data_sha256": "35bda44c8bd5ff4a967c3bb5139a7a30a8fb29160b6dbce462bbd6f7f27ba004"
+    },
+    {
+      "method": "sqa",
+      "path": "round5/fixtures/probes/r5-probes-000.json",
+      "seed": 511001,
+      "solver_path": "round5/solvers/sqa.py",
+      "solver_sha256": "3c89e9354f2169fb9001abc5697c92c7deae30daa2eb88e9311e943787f4a483",
+      "data_sha256": "35bda44c8bd5ff4a967c3bb5139a7a30a8fb29160b6dbce462bbd6f7f27ba004"
+    },
+    {
+      "method": "A",
+      "path": "round5/fixtures/probes/r5-probes-000.json",
+      "seed": 511001,
+      "solver_path": "round5/control/solver.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "35bda44c8bd5ff4a967c3bb5139a7a30a8fb29160b6dbce462bbd6f7f27ba004"
+    },
+    {
+      "method": "tesb",
+      "path": "round5/fixtures/probes/r5-probes-000.json",
+      "seed": 511001,
+      "solver_path": "round5/solvers/tesb.py",
+      "solver_sha256": "7873e5ab7b5f1c46b1cd220f70c634d124116fbe292cb0cee1381831b595126e",
+      "data_sha256": "35bda44c8bd5ff4a967c3bb5139a7a30a8fb29160b6dbce462bbd6f7f27ba004"
+    },
+    {
+      "method": "F",
+      "path": "round5/fixtures/probes/r5-probes-000.json",
+      "seed": 511001,
+      "solver_path": "round5/control/fallback_solver.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "35bda44c8bd5ff4a967c3bb5139a7a30a8fb29160b6dbce462bbd6f7f27ba004"
+    },
+    {
+      "method": "F",
+      "path": "round5/fixtures/probes/r5-probes-001.json",
+      "seed": 511001,
+      "solver_path": "round5/control/fallback_solver.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "572071abb3dd90482097a389e98fa3b8421b6aba9a18a39792c5f68bde00f929"
+    },
+    {
+      "method": "sqa",
+      "path": "round5/fixtures/probes/r5-probes-001.json",
+      "seed": 511001,
+      "solver_path": "round5/solvers/sqa.py",
+      "solver_sha256": "3c89e9354f2169fb9001abc5697c92c7deae30daa2eb88e9311e943787f4a483",
+      "data_sha256": "572071abb3dd90482097a389e98fa3b8421b6aba9a18a39792c5f68bde00f929"
+    },
+    {
+      "method": "simcim",
+      "path": "round5/fixtures/probes/r5-probes-001.json",
+      "seed": 511001,
+      "solver_path": "round5/solvers/simcim.py",
+      "solver_sha256": "e49b342cc473b0d3e67d623dfa40b58abf38cbdd561d7cb2770f035d057e351b",
+      "data_sha256": "572071abb3dd90482097a389e98fa3b8421b6aba9a18a39792c5f68bde00f929"
+    },
+    {
+      "method": "tesb",
+      "path": "round5/fixtures/probes/r5-probes-001.json",
+      "seed": 511001,
+      "solver_path": "round5/solvers/tesb.py",
+      "solver_sha256": "7873e5ab7b5f1c46b1cd220f70c634d124116fbe292cb0cee1381831b595126e",
+      "data_sha256": "572071abb3dd90482097a389e98fa3b8421b6aba9a18a39792c5f68bde00f929"
+    },
+    {
+      "method": "A",
+      "path": "round5/fixtures/probes/r5-probes-001.json",
+      "seed": 511001,
+      "solver_path": "round5/control/solver.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "572071abb3dd90482097a389e98fa3b8421b6aba9a18a39792c5f68bde00f929"
+    }
+  ],
+  "runner_sha256": "2f049a215f3a586b7cc7a1719a930be590be09237f5aea97e6867f4b2941cb40",
+  "harness_adapter_sha256": "d89b6223f1628e221e67abbcd8e3fb95e388322befecd6d385b0065e51bac44f",
+  "rule": "First environmentally valid attempt per job is retained, regardless of fitness/status. Invalid environmental attempts retained separately. Original limits."
+}

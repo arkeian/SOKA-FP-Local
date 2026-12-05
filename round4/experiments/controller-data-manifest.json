@@ -1,0 +1,1411 @@
+{
+  "created_epoch": 1796384278.5405803,
+  "master_seed": 2026120414,
+  "records": [
+    {
+      "path": "round4/fixtures/controller/r4-controller-000.json",
+      "oracle_path": "round4/fixtures/controller/r4-controller-000.oracle.json",
+      "sha256": "677c442bc100d4f047eddde1d9d4793c0a3a1f530347742661f8223930188754",
+      "oracle_sha256": "6dc7a69533977ca7e812b2f2f0a22eac5a64e57dcbbe5bcdbe1e46b811fd5b31",
+      "n": 300,
+      "m": 12,
+      "round": 4,
+      "split": "controller",
+      "base_id": "r4-controller-000",
+      "factors": {
+        "size": 300,
+        "vm_count": 12,
+        "vm_mix": "varied",
+        "ram": "loose",
+        "deadline_factor": 0.7,
+        "cost_factor": null,
+        "global_factor": 1.5,
+        "distribution": "lognormal",
+        "error": "over_short",
+        "speed_jitter": true,
+        "tier": "tight"
+      },
+      "streams": {
+        "jobs": [
+          1,
+          0,
+          0
+        ],
+        "vms": [
+          1,
+          0,
+          1
+        ],
+        "ram": [
+          1,
+          0,
+          2
+        ],
+        "deadline": [
+          1,
+          0,
+          3
+        ],
+        "error": [
+          1,
+          0,
+          4
+        ],
+        "actual_speed": [
+          1,
+          0,
+          5
+        ],
+        "causal_error": [
+          1,
+          0,
+          6
+        ]
+      },
+      "seed_entropy": 2026120414,
+      "not_hidden_generator": true,
+      "error_correlation": -0.6307568518866331,
+      "error_slope": -0.3537936652063449,
+      "median_est_actual": 2.1068629611324017,
+      "raw_record_indices": null,
+      "design_type": "joint estimates/bounds; actual-reference deadlines/caps",
+      "design_streams": {
+        "size": [
+          0,
+          0
+        ],
+        "vm_count": [
+          0,
+          1
+        ],
+        "vm_mix": [
+          0,
+          2
+        ],
+        "ram": [
+          0,
+          3
+        ],
+        "deadline_factor": [
+          0,
+          4
+        ],
+        "cost_factor": [
+          0,
+          5
+        ],
+        "global_factor": [
+          0,
+          6
+        ],
+        "distribution": [
+          0,
+          7
+        ],
+        "error": [
+          0,
+          8
+        ],
+        "speed_jitter": [
+          0,
+          9
+        ],
+        "tier": [
+          0,
+          10
+        ]
+      },
+      "error_column_stream": [
+        2
+      ]
+    },
+    {
+      "path": "round4/fixtures/controller/r4-controller-001.json",
+      "oracle_path": "round4/fixtures/controller/r4-controller-001.oracle.json",
+      "sha256": "7d35e031a5929859c9f044c75dd2954d8bbb3cf705896de1bbfa59b44adb8faf",
+      "oracle_sha256": "e9a347c0035b73314b94cadcdd95ec72904345bbb384f8f4233dd6fe00e56a3c",
+      "n": 600,
+      "m": 12,
+      "round": 4,
+      "split": "controller",
+      "base_id": "r4-controller-001",
+      "factors": {
+        "size": 600,
+        "vm_count": 12,
+        "vm_mix": "varied",
+        "ram": "loose",
+        "deadline_factor": 0.7,
+        "cost_factor": 1.6,
+        "global_factor": 1.5,
+        "distribution": "lognormal",
+        "error": "negative",
+        "speed_jitter": false,
+        "tier": "tight"
+      },
+      "streams": {
+        "jobs": [
+          1,
+          1,
+          0
+        ],
+        "vms": [
+          1,
+          1,
+          1
+        ],
+        "ram": [
+          1,
+          1,
+          2
+        ],
+        "deadline": [
+          1,
+          1,
+          3
+        ],
+        "error": [
+          1,
+          1,
+          4
+        ],
+        "actual_speed": [
+          1,
+          1,
+          5
+        ],
+        "causal_error": [
+          1,
+          1,
+          6
+        ]
+      },
+      "seed_entropy": 2026120414,
+      "not_hidden_generator": true,
+      "error_correlation": -0.5313216224223815,
+      "error_slope": -0.2573792203254995,
+      "median_est_actual": 1.5294930594991132,
+      "raw_record_indices": null,
+      "design_type": "joint estimates/bounds; actual-reference deadlines/caps",
+      "design_streams": {
+        "size": [
+          0,
+          0
+        ],
+        "vm_count": [
+          0,
+          1
+        ],
+        "vm_mix": [
+          0,
+          2
+        ],
+        "ram": [
+          0,
+          3
+        ],
+        "deadline_factor": [
+          0,
+          4
+        ],
+        "cost_factor": [
+          0,
+          5
+        ],
+        "global_factor": [
+          0,
+          6
+        ],
+        "distribution": [
+          0,
+          7
+        ],
+        "error": [
+          0,
+          8
+        ],
+        "speed_jitter": [
+          0,
+          9
+        ],
+        "tier": [
+          0,
+          10
+        ]
+      },
+      "error_column_stream": [
+        2
+      ]
+    },
+    {
+      "path": "round4/fixtures/controller/r4-controller-002.json",
+      "oracle_path": "round4/fixtures/controller/r4-controller-002.oracle.json",
+      "sha256": "4bad1d8f10d8241c65e3e334bd8004c24d3d5011e0342c4a7b0e3d395230c384",
+      "oracle_sha256": "892b56853abd6bd59eb3091d91b7a2f7228cd8bc9f4061fa10a31d1956f981ce",
+      "n": 1000,
+      "m": 64,
+      "round": 4,
+      "split": "controller",
+      "base_id": "r4-controller-002",
+      "factors": {
+        "size": 1000,
+        "vm_count": 64,
+        "vm_mix": "standard",
+        "ram": "restricted",
+        "deadline_factor": 1.6,
+        "cost_factor": null,
+        "global_factor": null,
+        "distribution": "mixed",
+        "error": "under",
+        "speed_jitter": true,
+        "tier": "tight"
+      },
+      "streams": {
+        "jobs": [
+          1,
+          2,
+          0
+        ],
+        "vms": [
+          1,
+          2,
+          1
+        ],
+        "ram": [
+          1,
+          2,
+          2
+        ],
+        "deadline": [
+          1,
+          2,
+          3
+        ],
+        "error": [
+          1,
+          2,
+          4
+        ],
+        "actual_speed": [
+          1,
+          2,
+          5
+        ],
+        "causal_error": [
+          1,
+          2,
+          6
+        ]
+      },
+      "seed_entropy": 2026120414,
+      "not_hidden_generator": true,
+      "error_correlation": 0.05732947340181578,
+      "error_slope": 0.015934254207341417,
+      "median_est_actual": 0.6955980556897338,
+      "raw_record_indices": null,
+      "design_type": "joint estimates/bounds; actual-reference deadlines/caps",
+      "design_streams": {
+        "size": [
+          0,
+          0
+        ],
+        "vm_count": [
+          0,
+          1
+        ],
+        "vm_mix": [
+          0,
+          2
+        ],
+        "ram": [
+          0,
+          3
+        ],
+        "deadline_factor": [
+          0,
+          4
+        ],
+        "cost_factor": [
+          0,
+          5
+        ],
+        "global_factor": [
+          0,
+          6
+        ],
+        "distribution": [
+          0,
+          7
+        ],
+        "error": [
+          0,
+          8
+        ],
+        "speed_jitter": [
+          0,
+          9
+        ],
+        "tier": [
+          0,
+          10
+        ]
+      },
+      "error_column_stream": [
+        2
+      ]
+    },
+    {
+      "path": "round4/fixtures/controller/r4-controller-003.json",
+      "oracle_path": "round4/fixtures/controller/r4-controller-003.oracle.json",
+      "sha256": "6db49736e8456b61829f968e7584868517d06294e4bdd253e4c70430d4101fa8",
+      "oracle_sha256": "64d6389800f1eb1c1215f91c63ac6082919ecc8a314f1b9bdcd3552d8a6ef019",
+      "n": 1000,
+      "m": 64,
+      "round": 4,
+      "split": "controller",
+      "base_id": "r4-controller-003",
+      "factors": {
+        "size": 1000,
+        "vm_count": 64,
+        "vm_mix": "standard",
+        "ram": "loose",
+        "deadline_factor": 1.6,
+        "cost_factor": null,
+        "global_factor": 1.5,
+        "distribution": "mixed",
+        "error": "negative",
+        "speed_jitter": false,
+        "tier": "normal"
+      },
+      "streams": {
+        "jobs": [
+          1,
+          3,
+          0
+        ],
+        "vms": [
+          1,
+          3,
+          1
+        ],
+        "ram": [
+          1,
+          3,
+          2
+        ],
+        "deadline": [
+          1,
+          3,
+          3
+        ],
+        "error": [
+          1,
+          3,
+          4
+        ],
+        "actual_speed": [
+          1,
+          3,
+          5
+        ],
+        "causal_error": [
+          1,
+          3,
+          6
+        ]
+      },
+      "seed_entropy": 2026120414,
+      "not_hidden_generator": true,
+      "error_correlation": -0.6752789948269683,
+      "error_slope": -0.24474197811585127,
+      "median_est_actual": 1.2159958198489753,
+      "raw_record_indices": null,
+      "design_type": "joint estimates/bounds; actual-reference deadlines/caps",
+      "design_streams": {
+        "size": [
+          0,
+          0
+        ],
+        "vm_count": [
+          0,
+          1
+        ],
+        "vm_mix": [
+          0,
+          2
+        ],
+        "ram": [
+          0,
+          3
+        ],
+        "deadline_factor": [
+          0,
+          4
+        ],
+        "cost_factor": [
+          0,
+          5
+        ],
+        "global_factor": [
+          0,
+          6
+        ],
+        "distribution": [
+          0,
+          7
+        ],
+        "error": [
+          0,
+          8
+        ],
+        "speed_jitter": [
+          0,
+          9
+        ],
+        "tier": [
+          0,
+          10
+        ]
+      },
+      "error_column_stream": [
+        2
+      ]
+    },
+    {
+      "path": "round4/fixtures/controller/r4-controller-004.json",
+      "oracle_path": "round4/fixtures/controller/r4-controller-004.oracle.json",
+      "sha256": "1a325ca2fc02e48f01a9a9b1895fb45abc0c8c2c97cb1c2bbac86533650ce749",
+      "oracle_sha256": "f454e926826c855d10cf9a1e3b8e9fc3d52f6feb137bd949a080186ad867c103",
+      "n": 300,
+      "m": 32,
+      "round": 4,
+      "split": "controller",
+      "base_id": "r4-controller-004",
+      "factors": {
+        "size": 300,
+        "vm_count": 32,
+        "vm_mix": "standard",
+        "ram": "restricted",
+        "deadline_factor": 1.6,
+        "cost_factor": 1.6,
+        "global_factor": null,
+        "distribution": "lognormal",
+        "error": "positive",
+        "speed_jitter": true,
+        "tier": "normal"
+      },
+      "streams": {
+        "jobs": [
+          1,
+          4,
+          0
+        ],
+        "vms": [
+          1,
+          4,
+          1
+        ],
+        "ram": [
+          1,
+          4,
+          2
+        ],
+        "deadline": [
+          1,
+          4,
+          3
+        ],
+        "error": [
+          1,
+          4,
+          4
+        ],
+        "actual_speed": [
+          1,
+          4,
+          5
+        ],
+        "causal_error": [
+          1,
+          4,
+          6
+        ]
+      },
+      "seed_entropy": 2026120414,
+      "not_hidden_generator": true,
+      "error_correlation": 0.5491691922046864,
+      "error_slope": 0.2907206722130024,
+      "median_est_actual": 1.5302136272889748,
+      "raw_record_indices": null,
+      "design_type": "joint estimates/bounds; actual-reference deadlines/caps",
+      "design_streams": {
+        "size": [
+          0,
+          0
+        ],
+        "vm_count": [
+          0,
+          1
+        ],
+        "vm_mix": [
+          0,
+          2
+        ],
+        "ram": [
+          0,
+          3
+        ],
+        "deadline_factor": [
+          0,
+          4
+        ],
+        "cost_factor": [
+          0,
+          5
+        ],
+        "global_factor": [
+          0,
+          6
+        ],
+        "distribution": [
+          0,
+          7
+        ],
+        "error": [
+          0,
+          8
+        ],
+        "speed_jitter": [
+          0,
+          9
+        ],
+        "tier": [
+          0,
+          10
+        ]
+      },
+      "error_column_stream": [
+        2
+      ]
+    },
+    {
+      "path": "round4/fixtures/controller/r4-controller-005.json",
+      "oracle_path": "round4/fixtures/controller/r4-controller-005.oracle.json",
+      "sha256": "39c23bec19717a3a0989d646380ddeb90a1ad94fa7bc77f13eb69a0ef763efc4",
+      "oracle_sha256": "6ee9c674ff175cfdc74d944415d3952c61f958d1dca68f57e88d4a66c8c2a3a5",
+      "n": 300,
+      "m": 32,
+      "round": 4,
+      "split": "controller",
+      "base_id": "r4-controller-005",
+      "factors": {
+        "size": 300,
+        "vm_count": 32,
+        "vm_mix": "varied",
+        "ram": "restricted",
+        "deadline_factor": 0.7,
+        "cost_factor": 1.6,
+        "global_factor": 1.5,
+        "distribution": "pareto",
+        "error": "negative",
+        "speed_jitter": false,
+        "tier": "tight"
+      },
+      "streams": {
+        "jobs": [
+          1,
+          5,
+          0
+        ],
+        "vms": [
+          1,
+          5,
+          1
+        ],
+        "ram": [
+          1,
+          5,
+          2
+        ],
+        "deadline": [
+          1,
+          5,
+          3
+        ],
+        "error": [
+          1,
+          5,
+          4
+        ],
+        "actual_speed": [
+          1,
+          5,
+          5
+        ],
+        "causal_error": [
+          1,
+          5,
+          6
+        ]
+      },
+      "seed_entropy": 2026120414,
+      "not_hidden_generator": true,
+      "error_correlation": -0.2785497308348515,
+      "error_slope": -0.22511426861702397,
+      "median_est_actual": 1.4250044113194673,
+      "raw_record_indices": null,
+      "design_type": "joint estimates/bounds; actual-reference deadlines/caps",
+      "design_streams": {
+        "size": [
+          0,
+          0
+        ],
+        "vm_count": [
+          0,
+          1
+        ],
+        "vm_mix": [
+          0,
+          2
+        ],
+        "ram": [
+          0,
+          3
+        ],
+        "deadline_factor": [
+          0,
+          4
+        ],
+        "cost_factor": [
+          0,
+          5
+        ],
+        "global_factor": [
+          0,
+          6
+        ],
+        "distribution": [
+          0,
+          7
+        ],
+        "error": [
+          0,
+          8
+        ],
+        "speed_jitter": [
+          0,
+          9
+        ],
+        "tier": [
+          0,
+          10
+        ]
+      },
+      "error_column_stream": [
+        2
+      ]
+    },
+    {
+      "path": "round4/fixtures/controller/r4-controller-006.json",
+      "oracle_path": "round4/fixtures/controller/r4-controller-006.oracle.json",
+      "sha256": "6d909373f5527f66e6df92d3e304084d84a4d6eac8ff3b6e9f4107c9ab40be3a",
+      "oracle_sha256": "6c4facf138b5a1dfa0c20b6b7cef4927713cc334d455b2a0c301ccbf585e4f1b",
+      "n": 600,
+      "m": 64,
+      "round": 4,
+      "split": "controller",
+      "base_id": "r4-controller-006",
+      "factors": {
+        "size": 600,
+        "vm_count": 64,
+        "vm_mix": "standard",
+        "ram": "restricted",
+        "deadline_factor": 0.7,
+        "cost_factor": 1.6,
+        "global_factor": null,
+        "distribution": "lognormal",
+        "error": "under",
+        "speed_jitter": true,
+        "tier": "normal"
+      },
+      "streams": {
+        "jobs": [
+          1,
+          6,
+          0
+        ],
+        "vms": [
+          1,
+          6,
+          1
+        ],
+        "ram": [
+          1,
+          6,
+          2
+        ],
+        "deadline": [
+          1,
+          6,
+          3
+        ],
+        "error": [
+          1,
+          6,
+          4
+        ],
+        "actual_speed": [
+          1,
+          6,
+          5
+        ],
+        "causal_error": [
+          1,
+          6,
+          6
+        ]
+      },
+      "seed_entropy": 2026120414,
+      "not_hidden_generator": true,
+      "error_correlation": -0.013511400032216445,
+      "error_slope": -0.006162179790505187,
+      "median_est_actual": 0.6630820581583681,
+      "raw_record_indices": null,
+      "design_type": "joint estimates/bounds; actual-reference deadlines/caps",
+      "design_streams": {
+        "size": [
+          0,
+          0
+        ],
+        "vm_count": [
+          0,
+          1
+        ],
+        "vm_mix": [
+          0,
+          2
+        ],
+        "ram": [
+          0,
+          3
+        ],
+        "deadline_factor": [
+          0,
+          4
+        ],
+        "cost_factor": [
+          0,
+          5
+        ],
+        "global_factor": [
+          0,
+          6
+        ],
+        "distribution": [
+          0,
+          7
+        ],
+        "error": [
+          0,
+          8
+        ],
+        "speed_jitter": [
+          0,
+          9
+        ],
+        "tier": [
+          0,
+          10
+        ]
+      },
+      "error_column_stream": [
+        2
+      ]
+    },
+    {
+      "path": "round4/fixtures/controller/r4-controller-007.json",
+      "oracle_path": "round4/fixtures/controller/r4-controller-007.oracle.json",
+      "sha256": "705b9f0fff9d3f1919ca27959f7808a566966bbb30c9339e7793a003b4ce0661",
+      "oracle_sha256": "8756c73682f5cce65a1296f3d329a6bb2f88df0facdcc23736849768a2a393ca",
+      "n": 1000,
+      "m": 64,
+      "round": 4,
+      "split": "controller",
+      "base_id": "r4-controller-007",
+      "factors": {
+        "size": 1000,
+        "vm_count": 64,
+        "vm_mix": "standard",
+        "ram": "loose",
+        "deadline_factor": 1.6,
+        "cost_factor": null,
+        "global_factor": null,
+        "distribution": "mixed",
+        "error": "over_short",
+        "speed_jitter": false,
+        "tier": "normal"
+      },
+      "streams": {
+        "jobs": [
+          1,
+          7,
+          0
+        ],
+        "vms": [
+          1,
+          7,
+          1
+        ],
+        "ram": [
+          1,
+          7,
+          2
+        ],
+        "deadline": [
+          1,
+          7,
+          3
+        ],
+        "error": [
+          1,
+          7,
+          4
+        ],
+        "actual_speed": [
+          1,
+          7,
+          5
+        ],
+        "causal_error": [
+          1,
+          7,
+          6
+        ]
+      },
+      "seed_entropy": 2026120414,
+      "not_hidden_generator": true,
+      "error_correlation": -0.8182417501570093,
+      "error_slope": -0.3573696632992642,
+      "median_est_actual": 1.5154661672076246,
+      "raw_record_indices": null,
+      "design_type": "joint estimates/bounds; actual-reference deadlines/caps",
+      "design_streams": {
+        "size": [
+          0,
+          0
+        ],
+        "vm_count": [
+          0,
+          1
+        ],
+        "vm_mix": [
+          0,
+          2
+        ],
+        "ram": [
+          0,
+          3
+        ],
+        "deadline_factor": [
+          0,
+          4
+        ],
+        "cost_factor": [
+          0,
+          5
+        ],
+        "global_factor": [
+          0,
+          6
+        ],
+        "distribution": [
+          0,
+          7
+        ],
+        "error": [
+          0,
+          8
+        ],
+        "speed_jitter": [
+          0,
+          9
+        ],
+        "tier": [
+          0,
+          10
+        ]
+      },
+      "error_column_stream": [
+        2
+      ]
+    },
+    {
+      "path": "round4/fixtures/controller/r4-controller-008.json",
+      "oracle_path": "round4/fixtures/controller/r4-controller-008.oracle.json",
+      "sha256": "671384d1aad49e140571f4090bf5b3d4511677f13b752d6e93c7e4f057f82fcf",
+      "oracle_sha256": "ffaa00d5466b8d9078d65ec762c9173588915e3d7870dda6ff4cea183735d0ae",
+      "n": 300,
+      "m": 12,
+      "round": 4,
+      "split": "controller",
+      "base_id": "r4-controller-008",
+      "factors": {
+        "size": 300,
+        "vm_count": 12,
+        "vm_mix": "varied",
+        "ram": "restricted",
+        "deadline_factor": 1.6,
+        "cost_factor": null,
+        "global_factor": 1.5,
+        "distribution": "pareto",
+        "error": "under",
+        "speed_jitter": true,
+        "tier": "normal"
+      },
+      "streams": {
+        "jobs": [
+          1,
+          8,
+          0
+        ],
+        "vms": [
+          1,
+          8,
+          1
+        ],
+        "ram": [
+          1,
+          8,
+          2
+        ],
+        "deadline": [
+          1,
+          8,
+          3
+        ],
+        "error": [
+          1,
+          8,
+          4
+        ],
+        "actual_speed": [
+          1,
+          8,
+          5
+        ],
+        "causal_error": [
+          1,
+          8,
+          6
+        ]
+      },
+      "seed_entropy": 2026120414,
+      "not_hidden_generator": true,
+      "error_correlation": 0.0064980290768252,
+      "error_slope": 0.004885903350092827,
+      "median_est_actual": 0.7231412782851276,
+      "raw_record_indices": null,
+      "design_type": "joint estimates/bounds; actual-reference deadlines/caps",
+      "design_streams": {
+        "size": [
+          0,
+          0
+        ],
+        "vm_count": [
+          0,
+          1
+        ],
+        "vm_mix": [
+          0,
+          2
+        ],
+        "ram": [
+          0,
+          3
+        ],
+        "deadline_factor": [
+          0,
+          4
+        ],
+        "cost_factor": [
+          0,
+          5
+        ],
+        "global_factor": [
+          0,
+          6
+        ],
+        "distribution": [
+          0,
+          7
+        ],
+        "error": [
+          0,
+          8
+        ],
+        "speed_jitter": [
+          0,
+          9
+        ],
+        "tier": [
+          0,
+          10
+        ]
+      },
+      "error_column_stream": [
+        2
+      ]
+    },
+    {
+      "path": "round4/fixtures/controller/r4-controller-009.json",
+      "oracle_path": "round4/fixtures/controller/r4-controller-009.oracle.json",
+      "sha256": "380f339f046835c17e28320b1a05131eb1fdccc542a6b8340025c85dda7a3e46",
+      "oracle_sha256": "1a97a7d8de8c3e8208b4f46be5a9fd5b193c8205875151266f6572255c4de875",
+      "n": 600,
+      "m": 32,
+      "round": 4,
+      "split": "controller",
+      "base_id": "r4-controller-009",
+      "factors": {
+        "size": 600,
+        "vm_count": 32,
+        "vm_mix": "standard",
+        "ram": "loose",
+        "deadline_factor": 1.6,
+        "cost_factor": 1.6,
+        "global_factor": null,
+        "distribution": "pareto",
+        "error": "positive",
+        "speed_jitter": false,
+        "tier": "tight"
+      },
+      "streams": {
+        "jobs": [
+          1,
+          9,
+          0
+        ],
+        "vms": [
+          1,
+          9,
+          1
+        ],
+        "ram": [
+          1,
+          9,
+          2
+        ],
+        "deadline": [
+          1,
+          9,
+          3
+        ],
+        "error": [
+          1,
+          9,
+          4
+        ],
+        "actual_speed": [
+          1,
+          9,
+          5
+        ],
+        "causal_error": [
+          1,
+          9,
+          6
+        ]
+      },
+      "seed_entropy": 2026120414,
+      "not_hidden_generator": true,
+      "error_correlation": 0.3817790467336077,
+      "error_slope": 0.32911075913542964,
+      "median_est_actual": 1.5862135179637484,
+      "raw_record_indices": null,
+      "design_type": "joint estimates/bounds; actual-reference deadlines/caps",
+      "design_streams": {
+        "size": [
+          0,
+          0
+        ],
+        "vm_count": [
+          0,
+          1
+        ],
+        "vm_mix": [
+          0,
+          2
+        ],
+        "ram": [
+          0,
+          3
+        ],
+        "deadline_factor": [
+          0,
+          4
+        ],
+        "cost_factor": [
+          0,
+          5
+        ],
+        "global_factor": [
+          0,
+          6
+        ],
+        "distribution": [
+          0,
+          7
+        ],
+        "error": [
+          0,
+          8
+        ],
+        "speed_jitter": [
+          0,
+          9
+        ],
+        "tier": [
+          0,
+          10
+        ]
+      },
+      "error_column_stream": [
+        2
+      ]
+    },
+    {
+      "path": "round4/fixtures/controller/r4-controller-010.json",
+      "oracle_path": "round4/fixtures/controller/r4-controller-010.oracle.json",
+      "sha256": "6e8d39f7824ac31f6067246ca2db86d3e496eb7efcd5f9714259dd8fc41f2471",
+      "oracle_sha256": "680c88417a1072e7fa3349a4ee35bcf56a0f9a0195b2dfb22e6250084962aaab",
+      "n": 1000,
+      "m": 12,
+      "round": 4,
+      "split": "controller",
+      "base_id": "r4-controller-010",
+      "factors": {
+        "size": 1000,
+        "vm_count": 12,
+        "vm_mix": "varied",
+        "ram": "restricted",
+        "deadline_factor": 0.7,
+        "cost_factor": null,
+        "global_factor": null,
+        "distribution": "pareto",
+        "error": "positive",
+        "speed_jitter": true,
+        "tier": "tight"
+      },
+      "streams": {
+        "jobs": [
+          1,
+          10,
+          0
+        ],
+        "vms": [
+          1,
+          10,
+          1
+        ],
+        "ram": [
+          1,
+          10,
+          2
+        ],
+        "deadline": [
+          1,
+          10,
+          3
+        ],
+        "error": [
+          1,
+          10,
+          4
+        ],
+        "actual_speed": [
+          1,
+          10,
+          5
+        ],
+        "causal_error": [
+          1,
+          10,
+          6
+        ]
+      },
+      "seed_entropy": 2026120414,
+      "not_hidden_generator": true,
+      "error_correlation": 0.40348491836814687,
+      "error_slope": 0.32007244971725074,
+      "median_est_actual": 1.61902803807914,
+      "raw_record_indices": null,
+      "design_type": "joint estimates/bounds; actual-reference deadlines/caps",
+      "design_streams": {
+        "size": [
+          0,
+          0
+        ],
+        "vm_count": [
+          0,
+          1
+        ],
+        "vm_mix": [
+          0,
+          2
+        ],
+        "ram": [
+          0,
+          3
+        ],
+        "deadline_factor": [
+          0,
+          4
+        ],
+        "cost_factor": [
+          0,
+          5
+        ],
+        "global_factor": [
+          0,
+          6
+        ],
+        "distribution": [
+          0,
+          7
+        ],
+        "error": [
+          0,
+          8
+        ],
+        "speed_jitter": [
+          0,
+          9
+        ],
+        "tier": [
+          0,
+          10
+        ]
+      },
+      "error_column_stream": [
+        2
+      ]
+    },
+    {
+      "path": "round4/fixtures/controller/r4-controller-011.json",
+      "oracle_path": "round4/fixtures/controller/r4-controller-011.oracle.json",
+      "sha256": "9dc776f214b190027f89e7f72aa43eee21e7a8e725942b5a79f0017688f1f8db",
+      "oracle_sha256": "75677a8df1a91fbd1add5991af222c10005727331cbb7a4e9eb4224b17c1bc67",
+      "n": 600,
+      "m": 64,
+      "round": 4,
+      "split": "controller",
+      "base_id": "r4-controller-011",
+      "factors": {
+        "size": 600,
+        "vm_count": 64,
+        "vm_mix": "varied",
+        "ram": "loose",
+        "deadline_factor": 0.7,
+        "cost_factor": 1.6,
+        "global_factor": 1.5,
+        "distribution": "mixed",
+        "error": "over_short",
+        "speed_jitter": false,
+        "tier": "normal"
+      },
+      "streams": {
+        "jobs": [
+          1,
+          11,
+          0
+        ],
+        "vms": [
+          1,
+          11,
+          1
+        ],
+        "ram": [
+          1,
+          11,
+          2
+        ],
+        "deadline": [
+          1,
+          11,
+          3
+        ],
+        "error": [
+          1,
+          11,
+          4
+        ],
+        "actual_speed": [
+          1,
+          11,
+          5
+        ],
+        "causal_error": [
+          1,
+          11,
+          6
+        ]
+      },
+      "seed_entropy": 2026120414,
+      "not_hidden_generator": true,
+      "error_correlation": -0.7749184420314728,
+      "error_slope": -0.3475656942629051,
+      "median_est_actual": 1.4808307730887913,
+      "raw_record_indices": null,
+      "design_type": "joint estimates/bounds; actual-reference deadlines/caps",
+      "design_streams": {
+        "size": [
+          0,
+          0
+        ],
+        "vm_count": [
+          0,
+          1
+        ],
+        "vm_mix": [
+          0,
+          2
+        ],
+        "ram": [
+          0,
+          3
+        ],
+        "deadline_factor": [
+          0,
+          4
+        ],
+        "cost_factor": [
+          0,
+          5
+        ],
+        "global_factor": [
+          0,
+          6
+        ],
+        "distribution": [
+          0,
+          7
+        ],
+        "error": [
+          0,
+          8
+        ],
+        "speed_jitter": [
+          0,
+          9
+        ],
+        "tier": [
+          0,
+          10
+        ]
+      },
+      "error_column_stream": [
+        2
+      ]
+    }
+  ],
+  "generator_parent_sha256": "ab96d47a861b0b9c74be7b86179af6f96d3742ac6f42e3a8163e82d4f4afab7c"
+}

@@ -1,0 +1,3 @@
+method,control,workloads,improvement_pct,low_pct,high_pct,wins,ties,losses,interval_status
+r4_a,r4_f,6,-0.0023487148828049698,-0.007046310143565826,0.0,0,5,1,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_f,r4_a,6,0.002348659719486612,0.0,0.007045813673678403,1,5,0,descriptive/exploratory; no multiplicity-controlled superiority claim

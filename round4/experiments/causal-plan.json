@@ -1,0 +1,105 @@
+{
+  "role": "causal",
+  "created_epoch": 1796383967.0211346,
+  "jobs": [
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/causal/r4-assessment-000-causal--0.35.json",
+      "seed": 108001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "f4d0e9f1152dd279783b5e592ad88a31c768f9a8e16322f3aff41344304766a8"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/causal/r4-assessment-000-causal--0.35.json",
+      "seed": 108001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "f4d0e9f1152dd279783b5e592ad88a31c768f9a8e16322f3aff41344304766a8"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/causal/r4-assessment-000-causal-+0.00.json",
+      "seed": 108001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "ef5b524653ab8d5c40e2ddb5fa5b5aeb1bf4d76fe6260ab825dd881667a1707f"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/causal/r4-assessment-000-causal-+0.00.json",
+      "seed": 108001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "ef5b524653ab8d5c40e2ddb5fa5b5aeb1bf4d76fe6260ab825dd881667a1707f"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/causal/r4-assessment-000-causal-+0.35.json",
+      "seed": 108001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "403c04e271f848ed64aac0b85e8f15610672f981e71538fe0bf7470150b17d43"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/causal/r4-assessment-000-causal-+0.35.json",
+      "seed": 108001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "403c04e271f848ed64aac0b85e8f15610672f981e71538fe0bf7470150b17d43"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/causal/r4-assessment-005-causal--0.35.json",
+      "seed": 108001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "eb6c021452f7970d4fc17f41954e9a79b1be5821495c80ebb5129936f9ca71ff"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/causal/r4-assessment-005-causal--0.35.json",
+      "seed": 108001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "eb6c021452f7970d4fc17f41954e9a79b1be5821495c80ebb5129936f9ca71ff"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/causal/r4-assessment-005-causal-+0.00.json",
+      "seed": 108001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "9be9d4754d1d817bf60c38f66cfb646ec59ed1757f3c80c1f973bc76725aaefa"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/causal/r4-assessment-005-causal-+0.00.json",
+      "seed": 108001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "9be9d4754d1d817bf60c38f66cfb646ec59ed1757f3c80c1f973bc76725aaefa"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/causal/r4-assessment-005-causal-+0.35.json",
+      "seed": 108001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "3cfd1298cb29c4190b9a99282e34c0bfbe481a956ae73b4db65e7ebee9e1341c"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/causal/r4-assessment-005-causal-+0.35.json",
+      "seed": 108001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "3cfd1298cb29c4190b9a99282e34c0bfbe481a956ae73b4db65e7ebee9e1341c"
+    }
+  ],
+  "runner_sha256": "a96676ecaf5c39d14b9b25e7436890488273e7eab2b4860720c67c83bc539e42",
+  "harness_adapter_sha256": "3b610f9c8f829c796592da03ce12bd29ffb720661bed0eaa8f49f138a4394717",
+  "rule": "First environmentally valid attempt per job is retained, regardless of fitness/status. Invalid environmental attempts retained separately. Original limits."
+}

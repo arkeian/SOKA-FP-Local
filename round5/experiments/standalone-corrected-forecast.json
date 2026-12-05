@@ -1,0 +1,10 @@
+{
+  "epoch": 1796404014.0714672,
+  "elapsed_minutes": 57.476060859362285,
+  "completed": 34,
+  "remaining_jobs": 116,
+  "estimated_remaining_minutes": 48.44028333333337,
+  "remaining_after_minutes": 194.08365580730435,
+  "reserve_minutes": 30,
+  "parameter_changes": false
+}

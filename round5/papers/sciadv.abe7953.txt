@@ -1,0 +1,764 @@
+SCIENCE ADVANCES | RESEARCH ARTICLE
+
+PHYSICS                                                                                                                                     Copyright © 2021
+                                                                                                                                            The Authors, some
+High-performance combinatorial optimization based                                                                                           rights reserved;
+                                                                                                                                            exclusive licensee
+on classical mechanics                                                                                                                      American Association
+                                                                                                                                            for the Advancement
+                                                                                                                                            of Science. No claim to
+Hayato Goto1*, Kotaro Endo2, Masaru Suzuki3, Yoshisato Sakai1, Taro Kanao1, Yohei Hamakawa1,                                                original U.S. Government
+Ryo Hidaka1, Masaya Yamasaki1, Kosuke Tatsumura1                                                                                            Works. Distributed
+                                                                                                                                            under a Creative
+Quickly obtaining optimal solutions of combinatorial optimization problems has tremendous value but is extremely                            Commons Attribution
+difficult. Thus, various kinds of machines specially designed for combinatorial optimization have recently been                             License 4.0 (CC BY).
+proposed and developed. Toward the realization of higher-performance machines, here, we propose an algorithm
+based on classical mechanics, which is obtained by modifying a previously proposed algorithm called simulated
+bifurcation. Our proposed algorithm allows us to achieve not only high speed by parallel computing but also high
+solution accuracy for problems with up to one million binary variables. Benchmarking shows that our machine
+based on the algorithm achieves high performance compared to recently developed machines, including a quantum
+annealer using a superconducting circuit, a coherent Ising machine using a laser, and digital processors based on
+various algorithms. Thus, high-performance combinatorial optimization is realized by massively parallel imple-
+mentations of the proposed algorithm based on classical mechanics.
+
+
+
+INTRODUCTION                                                                           dynamical approaches such as the Hopfield-Tank model (42), sim-
+Combinatorial optimization problems appear in various social and                       ulated CIM (SimCIM) (35, 39), and their variants, but based on adi-
+industrial situations, so quickly solving such problems makes the so-                  abatic evolutions of energy conservative systems like purely adiabatic
+ciety and industry more efficient. However, these problems are noto-                   QA and QbM. [Such interesting contrast between QbM and CIM
+riously hard due to combinatorial explosion, an exponential increase                   has been summarized in a review paper on this topic (33).]
+in the number of candidate solutions depending on the problem size                         Unlike SA in general cases, SB allows simultaneous updating of
+(1). Thus, novel computational approaches to combinatorial opti-                       variables and therefore can easily accelerate combinatorial optimiza-
+mization have been expected. A well-known example is a quantum                         tion through massively parallel processing using modern many-core
+annealer (QA), which is based on quantum annealing (2–4) and its                       processors such as field-programmable gate arrays (FPGAs) (30, 43, 44)
+superconducting circuit implementation (5, 6). The QA is an Ising                      and graphic processing units (GPUs) (30). An SB-based machine
+machine designed to find ground states of Ising spin models (7).                       (SBM) implemented with a single FPGA, where about 8000 opera-
+Such Ising machines are believed to be broadly useful, because the                     tions are performed in parallel, was able to find good approximate
+Ising problem belongs to the nondeterministic polynomial time                          solutions of a 2000-spin Ising problem in 0.5 ms, about 10 times
+(NP)–complete class (7), and consequently, many combinatorial op-                      faster than a CIM (30). This result suggests that parallelizability is a
+timization problems can be reduced to the Ising problem (8). Vari-                     key property of optimization algorithms for their acceleration by fully
+ous Ising machines other than QA have been developed, including                        exploiting modern high-performance computing systems. In this di-
+coherent Ising machines (CIMs) implemented with pulse lasers                           rection of research, other parallelizable algorithms have also recent-
+(9–14) and other kinds of optical Ising machine (15–18), as well as                    ly been proposed by mapping a given problem to a bipartite one and
+digital processors based on simulated annealing (SA) (19–23),                          applying parallel SA updating to each group of spins (26–28). These
+which is a standard heuristic algorithm for combinatorial optimiza-                    new algorithms essentially rely on the same mechanism, although
+tion (1, 24, 25), or other recently proposed algorithms (26–29).                       they are given different names: momentum annealing (MA) (26),
+    A heuristic algorithm called simulated bifurcation (SB) has recently               stochastic cellular automata annealing (SCA) (27), and restricted
+been proposed for accelerating combinatorial optimization (30). SB                     Boltzmann machine (RBM)’s parallel stochastic sampling (28).
+is a purely quantum-inspired algorithm, that is, it was derived from                       The previous results on SB demonstrate that SB is useful for quickly
+a classical-mechanical model corresponding to a quantum computer                       finding good approximate solutions. However, it remains unclear
+called a quantum bifurcation machine (QbM) (30–33), which is                           whether SB can find optimal solutions of large-scale problems. For
+based on quantum adiabatic optimization using nonlinear oscillators                    enhancing the power of SB in terms of solution accuracy, in this work,
+exhibiting quantum-mechanical bifurcation phenomena. Conse-                            we introduce two SB variants, named ballistic SB (bSB) and discrete
+quently, SB is based on numerical simulation of adiabatic evolutions                   SB (dSB), in addition to the original adiabatic SB (aSB). We solve
+in classical nonlinear Hamiltonian systems exhibiting bifurcations                     various problems to compare the performance of bSB and dSB with
+(34). Different dynamical approaches have also recently been pro-                      that of aSB and other recently developed machines, including a QA,
+posed (35–41). SB is not based on the gradient method, unlike other                    a CIM, and digital processors based on various algorithms. This
+                                                                                       benchmarking shows that bSB and dSB provide faster and more ac-
+1
+ Corporate Research and Development Center, Toshiba Corporation, 1 Komukai Toshiba-­   curate optimizations than does aSB and that our new SBMs achieve
+cho, Saiwai-ku, Kawasaki 212-8582, Japan. 2Software Systems Research and Devel-        high performance compared to the other machines. dSB can find op-
+opment Center, Toshiba Digital Solutions Corporation, 72-34 Horikawa-cho, Saiwai-ku,   timal or near-optimal solutions of problems with up to one million
+Kawasaki 212-8585, Japan. 3ICT Solutions Division, Toshiba Digital Solutions Corpo-
+ration, 72-34 Horikawa-cho, Saiwai-ku, Kawasaki 212-8585, Japan.                       spins, which aSB and bSB cannot achieve. Thus, high-performance
+*Corresponding author. Email: hayato1.goto@toshiba.co.jp                               machines for combinatorial optimization are realized by massively
+
+Goto et al., Sci. Adv. 2021; 7 : eabe7953   3 February 2021                                                                                                  1 of 9
+SCIENCE ADVANCES | RESEARCH ARTICLE
+
+parallel implementations of the proposed algorithms based on clas-                                                                            occur, that is, multiple local minima of the potential appear. Then,
+sical mechanics.                                                                                                                              the particles adiabatically follow one of the minima. Consequently,
+                                                                                                                                              each xi bifurcates to a positive or negative value (Fig. 1A and bottom
+                                                                                                                                              of Fig. 1B). Since two local minima corresponding to the two solu-
+RESULTS                                                                                                                                       tions have lower energies and appear earlier than the other two local
+bSB and dSB algorithms                                                                                                                        minima, the particles successfully find one of the solutions. Last, the
+The Ising problem is to find a spin configuration minimizing the                                                                              sign of xi, sgn(xi), gives the ith spin, si, for the solution of the Ising
+Ising energy, defined as                                                                                                                      problem. It has been empirically found that aSB works well for much
+                                                                    N      N                          N                                       larger-scale and more complex problems (30).
+                     1 ​ ​  ​  ​  ​​  ​  ​  ​ ​J​  ​​ ​s​  ​​ ​s​  ​​  − ​  ​  ​ ​ ​h​  ​​ ​s​  ​​​	
+	​​E​ Ising​​  = − ​ ─
+                     2 i=1 j=1 i,j i j i=1 i i                                                                                       (1)       This aSB relies on the fact that the second term in VaSB is approx-
+                                                                                                                                              imately proportional to the Ising energy at the final time (30). In
+where si denotes the ith spin taking 1 or −1, N is the number of spins,                                                                       this approximation, analog errors arise from the use of continuous
+Ji,j is the coupling coefficient between the ith and jth spins (Ji,j = Jj,i                                                                   variables (positions) instead of discrete variables (spins). These analog
+and Ji,i = 0), and hi is the local field on the ith spin. Since introducing                                                                   errors in aSB may degrade solution accuracy and result in approxi-
+an ancillary spin reduces the Ising problem to the one without local                                                                          mate solutions. Such analog errors in different dynamical approaches
+fields (see section S1), here, we focus on the Ising problem with no                                                                          have also been discussed (38, 40).
+local fields (hi = 0).                                                                                                                            To suppress analog errors, we introduce perfectly inelastic walls
+      To solve the Ising problem, QbM uses quantum-mechanical non-                                                                            at xi = ± 1. That is, at each time, we replace xi with its sign, sgn(xi) = ± 1,
+linear oscillators called Kerr-nonlinear parametric oscillators (KPOs),                                                                       and set yi = 0 if ∣xi∣ > 1. These walls force positions to be exactly
+each of which can generate a Schrödinger cat state, i.e., a quantum                                                                           equal to 1 or −1 when a(t) becomes sufficiently large. Moreover, we
+superposition of two oscillating states, via a quantum-mechanical                                                                             drop the fourth-order terms in VaSB, because the inelastic walls can
+bifurcation (31). Such a KPO has recently been realized experimentally                                                                        play a role similar to the nonlinear potential walls. We thus obtain
+using superconducting circuits (45, 46). However, the realization of                                                                          the following equations
+a large-scale QbM will require a long time. On the other hand, it was
+found that a classical-mechanical model corresponding to QbM,                                                                                                     ∂ ​H​ bSB​​
+                                                                                                                                              	​​​ẋ ​​  i​​  = ​ ─            ​ = ​a​ 0​​ ​y​  i​​​	                                                                                   (6)
+referred to as a classical bifurcation machine (CbM), also works as                                                                                                 ∂ ​y​  i​​
+                                                                                                                                                                                                                                  N
+an Ising machine (31, 33). In this case, we can efficiently simulate                                                                                                ∂ ​H​ bSB​​
+such a classical machine using present digital computers, instead of                                                                          	​​​ẏ ​​  i​​  = − ​ ─
+                                                                                                                                                                      ∂ ​x​  i​​                                                                      
+                                                                                                                                                                                 ​ = − [​a​ 0​​  − a(t ) ] ​x​  i​​  + ​c​ 0​​ ​  ​  ​ ​ ​J​ i,j​​ ​x​  j​​​	
+                                                                                                                                                                                                                                 j=1
+                                                                                                                                                                                                                                                                                        (7)
+building real machines. [This is not the case for QbM, because QbM
+                                                                                                                                                               ​a​  ​​ N
+can also be used as a universal quantum computer (47, 48), which is
+classically unsimulatable.] This simulation approach paves the way
+                                                                                                                                              	​​H​ bSB​​  = ​ ─0 ​ ​  ​  ​ ​ ​y2i​​  ​ + ​V​ bSB​​​	
+                                                                                                                                                                2 i=1                                                                                                                  (8)
+
+for large-scale Ising machines with all-to-all connectivity.                                                                                                   ​a​  ​​  − a(t) N 2 ​c​  0​​ N N                                                           when ∣​x​  i​​∣ ≤ 1 for all ​x​  i​​
+      By modifying the equations of motion for CbM such that com-
+                                                                                                                                              	​​V​ bSB​​  = ​  0
+                                                                                                                                                               ─
+                                                                                                                                                                         2                                   
+                                                                                                                                                                            ​ ​  ​  ​ ​ ​xi​​  ​  − ​ ─ ​ ​  ​  ​ ​​  ​  ​ ​ ​J​ i,j​​ ​x​  i​​ ​x​  j​​ ​  
+                                                                                                                                                                                i=1                   2     i=1 j=1                                      otherwise       ​V​ bSB​​  = ∞
+                                                                                                                                                                                                                                                                                         ​​	​
+putational costs are reduced and the symplectic Euler method (49)                                                                                                                                                                                                                       (9)
+is applicable, we obtain the following Hamiltonian equations of motion
+for aSB (30)                                                                                                                                  This artificial dynamical system is the basis of the bSB. In bSB, we
+                                                                                                                                              solve Eqs. 6 and 7 by the symplectic Euler method, where time is
+                    ∂ ​H​ aSB​​
+	​​​ẋ ​​  i​​  = ​ ─            ​ = ​a​ 0​​ ​y​  i​​​	                                                                                 (2)   discretized with a time step t, together with the updating for the in-
+                      ∂ ​y​  i​​                                                                                                              elastic walls (see Methods for a detailed algorithm). (If we solve these
+                                    ​ = − ​[​​ ​x2i​​  ​ + ​a​  0​​  − a(t ) ​]​​ ​x​  i​​  + ​c​ 0​​ ​  ​  ​ ​ ​J​ i,j​​ ​x​  j​​​​	
+                                                                                                         N
+                       ∂ ​H​ aSB​​                                                                                                            equations by the standard Euler method, instead of the symplectic
+	​​​​ẏ ​​  i​​  = − ​ ─
+                         ∂ ​x​  i​​                                                                     j=1
+                                                                                                                                       (3)
+                                                                                                                                              Euler method, then solution accuracy becomes lower. See section S2.)
+                 ​a​  ​​ N                                                                                                                       Similar modification to the above walls has been proposed for
+	​​H​ aSB​​  = ​ ─0 ​ ​  ​  ​ ​ ​y2i​​  ​ + ​V​ aSB​​​	
+                  2 i=1                                                                                                                (4)   SimCIM (39), but this algorithm is based on the gradient method, like
+                                                                                                                                              the Hopfield-Tank model (42), and also uses stochastic processes. In
+
+                  i=1( 4                                          ) 2 i=1 j=1
+                   N ​x4​​  ​
+                                         ​a​  0​​  − a(t) 2                ​c​  ​​ N N
+                                         
+	​​​V​ aSB​​  = ​  ​  ​ ​​ ​​​ ─i ​  + ​ ─
+                                                    2                                                   
+                                                       ​ ​x​i​  ​​ ​​  − ​ ─0 ​ ​  ​  ​ ​​  ​  ​ ​ ​J​ i,j​​ ​x​  i​​ ​x​  j​​​​	       (5)   contrast, bSB is based on a classical-mechanical system conserving
+                                                                                                                                              energy except for the inelastic walls and adiabatic changes of energy
+                                                                                                                                              and also uses deterministic processes except for initial value setting.
+where xi and yi are, respectively, the position and momentum of a                                                                             As a result, the performance of bSB is quite different from that of
+particle corresponding to the ith spin, dots denote time derivatives,                                                                         SimCIM (see section S3 for the comparison between bSB and SimCIM).
+a(t) is a control parameter increased from zero, a0 and c0 are posi-                                                                             In bSB, it is sufficient to increase a(t) to a0. Then, the final po-
+tive constants, and VaSB is the potential energy in aSB.                                                                                      tential has only the second term related to the Ising energy. Con-
+    To qualitatively explain the operation principle of aSB, we show                                                                          sequently, the following condition is satisfied for all i at the final time
+an example of the dynamics in aSB in Fig. 1 (A and B), where the                                                                              (see section S4)
+ferromagnetic two-spin Ising problem (J1,2 = J2,1 = 1) with solutions                                                                                                                                                  N
+s1 = s2 = ± 1 is solved as the simplest problem. All positions and mo-                                                                        	​
+                                                                                                                                                ​E​ i​​  = 2 ​s​  i​​ ​  ​  ​ ​ ​J​ i,j​​ ​s​  j​​  ≥ 0​	           
+                                                                                                                                                                                                                     j=1
+                                                                                                                                                                                                                                                                                      (10)
+menta are randomly set around zero at the initial time. The initial
+potential has a single local minimum at the origin (top and middle                                                                            where si = sgn (xi) is the sign of xi and Ei represents the change in
+of Fig. 1B), so the particles circulate around the origin (Fig. 1A and                                                                        the Ising energy for a flip of si. Note that Eq. 10 is a sufficient condi-
+middle of Fig. 1B). When a(t) becomes sufficiently large, bifurcations                                                                        tion to show that the spin configuration is a local minimum of the
+
+Goto et al., Sci. Adv. 2021; 7 : eabe7953                                   3 February 2021                                                                                                                                                                                         2 of 9
+SCIENCE ADVANCES | RESEARCH ARTICLE
+
+                             A                                                                 C                                                                   E
+                                        1.5                                                               1.5                                                                 1.5
+                                          1
+                                                                                                                                                                                                                       x2
+                                                                                                           1                                    x2                              1
+                                                                   x2
+                                        0.5                                                               0.5                                                                 0.5
+
+                           x 1, x 2       0                                                  x 1, x 2      0                                                     x 1, x 2       0
+                                    –0.5                      x1                                    –0.5                                                                  –0.5
+                                                                                                                                               x1
+                                         –1                                                               –1                                                                   –1
+                                                                                                                                                                                                                  x1
+                                    –1.5                                                            –1.5                                                                  –1.5
+                                               0        50           100        150    200                      0       20      40        60         80   100                        0      20       40                60   80    100
+                                                                        t                                                             t                                                                       t
+                             B                                                                 D                                                                   F
+
+
+
+                                                                                      VaSB                                                                VbSB
+                                                                                                                                                                                                          +                      VdSB
+                              x2                              +                                x2                              +                                    x2
+                                                                                                                                                                                                 +
+
+
+
+                                                              x1                                                               x1                                                                    x1
+
+
+                                                                                                                                                                                                                       +
+
+                              x2                              +                       VaSB     x2                                                         VbSB      x2                                                           VdSB
+
+
+                                                                                                                                                                                           +
+
+
+                                                              x1                                                               x1                                                                    x1
+
+
+                                                   +                        +
+
+                              x2                                                      VaSB     x2                                                         VbSB      x2                                                           VdSB
+
+
+                                                   +                        +
+
+
+                                                              x1                                                               x1                                                                    x1
+                             G                                                                 H                                                                   I
+                                         0.2                                                               0.1                                                                 0.4
+
+                                          0                                                                                                                                    0.2
+
+
+
+                           HaSB, VaSB                                                        HbSB, VbSB                                                          HdSB, VdSB
+                                                                                                                0                                                               0
+                                        –0.2
+                                                              HaSB                                                             HbSB                                           –0.2
+                                        –0.4                                                                                                                                                HdSB
+                                                                                                          –0.1                                                                –0.4
+                                        –0.6                                                                                                                                  –0.6
+                                                       VaSB                                                             VbSB                                                             VdSB
+                                        –0.8                                                              –0.2                                                                –0.8
+                                               0        50           100        150   200                           0   20      40        60         80    100                       0      20        40               60   80    100
+                                                                        t                                                             t                                                                       t
+Fig. 1. Dynamics in three SB algorithms. Two-spin ferromagnetic Ising problem (J1,2 = J2,1 = 1) is solved by aSB, bSB, and dSB with a(t) = 0.01t, a0 = 1, and c0 = 0.2.
+(A) Time evolutions of x1 and x2 in aSB. (B) Potential energies VaSB in aSB at the initial (top), intermediate (middle), and final (bottom) times. The vertical dotted line in (A)
+indicates the intermediate time. Curves in white are trajectories between the initial and intermediate times (middle) and between the intermediate and final times (bottom).
+Local minima of VaSB are shown by + in red. (C to F) Corresponding results for bSB (C and D) and dSB (E and F). (G to I) Time dependences of potential energy and total
+energy in aSB (G), bSB (H), and dSB (I). In each panel, the inset magnifies the part in the red dashed square. The dashed arrow in the inset in (I) indicates tunneling-like
+behavior in dSB. The red bold curve in the middle of (F) shows the trajectory corresponding to this inset.
+
+
+
+Ising problem. Hence, solutions obtained by bSB are at least local                                                                    minimum at the origin (top of Fig. 1D) and particles circulate around
+minima in the Ising problem. In contrast, this is not necessarily                                                                     the origin (Fig. 1C and middle of Fig. 1D), as in aSB. In bSB, howev-
+guaranteed in aSB because of its nonlinear potential terms. (This                                                                     er, stable points suddenly jump from the origin to the walls at xi = ± 1,
+means that solutions obtained by aSB can sometimes be improved                                                                        which prevents adiabatic evolution. Instead, particles move toward
+by a naïve local search based on sequential spin flips.) This is another                                                              walls in a ballistic manner (Fig. 1C and bottom of Fig. 1D). This
+reason why bSB should achieve higher accuracy than aSB. Through-                                                                      ballistic (nonadiabatic) behavior in bSB leads to fast convergence to
+out this work, we linearly increase a(t) from 0 to a0 and set a0 to 1.                                                                a local minimum of VbSB and, consequently, to fast optimization.
+   Here, we show an example of the bSB dynamics using the same                                                                            For further improvement, we introduce another variant of SB by
+two-spin problem as above. The initial potential has a single local                                                                   discretizing xj to sgn(xj) in the second term in Eq. 7
+
+Goto et al., Sci. Adv. 2021; 7 : eabe7953                3 February 2021                                                                                                                                                                3 of 9
+SCIENCE ADVANCES | RESEARCH ARTICLE
+
+                    ∂ ​H​ dSB​​
+	​​​ẋ ​​  i​​  = ​ ─            ​ = ​a​ 0​​ ​y​  i​​​	                                                                                         (11)    both bSB and dSB outperform aSB in terms of both speed and accu-
+                      ∂ ​y​  i​​
+                                                                                                                                                        racy. In addition, only dSB obtained the best value. On the other
+                                                                                    N
+                      ∂ ​H​ dSB​​                                                                                                                       hand, best values obtained by bSB and aSB become lower for larger
+	​​​ẏ ​​  i​​  = − ​ ─
+                        ∂ ​x​  i​​                                                                       
+                                   ​ = − [​a​ 0​​  − a(t ) ] ​x​  i​​  + ​c​ 0​​ ​  ​  ​ ​ ​J​ i,j​​  sgn(​x​  j​​)​	
+                                                                                   j=1
+                                                                                                                                                (12)
+                                                                                                                                                        Nstep. This result suggests that the best values may be obtained acci-
+                 ​a​  ​​ N                                                                                                                              dentally by nonadiabatic processes in bSB and aSB. For large Nstep,
+	​​H​ dSB​​  = ​ ─0 ​ ​  ​  ​ ​ ​y2i​​  ​ + ​V​ dSB​​​	
+                  2 i=1                                                                                                                        (13)    dynamics becomes more adiabatic and the chance to obtain better
+                                                                                                                                                        solutions by nonadiabatic processes may be lost.
+              ​a​ 0​​  − a(t) N 2                             N N                                                when ∣​x​  i​​∣ ≤ 1 for all ​x​  i​​
+​V​ dSB​​ = ​ ─
+                        2                               
+                           ​ ​  ​  ​ ​ ​xi​​  ​ − ​c​  0​​ ​  ​  ​ ​​  ​  ​ ​ ​J​ i,j​​ ​x​  i​​  sgn(​x​  j​​) ​  
+                               i=1                           i=1 j=1                                            otherwise       ​V​ dSB​​  = ∞
+                                                                                                                                                ​​	​        We implemented 2048-spin-size bSB and dSB machines (bSBM
+                                                                                                                                                        and dSBM) using single FPGAs (see section S8 for details) and solved
+                                                                                                                                                (14)    K2000 by them. Figure 2B shows the comparison between our ma-
+                                                                                                                                                        chines and the above three other machines (11, 27, 30), where the
+The discrete version of bSB, namely, dSB (see Methods for a detailed                                                                                    lines and the crosses show the average values of our machines and
+algorithm), is expected to achieve higher accuracy than that of bSB,                                                                                    the others, respectively, for 100 trials, and the bars show the maxi-
+because analog errors are further suppressed by discretization. We                                                                                      mum and minimum values among the 100 trials. (The bars for our
+found that this discretization is effective for bSB but not for other                                                                                   machines are shown at only typical computation times.) Only our
+algorithms such as SimCIM and aSB (see sections S3 and S5).                                                                                             dSBM obtained the best value in a short time (2 ms), thereby simul-
+    Note that the singularity on the boundaries between positive and                                                                                    taneously realizing both high speed and high accuracy. Also, our bSBM
+negative regions has been intentionally neglected. This leads to a vio-                                                                                 is remarkably fast, about three times faster than STATICA (27), the
+lation of conservation of energy across boundaries and, hence, to                                                                                       previously fastest machine for K2000. Note that the results by STATICA
+escape from local minima over potential barriers, as shown below.                                                                                       for K2000 are predicted values by a simulator, and a real STATICA
+In this sense, dSB goes beyond naïve algorithms based on classical-­
+mechanical systems conserving energy (except adiabatic change), such
+as aSB and bSB. We also increase a(t) to a0 for the convergence to a                                                                                    A 33,400
+local minimum of the Ising problem at the final time, as in bSB (see
+section S4).                                                                                                                                                        33,200
+
+    Figure 1 (E and F) shows an example of the dSB dynamics using                                                                                                   33,000
+the same two-spin problem as above. Unlike aSB and bSB, the par-                                                                                                    32,800
+
+                                                                                                                                                        Cut value
+ticles go back and forth between two local minima through the poten-                                                                                                32,600
+tial barriers (Fig. 1E and middle of Fig. 1F). This is similar to quantum                                                                                                                                                Adiabatic SB (aSB)
+                                                                                                                                                                    32,400                                               Ballistic SB (bSB)
+tunneling, as depicted by the inset in Fig. 1I. This tunneling-like                                                                                                                                                      Discrete SB (dSB)
+behavior is possible due to the above-mentioned neglect of the sin-                                                                                                 32,200                                               Best cut (33,337)
+                                                                                                                                                                                                                         99% of best (33,004)
+gularity on the boundaries; otherwise, the potential walls on the                                                                                                   32,000
+boundaries prevent this tunneling. In contrast, conservation of en-                                                                                                 31,800
+ergy prevents such tunneling in aSB and bSB, as suggested by the in-                                                                                                         102          103
+                                                                                                                                                                                                        Nstep
+                                                                                                                                                                                                                        104                      105
+
+sets in Fig. 1 (G and H). Thus, it is expected that this tunneling-like                                                                                 B 33,400
+behavior will help dSB to escape local minima of the potential, and                                                                                                 33,200           bSBM
+hence, dSB will outperform aSB and bSB in terms of solution accuracy.
+                                                                                                                                                                    33,000                                                     dSBM
+    Note that both bSB and dSB maintain the advantage of aSB over
+                                                                                                                                                                    32,800
+SA, namely, high parallelizability. Therefore, they are expected to
+                                                                                                                                                        Cut value
+realize both high speed and high accuracy simultaneously.                                                                                                           32,600
+                                                                                                                                                                                                   STATICA                            CIM
+                                                                                                                                                                    32,400
+                                                                                                                                                                                                             aSBM
+Performance for a 2000-spin Ising problem with                                                                                                                      32,200
+all-to-all connectivity
+                                                                                                                                                                    32,000
+To compare the performance of bSB and dSB with that of aSB, we
+solved a 2000-spin Ising problem with all-to-all connectivity. This                                                                                                 31,800
+                                                                                                                                                                             10−5         10−4                          10−3                     10−2
+problem was named K2000 and previously solved by aSB (30), a CIM                                                                                                                                 Computation time (s)
+
+(11), and a recently developed digital chip called STATICA (27), which                                                                                  Fig. 2. Comparison of performance for a 2000-spin Ising problem with all-to-
+is based on the above-mentioned SCA. This problem can be regarded                                                                                       all connectivity (K2000). (A) Average (lines) and maximum (symbols) cut values for
+as a 2000-node MAX-CUT problem (11, 30); so, here, we evaluate                                                                                          1000 trials. Nstep is the number of time steps. The time step t is set to 0.5 (aSB) or
+performance using cut values (see section S6 for the definition of                                                                                      1 (bSB and dSB). (See Methods for other settings.) (B) Computation times for our
+the cut value and the relation between MAX-CUT and the Ising                                                                                            bSB and dSB machines (bSBM and dSBM) implemented with single FPGAs and
+problem). The best cut value for K2000 is estimated to be 33,337 (see                                                                                   three previously developed machines: CIM (11), aSB machine (aSBM) (30), and
+                                                                                                                                                        STATICA (27). (The results by STATICA are predicted ones by a simulator. The other
+section S7).
+                                                                                                                                                        results are measured ones using real machines.) The cut values are final ones in
+    The lines and symbols in Fig. 2A show average and maximum
+                                                                                                                                                        each trial, where the computation times of bSBM and dSBM are controlled by Nstep.
+cut values, respectively, for 1000 trials as functions of the number of                                                                                 Lines show average cut values for bSBM (blue) and dSBM (red). Crosses show aver-
+time steps, Nstep. (Throughout the paper, Nstep denotes the total                                                                                       age cut values for the other three machines. Bars show maximum and minimum
+number of time steps for each trial and the values of cost functions                                                                                    cut values. The average, maximum, and minimum values are evaluated by 100 tri-
+(cut values or Ising energies) as functions of Nstep are final values,                                                                                  als. The time step t is set to 1.25 for both the bSBM and dSBM. (See Methods for
+not intermediate values, in each trail.) The results clearly show that                                                                                  other settings.)
+
+Goto et al., Sci. Adv. 2021; 7 : eabe7953                                   3 February 2021                                                                                                                                                     4 of 9
+SCIENCE ADVANCES | RESEARCH ARTICLE
+
+chip is still 512-spin size (27). On the other hand, in this work, we     A
+                                                                                 Machine        Algorithm/operation principle           Hardware            Spin size   Connectivity
+have implemented faster real machines.
+                                                                                  SBM                      bSB/dSB                         FPGA               2048        All-to-all
+                                                                                  QA(14)             Quantum annealing            Superconducting circuit     2048        Sparse
+Benchmarking using time-to-solution and time-to-target                          CIM(11,14)          Parametric oscillation        Pulse laser with FPGAs      2048        All-to-all
+                                                                               STATICA(27)           Simulated annealing                   ASIC               512         All-to-all
+To evaluate the computation speed more quantitatively, here, we                   DA(23)             Simulated annealing                   FPGA               1024        All-to-all
+                                                                               SimCIM(29)          Chaotic amplitude control               FPGA               2000        All-to-all
+introduce two metrics: time-to-solution (TTS) and time-to-target                 RBM(28)             Simulated annealing                   FPGA               200         All-to-all
+(TTT). TTS is a standard metric for evaluating Ising machine speeds
+(14, 23, 28, 29), defined as the computation time for finding an op-      B
+                                                                                        Connectivity                    Machine        TTT
+timal or best known value with 99% probability. TTT uses a target
+                                                                                N                              Ji,j
+                                                                                                                         bSBM        0.26 ms
+value, instead of an optimal value, as a good approximate solution.            2000
+                                                                              (K2000)
+                                                                                          All-to-all         { 1}       STATICA      1.50 ms
+In this work, we define the target as 99% of the optimal or best known                                                    CIM          1.1 s
+
+value. TTS and TTT are formulated as Tcom log (1 − 0.99)/ log (1 − PS)        2000        Sparse
+                                                                                                            {0, –1}
+                                                                                                                         bSBM        0.11 ms
+                                                                              (G22)         (1%)                          CIM         14 ms
+(14, 23), where Tcom is the computation time per trial and PS is the
+success probability for finding the optimal (TTS) or target (TTT)                                                                               10–6           10–3             1
+                                                                                                                                                                TTT (s)
+value. PS is estimated from experimental results with many trials.        C
+                                                                                        Connectivity                    Machine        TTS
+When PS > 0.99, TTS and TTT are defined as Tcom.                                N                              Ji,j
+
+                                                                                                                         dSBM         9.2 s
+    In the following, we compare TTS and TTT of our 2048-spin-size                                                       RBM          10 s
+                                                                                60        All-to-all         { 1}
+bSBM and dSBM with those of other recently developed machines                                                             CIM         0.6 ms
+                                                                                                                          QA           1.4 s
+shown in Fig. 3A. Since the bSBM can quickly find good approximate
+                                                                                                                          dSBM        29 s
+solutions and the dSBM can find optimal solutions of large-scale                                                           RBM        30 s
+                                                                               100        All-to-all         { 1}
+problems, we use the bSBM and dSBM for evaluations of TTT and                                                            SimCIM
+                                                                                                                           CIM
+                                                                                                                                      0.6 ms
+                                                                                                                                      3.0 ms
+TTS, respectively. TTS and TTT of other machines are cited or esti-
+                                                                                                                         dSBM        0.70 ms
+mated from the data in the literature (see section S9 for details), be-        200
+                                                                                          Sparse
+                                                                                         (Degree 3)
+                                                                                                             {0, –1}      QA          11 ms
+cause we could not use such machines for the present work. This limits                                                    CIM         51 ms
+
+the range of instances that can be used for this benchmarking. Also                                                       dSBM        25 ms
+                                                                               700        All-to-all         { 1}        SimCIM       0.14 s
+note that some machines are not the latest ones, as mentioned below.                                                       DA         0.27 s
+    Figure 3B shows the results of TTT. For K2000, the TTT of our                                                        dSBM         55 ms
+                                                                               1024       All-to-all         { 1}
+bSBM (0.26 ms) is much shorter than those of STATICA (27) (1.50 ms,                                                       DA           1s
+
+a predicted value by a simulator) and the CIM (11) (1.1 s). As a               1024       All-to-all
+                                                                                                            16 bits      dSBM         0.29 s
+                                                                                                       {–215 + 1,…, 215 – 1} DA        0.9 s
+2000-spin-size instance with sparse connectivity, we also solved G22,
+                                                                               2000
+which is one of the well-known MAX-CUT benchmark instances                    (K2000)
+                                                                                          All-to-all         { 1}        dSBM         1.3 s
+
+called G-set and was solved by the CIM (11). For G22, the TTT of              2000        Sparse
+                                                                                                             {0, –1}
+                                                                                                                          dSBM        2.7 s
+                                                                              (G22)         (1%)                         SimCIM       12 s
+our bSBM is two orders of magnitude shorter than that of the CIM.
+These results demonstrate that our bSBM can find good approxi-                                                                                  10–6           10–3             1
+                                                                                                                                                                TTS (s)
+mate solutions faster than other recently developed machines of the
+                                                                          Fig. 3. TTS and TTT benchmarking. (A) Machines compared in this benchmarking.
+same spin size. (TTTs of our machines for other G-set instances are
+                                                                          Superscripts represent reference numbers for data sources. (B) Comparison of TTTs
+provided in table S2.)
+                                                                          for two instances of 2000-spin size, K2000 and G22. (C) Comparison of TTSs. The
+    Next, we show the results of TTS in Fig. 3C. We start with the        values of the first six problems are medians for 100 (10 for CIM and 20 for QA) random
+same two instances, namely, K2000 and G22. The TTS of our dSBM            instances. The bar graphs compare all TTTs and TTSs in log scale. For this benchmark-
+for them are 1.3 and 2.7 s, respectively. While TTS for K2000 has not     ing, the time step t for bSBM and dSBM is set to the best value for each problem
+been reported so far, TTS for G22 was evaluated with a SimCIM             among five values (0.25, 0.5, 0.75, 1, and 1.25). [The same value of t is used for
+implemented on a FPGA (29), which is based on a recently proposed         100 random instances of each of the first to sixth problems in (C).] The number of
+algorithm called chaotic amplitude control (CAC) (29, 40). The            time steps, Nstep, is also optimized for TTT or TTS separately. See Methods and table
+TTS of the SimCIM is estimated at 12 s (see section S9). Thus, our        S1 for the values of t and Nstep and other detailed information.
+dSBM has achieved a shorter TTS for G22 than that of the state-of-
+the-art machine. (TTSs of our machines for other G-set instances and          As shown in Fig. 3C, for two small-scale problems with 60 spins
+the comparison between them and those of the SimCIM are provided          (all-to-all connectivity) and 200 spins (sparse connectivity), our dSBM
+in table S2 and fig. S6, respectively.)                                   achieved much shorter TTSs than those of a QA and a CIM (14).
+    We also solved other various instances of the Ising problem           (This QA is not the latest version.) For 100-spin and 700-spin prob-
+(MAX-CUT) by dSBM to compare it with other machines shown in              lems with all-to-all connectivity, the TTSs of the dSBM are much
+Fig. 3A. For small-scale problems, we can simultaneously perform          shorter than those of the SimCIM with CAC (29). These short TTSs
+multiple trials using the 2048-spin-size machine by a block-diagonal      of dSBM compared to the SimCIM come not from computation speed
+structure of the J matrix, as done using a CIM (14). This so-called       or implementations but the algorithmic advantage of dSB over CAC.
+batch processing improves the success probability PS by selecting         That is, dSB needs fewer matrix-vector multiplications (MVMs),
+the best result among multiple trials, while Tcom is defined as the       which is the most computation-intensive part in both algorithms, to
+computation time per batch. In the limit as the number of trials per      obtain solutions than does the SimCIM with CAC. [The numbers of
+batch Nbatch goes to infinity, PS may exceed 0.99, and then TTS and       MVMs to solutions of the 100-spin and 700-spin problems are
+TTT become Tcom from the above definitions. In this sense, the TTS        9.4 × 10 and 8.1 × 104, respectively, for dSB but 5.6 × 103 and
+and TTT are well defined even for batch processing.                       7.8 × 105, respectively, for CAC (29).] For two 1024-spin problems
+
+Goto et al., Sci. Adv. 2021; 7 : eabe7953   3 February 2021                                                                                                                     5 of 9
+SCIENCE ADVANCES | RESEARCH ARTICLE
+
+                                 A                      109
+                                                –5.5
+
+                                                                                                                          dSB on 16 GPUs
+                                                  –6
+                                                                                                                          bSB on 16 GPUs
+                                                                                                                          aSB on 16 GPUs
+
+
+                                 Ising energy
+                                                                                                                          aSB on a CPU
+                                                –6.5                                                                      SA on 16 GPUs
+                                                                                                                          SA on a CPU
+                                                                                                                          MA on 4 GPUs
+                                                  –7                                                                      Best value
+                                                                                                                          99% of best
+                                                                     1s           1 min     1 hour      1 day
+                                                –7.5
+                                                   10–2       10–1    1      10     102   103     104    105    106
+                                                                           Computation time (s)
+                                 B                      109
+
+
+                                                                                                                          dSB on 16 GPUs
+                                                –7.05                                                                     bSB on 16 GPUs
+                                                                                                                          aSB on 16 GPUs
+
+
+                                 Ising energy
+                                                                                                                          aSB on a CPU
+                                                                                                                          SA on 16 GPUs
+                                                                                                                          SA on a CPU
+                                                                                                                          Best value
+                                                 –7.1
+                                                                                                                          99% of best
+
+
+
+                                                    10–2      10–1    1      10     102   103     104    105    106
+                                                                           Computation time (s)
+                                 C                     1010
+                                                –1.6
+
+                                                                                                                          dSB on 16 GPUs
+                                                –1.8                                                                      bSB on 16 GPUs
+                                                                                                                          aSB on 16 GPUs
+
+
+                                 Ising energy
+                                                                                                                          aSB on a CPU
+                                                  –2                                                                      SA on 16 GPUs
+                                                                                                                          SA on a CPU
+                                                                                                                          Best value
+                                                –2.2                                                                      99% of best
+
+
+                                                                     1s           1 min     1 hour      1 day
+                                                –2.4
+                                                    10–2      10–1   1       10     102   103     104    105    106
+                                                                           Computation time (s)
+                                 D                   1010
+                                                –2.22
+
+                                                                                                                          dSB on 16 GPUs
+                                                                                                                          bSB on 16 GPUs
+                                                –2.23
+                                                                                                                          aSB on 16 GPUs
+
+
+
+                                Ising energy
+                                                                                                                          aSB on a CPU
+                                                                                                                          SA on 16 GPUs
+                                                –2.24                                                                     SA on a CPU
+                                                                                                                          Best value
+                                                                                                                          99% of best
+                                                –2.25
+
+
+                                                    10–2      10–1   1       10     102   103     104    105    106
+                                                                           Computation time (s)
+
+Fig. 4. Results for ultralarge-scale Ising problems. (A) Computation times of aSB, bSB, dSB, and our best SA implemented on a 16-GPU cluster, aSB and SA (25) running
+on a CPU core, and MA implemented on a four-GPU cluster (26) for a 100,000-spin Ising problem with all-to-all connectivity. Each coupling coefficient Ji,j was a randomly
+chosen 10-bit integer in {−29 + 1,…,29 – 1} (26). Lines and symbols represent average and best values, respectively, for 100 trials (one trial for aSB and SA running on a CPU).
+(B) Magnification of (A) around the estimated optimal value. (C and D) Corresponding results for a 1,000,000-spin Ising problem with a sparse connectivity of 1%. Each 1%
+nonzero Ji,j was a randomly chosen 10-bit integer in {−29 + 1,…,29 – 1}.
+
+Goto et al., Sci. Adv. 2021; 7 : eabe7953                3 February 2021                                                                                                 6 of 9
+SCIENCE ADVANCES | RESEARCH ARTICLE
+
+(all-to-all connectivity) with different ranges of Ji,j, the dSBM achieved   SB, such as a constant c0 and a time step t. In this work, we used the
+shorter TTSs than those of a Digital Annealer (DA) (23), which is            definition of c0 based on random matrix theory (30) and also chose
+based on an FPGA implementation of “Digital Annealer’s algorithm”            the best value of t among five values (see Methods for details). Such
+developed from SA and outperformed CPU implementations of SA                 preliminary search for the best parameter values is often used for
+(25) and parallel tempering (50). (This DA is not the latest version.)       benchmarking to evaluate potential performance of solvers. In prac-
+Last, for 60-spin and 100-spin problems with all-to-all connectivity,        tical applications, however, it is desirable to determine appropriate
+the TTSs of the dSBM are comparable to those of another state-­              parameter values automatically without preliminary search. Last,
+of-the-art machine based on an FPGA implementation of the above-­            development of other variants of SB is an interesting possibility. In
+mentioned RBM’s stochastic sampling (28), the size of which, however,        this work, we have focused on the Ising problem (MAX-CUT). The
+is limited to 200 spins. Overall, we conclude that our bSBM and              generalization of SB to broader classes of problem, e.g., combinatorial
+dSBM have achieved remarkably high performance for the present               optimization with higher-order polynomial cost functions, is an in-
+benchmark instances compared to the recently developed machines.             teresting next target.
+
+Performance for ultralarge-scale Ising problems
+Last, we present the results for two ultralarge-scale Ising problems:        METHODS
+a 100,000-spin problem with all-to-all connectivity and a 1,000,000-         Ballistic simulated bifurcation
+spin problem with a sparse connectivity of 1% (see section S7 for            In bSB, we numerically solve the Hamiltonian equations of motion
+their detailed definitions for reproduction). Using a GPU cluster            given by Eqs. 6 and 7 using the symplectic Euler method (49), as in
+with 16 GPUs, we solved these by aSB, bSB, dSB, and our best im-             aSB (30). The updating rule for bSB is as follows
+plementation of SA (see section S10 for details). For comparison,
+                                                                             	​​​y​  i​​(​t​ k+1​​  ) = ​y​  i​​(​t​ k​​  ) + ​{​​− [​a​ 0​​  − a(​t​ k​​  ) ] ​x​  i​​(​t​ k​​  ) + ​c​ 0​​ ​  ​  ​ ​ ​J​ i,j​​ ​x​  j​​(​t​ k​​  ) ​}​​ ​​  t​​​​	 (15)
+                                                                                                                                                                                                            N
+we also solved them by aSB and SA (25) running on a CPU core.                                                                                                                                             j=1
+Figure 4 shows the results, where the result obtained by the four-
+GPU implementation of the above-mentioned MA (26) is also shown.             	​​x​ i​​(​t​ k+1​​  ) = ​x​  i​​(​t​ k​​  ) +​  a​ 0​​ ​y​  i​​(​t​ k+1​​  ) ​​  t​​​	                                                                               (16)
+The horizontal lines show optimal (dashed) and target (dotted)
+values estimated using a formula based on statistical mechanics (see         Here, t is the time step and tk is the discretized time satisfying t0 = 0
+section S7 for details) (51, 52).                                            and tk + 1 = tk + t. After updating xi, we check whether ∣xi∣ > 1. If so,
+   Figure 4A shows that all three GPU-cluster SBMs outperformed              we replace xi with sgn(xi) and set yi = 0, which implements perfectly
+the MA machine (26) in terms of both speed and accuracy. Figure 4            inelastic walls at xi = ± 1.
+(A and B) also show that the GPU-cluster implementation achieved
+about 1000 times speedup over a CPU core for aSB but only about              Discrete simulated bifurcation
+100 times for SA. This difference comes from the higher paralleliz-          In dSB, we numerically solve Eqs. 11 and 12. The updating rule for
+ability of aSB than that of SA. The GPU-cluster bSBM and dSBM                dSB is as follows
+                                                                             	​​​y​  i​​(​t​ k+1​​  ) = ​y​  i​​(​t​ k​​  ) + ​{​​− [​a​ 0​​  − a(​t​ k​​  ) ] ​x​  i​​(​t​ k​​  ) + ​c​ 0​​ ​  ​  ​ ​ ​J​ i,j​​ sgn [ ​x​  j​​(​t​ k​​  ) ] ​}​​ ​​  t​​​​	
+are faster than the GPU-cluster aSBM, because of their algorithmic                                                                                                                                    N
+advantage. Figure 4B shows that the dSBM achieved the closest val-                                                                                                                                  
+                                                                                                                                                                                                    j=1
+ue to the estimated optimal value, giving it the highest accuracy. As                                                                                                                                                                               (17)
+shown in Fig. 4 (C and D), similar results also hold for the 1,000,000-
+spin Ising problem with sparse connectivity.                                 	​​x​  i​​(​t​ k+1​​  ) = ​x​  i​​(​t​ k​​  ) + ​a​ 0​​ ​y​  i​​(​t​ k+1​​  ) ​​  t​​​	                                                                               (18)
+
+                                                                             As in bSB, we replace xi with sgn(xi) and set yi = 0 if ∣xi∣ > 1.
+DISCUSSION
+In this work, we have proposed two new variants of the SB algo-              Efficient implementations of bSB and dSB
+rithm, named bSB and dSB, both of which outperform the original              The bSB and dSB can be implemented more efficiently as follows.
+aSB in terms of both speed and solution accuracy. dSB allows us to           [A similar speedup technique has been used for SA (25).]
+find optimal solutions of large-scale problems, which aSB and bSB               Storing ​​z​ i​​(k ) = ​​N
+                                                                                                          j=1​ ​J​ i,j​​ ​x​  j​​(​t​ k​​)​, we can rewrite Eq. 15 as
+cannot achieve. We have implemented 2048-spin-size bSBM and
+dSBM using single FPGAs. Our benchmarking with TTS and TTT                   	​​y​  i​​(​t​ k+1​​  ) = ​y​  i​​(​t​ k​​  ) + {− [​a​ 0​​  − a(​t​ k​​  ) ] ​x​  i​​(​t​ k​​  ) + ​c​ 0​​ ​z​ i​​(k ) }​​  t​​​	                                    (19)
+has shown that the bSBM and dSBM can achieve remarkably high
+performance compared to other recently developed machines. GPU-­                                                                                                                N
+cluster implementations of bSB and dSB also allow us to find nearly          	​​z​ i​​(k ) = ​z​ i​​(k − 1 ) + ​  ​  ​ ​ ​J​ i,j​​   ​x​  j​​(k)​	                           j=1
+                                                                                                                                                                                                                                                    (20)
+optimal solutions of ultralarge-scale problems with up to one million
+spins.                                                                       where xj(k) = xj(tk) − xj(tk − 1). Note that xj(k) often becomes zero
+    Last, we discuss possible future works on SB. First, it is important     around the final time. (This is not the case for aSB, making this im-
+to check the performance of SB for a broader range of instances              plementation ineffective.) Hence, the product-sum operation in Eq. 20
+than those evaluated in this work, which were chosen to compare              can be accelerated by neglecting the terms corresponding to xj(k) = 0.
+our machines with previously developed machines reported in the                  In the case of dSB, instead of xj(k), we use sj(k) = sgn [xj(tk)] − sgn
+literature. It is known that a single solver cannot achieve the highest      [xj(tk − 1)] as
+performance for all kinds of instances (53). Thus, we should exam-
+                                                                                                                                                                                N
+ine what kinds of instances can be solved well by SB. Second, it is
+desirable to develop a technique for auto-tuning of parameters in
+                                                                             	​​z​ i​​(k ) = ​z​ i​​(k − 1 ) + ​  ​  ​ ​ ​J​ i,j​​   ​s​  j​​(k)​	                            
+                                                                                                                                                                               j=1
+                                                                                                                                                                                                                                                    (21)
+
+Goto et al., Sci. Adv. 2021; 7 : eabe7953   3 February 2021                                                                                                                                                                                        7 of 9
+SCIENCE ADVANCES | RESEARCH ARTICLE
+
+Since sj(k) becomes zero more often than xj(k), this implementa-                                 17. D. Pierangeli, G. Marcucci, C. Conti, Adiabatic evolution on a spatial-photonic Ising
+tion is more effective for speedup in dSB than in bSB.                                                 machine. Optica 7, 1535–1543 (2020).
+                                                                                                   18. D. Pierangeli, M. Rafayelyan, C. Conti, S. Gigan, Scalable spin-glass optical simulator.
+                                                                                                       arXiv: 2006.00828 (2020).
+Parameter setting                                                                                  19. M. Yamaoka, C. Yoshimura, M. Hayashi, T. Okuyama, H. Aoki, H. Mizuno, A 20k-spin Ising
+In the SB algorithms, the time step t and the constants a0 and c0 are ap-                             chip to solve combinatorial optimization problems with CMOS annealing. IEEE J. Solid
+propriately set in advance. In this work, we set the
+                                                 _   constants as a0 = 1                               State Circ. 51, 303–309 (2015).
+
+
+                                                             √
+                                                                 ​​  i,j​​ ​J2i​,j​  ​            20. K. Yamamoto, W. Huang, S. Takamaeda-Yamazaki, M. Ikebe, T. Asai, M. Motomura, A
+and ​​c​ 0​​ = ​ _ 0.5_
+                         ​​, where 〈J〉 is defined as ​〈J〉 = ​ _
+                 〈J〉 ​√N ​
+                                                              ​ 
+                                                              N(N − 1)
+                                                                       ​ ​​. This definition           time-division multiplexing Ising machine on FPGAs, in Proceedings of the 8th International
+of c0 is based on random matrix theory (30). Although this setting                                     Symposium on Highly Efficient Accelerators and Reconfigurable Technologies (Bochum,
+                                                                                                       Germany, 7 to 9 June 2017), Article 3, pp. 1–6.
+of c0 may not be optimal for some instances, this is enough to achieve                             21. Y. Kihara, M. Ito, T. Saito, M. Shiomura, S. Sakai, J. Shirakashi, A new computing
+high performance presented in this work. On the other hand, the set-                                   architecture using Ising spin model implemented on FPGA for solving combinatorial
+ting of t is more sensitive to performance. We therefore selected                                     optimization problems, in Proceedings of the 17th IEEE International Conference on
+the best value among five values: 0.25, 0.5, 0.75, 1, and 1.25. In                                     Nanotechnology (Pittsburg, PA, USA, 25 to 28 July 2017), pp. 256–258.
+                                                                                                   22. S. Tsukamoto, M. Takatsu, S. Matsubara, H. Tamura, An accelerator architecture
+Figs. 2A and 4, t is set to 0.5 (aSB) or 1 (bSB and dSB). In Fig. 2B,
+                                                                                                       for combinatorial optimization problems. FUJITSU Sci. Tech. J. 53, 8–13 (2017).
+t is set to 1.25 for the bSBM and dSBM. The t values used in Fig. 3                              23. M. Aramon, G. Rosenberg, E. Valiante, T. Miyazawa, H. Tamura, H. G. Katzgraber,
+are provided in table S1. As mentioned in Discussion, automatic                                        Physics-inspired optimization for quadratic unconstrained problems using a digital
+setting of c0 and t is an important issue but beyond the scope of the                                 annealer. Front. Phys. 7, 48 (2019).
+present work and so left for future work.                                                          24. S. Kirkpatrick, C. D. Gelatt Jr., M. P. Vecchi, Optimization by simulated annealing. Science
+                                                                                                       220, 671–680 (1983).
+                                                                                                   25. S. V. Isakov, I. N. Zintchenko, T. F. Rønnow, M. Troyer, Optimised simulated annealing
+SUPPLEMENTARY MATERIALS                                                                                for Ising spin glasses. Comput. Phys. Commun. 192, 265–271 (2015).
+Supplementary material for this article is available at http://advances.sciencemag.org/cgi/        26. T. Okuyama, T. Sonobe, K. Kawarabayashi, M. Yamaoka, Binary optimization by
+content/full/7/6/eabe7953/DC1                                                                          momentum annealing. Phys. Rev. E 100, 012111 (2019).
+                                                                                                   27. K. Yamamoto, K. Kawamura, K. Ando, N. Mertig, T. Takemoto, M. Yamaoka, H. Teramoto,
+                                                                                                       A. Sakai, S. Takamaeda-Yamazaki, M. Motomura, STATICA: A 512-Spin 0.25 M-weight
+REFERENCES AND NOTES                                                                                   annealing processor with an all-spin-updates-at-once architecture for combinatorial
+ 1. P. Siarry, Metaheuristics (Springer International Publishing, 2016).
+                                                                                                       optimization with complete spin-spin interactions, in IEEE Journal of Solid-State Circuits
+ 2. T. Kadowaki, H. Nishimori, Quantum annealing in the transverse Ising model. Phys. Rev. E
+                                                                                                       (San Francisco, CA, USA, 16 to 20 February 2020).
+    58, 5355–5363 (1998).
+                                                                                                   28. S. Patel, L. Chen, P. Canoza, S. Salahuddin, Ising model optimization problems on a FPGA
+ 3. G. E. Santoro, R. Martoňák, E. Tosatti, R. Car, Theory of quantum annealing of an Ising spin
+                                                                                                       accelerated restricted Boltzmann machine. arXiv: 2008.04436 (2020).
+    glass. Science 295, 2427–2430 (2002).
+                                                                                                   29. T. Leleu, F. Khoyratee, T. Levi, R. Hamerly, T. Kohno, K. Aihara, Chaotic amplitude control
+ 4. A. Das, B. K. Chakrabarti, Colloquium: Quantum annealing and analog quantum
+                                                                                                       for neuromorphic Ising machine in silico. arXiv: 2009.04084 (2020).
+    computation. Rev. Mod. Phys. 80, 1061–1081 (2008).
+                                                                                                   30. H. Goto, K. Tatsumura, A. R. Dixon, Combinatorial optimization by simulating adiabatic
+ 5. M. W. Johnson, M. H. S. Amin, S. Gildert, T. Lanting, F. Hamze, N. Dickson, R. Harris,
+                                                                                                       bifurcations in nonlinear Hamiltonian systems. Sci. Adv. 5, eaav2372 (2019).
+    A. J. Berkley, J. Johansson, P. Bunyk, E. M. Chapple, C. Enderud, J. P. Hilton, K. Karimi,
+                                                                                                   31. H. Goto, Bifurcation-based adiabatic quantum computation with a nonlinear oscillator
+    E. Ladizinsky, N. Ladizinsky, T. Oh, I. Perminov, C. Rich, M. C. Thom, E. Tolkacheva,
+                                                                                                       network. Sci. Rep. 6, 21686 (2016).
+    C. J. S. Truncik, S. Uchaikin, J. Wang, B. Wilson, G. Rose, Quantum annealing
+                                                                                                   32. H. Goto, Z. Lin, Y. Nakamura, Boltzmann sampling from the Ising model using quantum
+    with manufactured spins. Nature 473, 194–198 (2011).
+                                                                                                       heating of coupled nonlinear oscillators. Sci. Rep. 8, 7154 (2018).
+ 6. S. Boixo, T. F. Rønnow, S. V. Isakov, Z. Wang, D. Wecker, D. A. Lidar, J. M. Martinis,
+                                                                                                   33. H. Goto, Quantum computation based on quantum adiabatic bifurcations of Kerr-
+    M. Troyer, Evidence for quantum annealing with more than one hundred qubits. Nat.
+                                                                                                       nonlinear parametric oscillators. J. Physical Soc. Japan 88, 061015 (2019).
+    Phys. 10, 218–224 (2014).
+                                                                                                   34. S. H. Strogatz, Nonlinear Dynamics and Chaos (Westview Press, ed. 2, 2015).
+ 7. F. Barahona, On the computational complexity of Ising spin glass models. J. Phys. A 15,
+    3241–3253 (1982).                                                                              35. T. Leleu, Y. Yamamoto, S. Utsunomiya, K. Aihara, Combinatorial optimization using
+ 8. A. Lucas, Ising formulations of many NP problems. Front. Phys. 2, 5 (2014).                        dynamical phase transitions in driven-dissipative systems. Phys. Rev. E 95, 022118
+ 9. Z. Wang, A. Marandi, K. Wen, R. L. Byer, Y. Yamamoto, Coherent Ising machine based                 (2017).
+    on degenerate optical parametric oscillators. Phys. Rev. A 88, 063853 (2013).                  36. K. P. Kalinin, N. G. Berloff, Global optimization of spin Hamiltonians with gain-dissipative
+10. A. Marandi, Z. Wang, K. Takata, R. L. Byer, Y. Yamamoto, Network of time-multiplexed               systems. Sci. Rep. 8, 17791 (2018).
+    optical parametric oscillators as a coherent Ising machine. Nat. Photonics 8, 937–942          37. K. P. Kalinin, N. G. Berloff, Simulating Ising and n-state planar potts models and external
+    (2014).                                                                                            fields with nonequilibrium condensates. Phys. Rev. Lett. 121, 235302 (2018).
+11. T. Inagaki, Y. Haribara, K. Igarashi, T. Sonobe, S. Tamate, T. Honjo, A. Marandi,              38. K. P. Kalinin, N. G. Berloff, Networks of non-equilibrium condensates for global
+    P. L. McMahon, T. Umeki, K. Enbutsu, O. Tadanaga, H. Takenouchi, K. Aihara,                        optimization. New J. Phys. 20, 113023 (2018).
+    K. Kawarabayashi, K. Inoue, S. Utsunomiya, H. Takesue, A coherent Ising machine                39. E. S. Tiunov, A. E. Ulanov, A. I. Lvovsky, Annealing by simulating the coherent Ising
+    for 2000-node optimization problems. Science 354, 603–606 (2016).                                  machine. Opt. Exp. 27, 10288–10295 (2019).
+12. P. L. McMahon, A. Marandi, Y. Haribara, R. Hamerly, C. Langrock, S. Tamate, T. Inagaki,        40. T. Leleu, Y. Yamamoto, P. L. McMahon, K. Aihara, Destabilization of local minima in analog
+    H. Takesue, S. Utsunomiya, K. Aihara, R. L. Byer, M. M. Fejer, H. Mabuchi, Y. Yamamoto, A          spin systems by correction of amplitude heterogeneity. Phys. Rev. Lett. 122, 040607
+    fully programmable 100-spin coherent Ising machine with all-to-all connections. Science            (2019).
+    354, 614–617 (2016).                                                                           41. F. Sheldon, F. L. Traversa, M. Di Ventra, Taming a nonconvex landscape with dynamical
+13. Y. Yamamoto, K. Aihara, T. Leleu, K.-I. Kawarabayashi, S. Kako, M. Fejer, K. Inoue,                long-range order: Memcomputing Ising benchmarks. Phys. Rev. E 100, 053311 (2019).
+    H. Takesue, Coherent Ising machines—Optical neural networks operating at                       42. J. J. Hopfield, D. W. Tank, Computing with neural circuits: A model. Science 233, 625–633
+    the quantum limit. npj Quantum Inf. 3, 49 (2017).                                                  (1986).
+14. R. Hamerly, T. Inagaki, P. L. McMahon, D. Venturelli, A. Marandi, T. Onodera, E. Ng,           43. K. Tatsumura, A. R. Dixon, H. Goto, FPGA-based simulated bifurcation machine, in
+    C. Langrock, K. Inaba, T. Honjo, K. Enbutsu, T. Umeki, R. Kasahara, S. Utsunomiya, S. Kako,        Proceedings of IEEE Int'l Conference on Field-Programmable Logic and Applications (FPL)
+    K. Kawarabayashi, R. L. Byer, M. M. Fejer, H. Mabuchi, D. Englund, E. Rieffel, H. Takesue,         (2019), pp. 59–66.
+    Y. Yamamoto, Experimental investigation of performance differences between coherent            44. Y. Zou, M. Lin, Massively simulating adiabatic bifurcations with FPGA to solve
+    Ising machines and a quantum annealer. Sci. Adv. 5, eaau0823 (2019).                               combinatorial optimization, in The 2020 ACM/SIGDA International Symposium on
+15. D. Pierangeli, G. Marcucci, C. Conti, Large-scale photonic Ising machine by spatial light          Field-Programmable Gate Arrays (2020), pp. 65–75.
+    modulation. Phys. Rev. Lett. 122, 213902 (2019).                                               45. Z. Wang, M. Pechal, E. A. Wollack, P. Arrangoiz-Arriola, M. Gao, N. R. Lee,
+16. D. Pierangeli, G. Marcucci, D. Brunner, C. Conti, Noise-enhanced spatial-photonic Ising            A. H. Safavi-Naeini, Quantum dynamics of a few-photon parametric oscillator. Phys. Rev. X
+    machine. Nanophotonics 9, 4109–4116 (2020).                                                        9, 021049 (2019).
+
+
+Goto et al., Sci. Adv. 2021; 7 : eabe7953      3 February 2021                                                                                                                              8 of 9
+SCIENCE ADVANCES | RESEARCH ARTICLE
+
+46. A. Grimm, N. E. Frattini, S. Puri, S. O. Mundhada, S. Touzard, M. Mirrahimi, S. M. Girvin,    61. D. Lewis, G. Chiu, J. Chromczak, D. Galloway, B. Gamsa, V. Manoharajah, I. Milton,
+    S. Shankar, M. H. Devoret, Stabilization and operation of a Kerr-cat qubit. Nature 584,           T. Vanderhoek, J. Van Dyken, The Stratix 10 Highly Pipelined FPGA architecture.
+    205–209 (2020).                                                                                   Proceedings of ACM/SIGDA International Symposium on Field-Programmable Gate Arrays
+47. H. Goto, Universal quantum computation with a nonlinear oscillator network. Phys. Rev. A          (FPGA) (2016), pp. 159–168.
+    93, 050301 (2016).
+48. S. Puri, S. Boutin, A. Blais, Engineering the quantum states of light in a Kerr-nonlinear     Acknowledgments: We thank Y. Kaneko, O. Hori, M. Watabiki, M. Iwasaki, M. Ootomo,
+    resonator by two-photon driving. npj Quantum Inf. 3, 18 (2017).                               M. Tomoda, and Y. Izumi for comments and support. Funding: The authors acknowledge no
+49. B. Leimkuhler, S. Reich, Simulating Hamiltonian Dynamics (Cambridge Univ. Press,              funding in support of this research. Author contributions: H.G. described the dynamical
+    Cambridge, 2004).                                                                             properties of three SBs by producing Fig. 1; estimated optimal solutions for ultralarge
+50. K. Hukushima, K. Nemoto, Exchange Monte Carlo method and application to spin glass            instances with T.K.; wrote the manuscript and the Supplementary Materials with data from
+    simulations. J. Physical Soc. Japan 65, 1604–1608 (1996).                                     K.E., Y.H., and R.H.; and supervised the project. K.E. conceived bSB and dSB through discussion
+51. S. Boettcher, Simulations of ground state fluctuations in mean-field Ising spin glasses.      with M.S., implemented SBs and SA on a GPU and a 16-GPU cluster, and collected performance
+    J. Stat. Mech. , P07002 (2010).                                                               data; Y.S. pointed out the mapping of the Ising problem with local fields to one without local
+52. S. Boettcher, Ground state properties of the diluted sherrington-kirkpatrick spin glass.      fields and convergence to a local minimum of the Ising problem in bSB and dSB; Y.H. and R.H.
+    Phys. Rev. Lett. 124, 177202 (2020).                                                          implemented dSB and bSB, respectively, on an FPGA and collected performance data; M.Y.
+53. I. Dunning, S. Gupta, J. Silberholz, What works best when? A systematic evaluation            optimized the FPGA implementations; and K.T. developed the basis of the FPGA
+    of heuristics for Max-Cut and QUBO. INFORMS J. Comput. 30, 608–624 (2018).                    implementations, wrote the part of FPGA implementations in the Supplementary Materials,
+54. W.-K. Ma, T. N. Davidson, K. M. Wong, Z.-Q. Luo, P.-C. Ching, Quasi-maximum-likelihood        and supervised the FPGA team. Competing interests: H.G., K.E., M.S., Y.S., and K.T. are
+    multiuser detection using semi-definite relaxation with application to synchronous            inventors on a Japanese patent application related to this work filed by the Toshiba
+    CDMA. IEEE Trans. Signal Proces. 50, 912–922 (2002).                                          Corporation (no. P2019-164742, filed 10 September 2019). The authors declare that they have
+55. Z. Luo, W. Ma, A. M. So, Y. Ye, S. Zhang, Semidefinite relaxation of quadratic optimization   no other competing interests. Data and materials availability: All data needed to evaluate
+    problems. IEEE Signal Proces. Mag. 27, 20–34 (2010).                                          the conclusions in the paper are present in the paper and/or the Supplementary Materials.
+56. P. E. Kloeden, E. Platen, Numerical Solution of Stochastic Differential Equations             Additional data related to this paper may be requested to the authors.
+    (Springer-Verlag, 2010).
+57. F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem. Annals      Submitted 15 September 2020
+    Operations Res. 248, 365–403 (2017).                                                          Accepted 16 December 2020
+58. F. Liers, M. Jünger, Spin Glass Server; http://informatik.uni-koeln.de/spinglass/.            Published 3 February 2021
+59. F. Rendl, G. Rinaldi, A. Wiegele, Solving Max-Cut to optimality by intersecting               10.1126/sciadv.abe7953
+    semidefinite and polyhedral relaxations. Math. Program. 121, 307–335 (2010).
+60. M. Matsumoto, T. Nishimura, Mersenne twister: A 623-dimensionally equidistributed             Citation: H. Goto, K. Endo, M. Suzuki, Y. Sakai, T. Kanao, Y. Hamakawa, R. Hidaka, M. Yamasaki,
+    uniform pseudo-random number generator. ACM Trans. Model. Comput. Simul. 8, 3–30              K. Tatsumura, High-performance combinatorial optimization based on classical mechanics. Sci.
+    (1998).                                                                                       Adv. 7, eabe7953 (2021).
+
+
+
+
+Goto et al., Sci. Adv. 2021; 7 : eabe7953     3 February 2021                                                                                                                             9 of 9
+

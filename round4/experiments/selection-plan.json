@@ -1,0 +1,681 @@
+{
+  "role": "selection",
+  "created_epoch": 1796381160.9423165,
+  "jobs": [
+    {
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-000.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_x.py",
+      "solver_sha256": "41f9be55b52b3c7e7ff1890ce04340a96d7fac4a835c8a241c7f22bce304eabd",
+      "data_sha256": "2cd74d2573925a77528bd73c197e89e016536f20233ba5a109a10605389f76a8"
+    },
+    {
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-000.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_e.py",
+      "solver_sha256": "3322280d83cc547176ef2228d565dd2eb9b99f0325c25c39f5822ada3eb408ad",
+      "data_sha256": "2cd74d2573925a77528bd73c197e89e016536f20233ba5a109a10605389f76a8"
+    },
+    {
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-000.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_c.py",
+      "solver_sha256": "3a5e7d6da11db98d3db6a989ec890bd62f4ab9f41e23a5ef2537b8f4dba18ea9",
+      "data_sha256": "2cd74d2573925a77528bd73c197e89e016536f20233ba5a109a10605389f76a8"
+    },
+    {
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-000.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_b.py",
+      "solver_sha256": "62a62a9da50485c2d6420552dc860c225f9a20f99156acf220f55ce97ef3a08b",
+      "data_sha256": "2cd74d2573925a77528bd73c197e89e016536f20233ba5a109a10605389f76a8"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-000.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "2cd74d2573925a77528bd73c197e89e016536f20233ba5a109a10605389f76a8"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-000.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "2cd74d2573925a77528bd73c197e89e016536f20233ba5a109a10605389f76a8"
+    },
+    {
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-000.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_d.py",
+      "solver_sha256": "c27fe1015a4971727df62c9d302d5f04bca01ae78dc818b1b4c539e96d34c950",
+      "data_sha256": "2cd74d2573925a77528bd73c197e89e016536f20233ba5a109a10605389f76a8"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-001.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "69ceb0cd02f0b79c4dd68ddea7f60aba9b88138b708bdbee699d9f2fe1c1c53c"
+    },
+    {
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-001.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_c.py",
+      "solver_sha256": "3a5e7d6da11db98d3db6a989ec890bd62f4ab9f41e23a5ef2537b8f4dba18ea9",
+      "data_sha256": "69ceb0cd02f0b79c4dd68ddea7f60aba9b88138b708bdbee699d9f2fe1c1c53c"
+    },
+    {
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-001.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_d.py",
+      "solver_sha256": "c27fe1015a4971727df62c9d302d5f04bca01ae78dc818b1b4c539e96d34c950",
+      "data_sha256": "69ceb0cd02f0b79c4dd68ddea7f60aba9b88138b708bdbee699d9f2fe1c1c53c"
+    },
+    {
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-001.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_e.py",
+      "solver_sha256": "3322280d83cc547176ef2228d565dd2eb9b99f0325c25c39f5822ada3eb408ad",
+      "data_sha256": "69ceb0cd02f0b79c4dd68ddea7f60aba9b88138b708bdbee699d9f2fe1c1c53c"
+    },
+    {
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-001.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_b.py",
+      "solver_sha256": "62a62a9da50485c2d6420552dc860c225f9a20f99156acf220f55ce97ef3a08b",
+      "data_sha256": "69ceb0cd02f0b79c4dd68ddea7f60aba9b88138b708bdbee699d9f2fe1c1c53c"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-001.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "69ceb0cd02f0b79c4dd68ddea7f60aba9b88138b708bdbee699d9f2fe1c1c53c"
+    },
+    {
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-001.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_x.py",
+      "solver_sha256": "41f9be55b52b3c7e7ff1890ce04340a96d7fac4a835c8a241c7f22bce304eabd",
+      "data_sha256": "69ceb0cd02f0b79c4dd68ddea7f60aba9b88138b708bdbee699d9f2fe1c1c53c"
+    },
+    {
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-002.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_d.py",
+      "solver_sha256": "c27fe1015a4971727df62c9d302d5f04bca01ae78dc818b1b4c539e96d34c950",
+      "data_sha256": "0a5f089563ce3af1d27c65644f4a8546107e295b2b6de02ff7bc99b212a3100c"
+    },
+    {
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-002.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_x.py",
+      "solver_sha256": "41f9be55b52b3c7e7ff1890ce04340a96d7fac4a835c8a241c7f22bce304eabd",
+      "data_sha256": "0a5f089563ce3af1d27c65644f4a8546107e295b2b6de02ff7bc99b212a3100c"
+    },
+    {
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-002.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_b.py",
+      "solver_sha256": "62a62a9da50485c2d6420552dc860c225f9a20f99156acf220f55ce97ef3a08b",
+      "data_sha256": "0a5f089563ce3af1d27c65644f4a8546107e295b2b6de02ff7bc99b212a3100c"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-002.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "0a5f089563ce3af1d27c65644f4a8546107e295b2b6de02ff7bc99b212a3100c"
+    },
+    {
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-002.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_e.py",
+      "solver_sha256": "3322280d83cc547176ef2228d565dd2eb9b99f0325c25c39f5822ada3eb408ad",
+      "data_sha256": "0a5f089563ce3af1d27c65644f4a8546107e295b2b6de02ff7bc99b212a3100c"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-002.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "0a5f089563ce3af1d27c65644f4a8546107e295b2b6de02ff7bc99b212a3100c"
+    },
+    {
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-002.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_c.py",
+      "solver_sha256": "3a5e7d6da11db98d3db6a989ec890bd62f4ab9f41e23a5ef2537b8f4dba18ea9",
+      "data_sha256": "0a5f089563ce3af1d27c65644f4a8546107e295b2b6de02ff7bc99b212a3100c"
+    },
+    {
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-003.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_b.py",
+      "solver_sha256": "62a62a9da50485c2d6420552dc860c225f9a20f99156acf220f55ce97ef3a08b",
+      "data_sha256": "d101bba1d25e415b6bacd9ab43ea38e35bf27c8158f68e37cbb8f092089f5521"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-003.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "d101bba1d25e415b6bacd9ab43ea38e35bf27c8158f68e37cbb8f092089f5521"
+    },
+    {
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-003.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_c.py",
+      "solver_sha256": "3a5e7d6da11db98d3db6a989ec890bd62f4ab9f41e23a5ef2537b8f4dba18ea9",
+      "data_sha256": "d101bba1d25e415b6bacd9ab43ea38e35bf27c8158f68e37cbb8f092089f5521"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-003.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "d101bba1d25e415b6bacd9ab43ea38e35bf27c8158f68e37cbb8f092089f5521"
+    },
+    {
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-003.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_e.py",
+      "solver_sha256": "3322280d83cc547176ef2228d565dd2eb9b99f0325c25c39f5822ada3eb408ad",
+      "data_sha256": "d101bba1d25e415b6bacd9ab43ea38e35bf27c8158f68e37cbb8f092089f5521"
+    },
+    {
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-003.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_d.py",
+      "solver_sha256": "c27fe1015a4971727df62c9d302d5f04bca01ae78dc818b1b4c539e96d34c950",
+      "data_sha256": "d101bba1d25e415b6bacd9ab43ea38e35bf27c8158f68e37cbb8f092089f5521"
+    },
+    {
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-003.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_x.py",
+      "solver_sha256": "41f9be55b52b3c7e7ff1890ce04340a96d7fac4a835c8a241c7f22bce304eabd",
+      "data_sha256": "d101bba1d25e415b6bacd9ab43ea38e35bf27c8158f68e37cbb8f092089f5521"
+    },
+    {
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-004.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_c.py",
+      "solver_sha256": "3a5e7d6da11db98d3db6a989ec890bd62f4ab9f41e23a5ef2537b8f4dba18ea9",
+      "data_sha256": "2836f2cc2eb8636aee3b16ac8f654f3da156b2b4d10fee50df6b62d5c1029932"
+    },
+    {
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-004.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_d.py",
+      "solver_sha256": "c27fe1015a4971727df62c9d302d5f04bca01ae78dc818b1b4c539e96d34c950",
+      "data_sha256": "2836f2cc2eb8636aee3b16ac8f654f3da156b2b4d10fee50df6b62d5c1029932"
+    },
+    {
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-004.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_b.py",
+      "solver_sha256": "62a62a9da50485c2d6420552dc860c225f9a20f99156acf220f55ce97ef3a08b",
+      "data_sha256": "2836f2cc2eb8636aee3b16ac8f654f3da156b2b4d10fee50df6b62d5c1029932"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-004.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "2836f2cc2eb8636aee3b16ac8f654f3da156b2b4d10fee50df6b62d5c1029932"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-004.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "2836f2cc2eb8636aee3b16ac8f654f3da156b2b4d10fee50df6b62d5c1029932"
+    },
+    {
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-004.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_x.py",
+      "solver_sha256": "41f9be55b52b3c7e7ff1890ce04340a96d7fac4a835c8a241c7f22bce304eabd",
+      "data_sha256": "2836f2cc2eb8636aee3b16ac8f654f3da156b2b4d10fee50df6b62d5c1029932"
+    },
+    {
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-004.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_e.py",
+      "solver_sha256": "3322280d83cc547176ef2228d565dd2eb9b99f0325c25c39f5822ada3eb408ad",
+      "data_sha256": "2836f2cc2eb8636aee3b16ac8f654f3da156b2b4d10fee50df6b62d5c1029932"
+    },
+    {
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-005.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_e.py",
+      "solver_sha256": "3322280d83cc547176ef2228d565dd2eb9b99f0325c25c39f5822ada3eb408ad",
+      "data_sha256": "b70cc4aa6720a07eaf7f1888ba0e30827eb5f08fdd4839c48042948c424b6523"
+    },
+    {
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-005.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_b.py",
+      "solver_sha256": "62a62a9da50485c2d6420552dc860c225f9a20f99156acf220f55ce97ef3a08b",
+      "data_sha256": "b70cc4aa6720a07eaf7f1888ba0e30827eb5f08fdd4839c48042948c424b6523"
+    },
+    {
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-005.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_d.py",
+      "solver_sha256": "c27fe1015a4971727df62c9d302d5f04bca01ae78dc818b1b4c539e96d34c950",
+      "data_sha256": "b70cc4aa6720a07eaf7f1888ba0e30827eb5f08fdd4839c48042948c424b6523"
+    },
+    {
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-005.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_c.py",
+      "solver_sha256": "3a5e7d6da11db98d3db6a989ec890bd62f4ab9f41e23a5ef2537b8f4dba18ea9",
+      "data_sha256": "b70cc4aa6720a07eaf7f1888ba0e30827eb5f08fdd4839c48042948c424b6523"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-005.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "b70cc4aa6720a07eaf7f1888ba0e30827eb5f08fdd4839c48042948c424b6523"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-005.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "b70cc4aa6720a07eaf7f1888ba0e30827eb5f08fdd4839c48042948c424b6523"
+    },
+    {
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-005.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_x.py",
+      "solver_sha256": "41f9be55b52b3c7e7ff1890ce04340a96d7fac4a835c8a241c7f22bce304eabd",
+      "data_sha256": "b70cc4aa6720a07eaf7f1888ba0e30827eb5f08fdd4839c48042948c424b6523"
+    },
+    {
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-006.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_d.py",
+      "solver_sha256": "c27fe1015a4971727df62c9d302d5f04bca01ae78dc818b1b4c539e96d34c950",
+      "data_sha256": "b25cdb01ee5e65cf01cce92b0129fdb7aee70ce15e8598c7bd36a2ede68af381"
+    },
+    {
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-006.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_b.py",
+      "solver_sha256": "62a62a9da50485c2d6420552dc860c225f9a20f99156acf220f55ce97ef3a08b",
+      "data_sha256": "b25cdb01ee5e65cf01cce92b0129fdb7aee70ce15e8598c7bd36a2ede68af381"
+    },
+    {
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-006.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_x.py",
+      "solver_sha256": "41f9be55b52b3c7e7ff1890ce04340a96d7fac4a835c8a241c7f22bce304eabd",
+      "data_sha256": "b25cdb01ee5e65cf01cce92b0129fdb7aee70ce15e8598c7bd36a2ede68af381"
+    },
+    {
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-006.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_c.py",
+      "solver_sha256": "3a5e7d6da11db98d3db6a989ec890bd62f4ab9f41e23a5ef2537b8f4dba18ea9",
+      "data_sha256": "b25cdb01ee5e65cf01cce92b0129fdb7aee70ce15e8598c7bd36a2ede68af381"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-006.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "b25cdb01ee5e65cf01cce92b0129fdb7aee70ce15e8598c7bd36a2ede68af381"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-006.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "b25cdb01ee5e65cf01cce92b0129fdb7aee70ce15e8598c7bd36a2ede68af381"
+    },
+    {
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-006.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_e.py",
+      "solver_sha256": "3322280d83cc547176ef2228d565dd2eb9b99f0325c25c39f5822ada3eb408ad",
+      "data_sha256": "b25cdb01ee5e65cf01cce92b0129fdb7aee70ce15e8598c7bd36a2ede68af381"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-007.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "8f04d109d538d491f3b326d9cb03ffd08826af4bae323c0bf2a8a81e17710b58"
+    },
+    {
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-007.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_e.py",
+      "solver_sha256": "3322280d83cc547176ef2228d565dd2eb9b99f0325c25c39f5822ada3eb408ad",
+      "data_sha256": "8f04d109d538d491f3b326d9cb03ffd08826af4bae323c0bf2a8a81e17710b58"
+    },
+    {
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-007.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_d.py",
+      "solver_sha256": "c27fe1015a4971727df62c9d302d5f04bca01ae78dc818b1b4c539e96d34c950",
+      "data_sha256": "8f04d109d538d491f3b326d9cb03ffd08826af4bae323c0bf2a8a81e17710b58"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-007.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "8f04d109d538d491f3b326d9cb03ffd08826af4bae323c0bf2a8a81e17710b58"
+    },
+    {
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-007.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_x.py",
+      "solver_sha256": "41f9be55b52b3c7e7ff1890ce04340a96d7fac4a835c8a241c7f22bce304eabd",
+      "data_sha256": "8f04d109d538d491f3b326d9cb03ffd08826af4bae323c0bf2a8a81e17710b58"
+    },
+    {
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-007.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_c.py",
+      "solver_sha256": "3a5e7d6da11db98d3db6a989ec890bd62f4ab9f41e23a5ef2537b8f4dba18ea9",
+      "data_sha256": "8f04d109d538d491f3b326d9cb03ffd08826af4bae323c0bf2a8a81e17710b58"
+    },
+    {
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-007.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_b.py",
+      "solver_sha256": "62a62a9da50485c2d6420552dc860c225f9a20f99156acf220f55ce97ef3a08b",
+      "data_sha256": "8f04d109d538d491f3b326d9cb03ffd08826af4bae323c0bf2a8a81e17710b58"
+    },
+    {
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-008.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_c.py",
+      "solver_sha256": "3a5e7d6da11db98d3db6a989ec890bd62f4ab9f41e23a5ef2537b8f4dba18ea9",
+      "data_sha256": "48b023b43b894174a06f14d62e36e565d7c4aae46316bd386ec4837a0ade7e23"
+    },
+    {
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-008.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_b.py",
+      "solver_sha256": "62a62a9da50485c2d6420552dc860c225f9a20f99156acf220f55ce97ef3a08b",
+      "data_sha256": "48b023b43b894174a06f14d62e36e565d7c4aae46316bd386ec4837a0ade7e23"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-008.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "48b023b43b894174a06f14d62e36e565d7c4aae46316bd386ec4837a0ade7e23"
+    },
+    {
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-008.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_e.py",
+      "solver_sha256": "3322280d83cc547176ef2228d565dd2eb9b99f0325c25c39f5822ada3eb408ad",
+      "data_sha256": "48b023b43b894174a06f14d62e36e565d7c4aae46316bd386ec4837a0ade7e23"
+    },
+    {
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-008.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_x.py",
+      "solver_sha256": "41f9be55b52b3c7e7ff1890ce04340a96d7fac4a835c8a241c7f22bce304eabd",
+      "data_sha256": "48b023b43b894174a06f14d62e36e565d7c4aae46316bd386ec4837a0ade7e23"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-008.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "48b023b43b894174a06f14d62e36e565d7c4aae46316bd386ec4837a0ade7e23"
+    },
+    {
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-008.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_d.py",
+      "solver_sha256": "c27fe1015a4971727df62c9d302d5f04bca01ae78dc818b1b4c539e96d34c950",
+      "data_sha256": "48b023b43b894174a06f14d62e36e565d7c4aae46316bd386ec4837a0ade7e23"
+    },
+    {
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-009.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_b.py",
+      "solver_sha256": "62a62a9da50485c2d6420552dc860c225f9a20f99156acf220f55ce97ef3a08b",
+      "data_sha256": "ebb8ca8bfef94cc75c8a5eac50ff3e83e892cd5e94e8c93c2d082ee7e10c2758"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-009.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "ebb8ca8bfef94cc75c8a5eac50ff3e83e892cd5e94e8c93c2d082ee7e10c2758"
+    },
+    {
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-009.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_d.py",
+      "solver_sha256": "c27fe1015a4971727df62c9d302d5f04bca01ae78dc818b1b4c539e96d34c950",
+      "data_sha256": "ebb8ca8bfef94cc75c8a5eac50ff3e83e892cd5e94e8c93c2d082ee7e10c2758"
+    },
+    {
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-009.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_c.py",
+      "solver_sha256": "3a5e7d6da11db98d3db6a989ec890bd62f4ab9f41e23a5ef2537b8f4dba18ea9",
+      "data_sha256": "ebb8ca8bfef94cc75c8a5eac50ff3e83e892cd5e94e8c93c2d082ee7e10c2758"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-009.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "ebb8ca8bfef94cc75c8a5eac50ff3e83e892cd5e94e8c93c2d082ee7e10c2758"
+    },
+    {
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-009.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_e.py",
+      "solver_sha256": "3322280d83cc547176ef2228d565dd2eb9b99f0325c25c39f5822ada3eb408ad",
+      "data_sha256": "ebb8ca8bfef94cc75c8a5eac50ff3e83e892cd5e94e8c93c2d082ee7e10c2758"
+    },
+    {
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-009.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_x.py",
+      "solver_sha256": "41f9be55b52b3c7e7ff1890ce04340a96d7fac4a835c8a241c7f22bce304eabd",
+      "data_sha256": "ebb8ca8bfef94cc75c8a5eac50ff3e83e892cd5e94e8c93c2d082ee7e10c2758"
+    },
+    {
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-010.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_c.py",
+      "solver_sha256": "3a5e7d6da11db98d3db6a989ec890bd62f4ab9f41e23a5ef2537b8f4dba18ea9",
+      "data_sha256": "4d252b1b5b5906cb48e4128d51333c58d2dbe7f913602d1c6225fcdab12027b2"
+    },
+    {
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-010.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_d.py",
+      "solver_sha256": "c27fe1015a4971727df62c9d302d5f04bca01ae78dc818b1b4c539e96d34c950",
+      "data_sha256": "4d252b1b5b5906cb48e4128d51333c58d2dbe7f913602d1c6225fcdab12027b2"
+    },
+    {
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-010.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_e.py",
+      "solver_sha256": "3322280d83cc547176ef2228d565dd2eb9b99f0325c25c39f5822ada3eb408ad",
+      "data_sha256": "4d252b1b5b5906cb48e4128d51333c58d2dbe7f913602d1c6225fcdab12027b2"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-010.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "4d252b1b5b5906cb48e4128d51333c58d2dbe7f913602d1c6225fcdab12027b2"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-010.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "4d252b1b5b5906cb48e4128d51333c58d2dbe7f913602d1c6225fcdab12027b2"
+    },
+    {
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-010.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_x.py",
+      "solver_sha256": "41f9be55b52b3c7e7ff1890ce04340a96d7fac4a835c8a241c7f22bce304eabd",
+      "data_sha256": "4d252b1b5b5906cb48e4128d51333c58d2dbe7f913602d1c6225fcdab12027b2"
+    },
+    {
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-010.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_b.py",
+      "solver_sha256": "62a62a9da50485c2d6420552dc860c225f9a20f99156acf220f55ce97ef3a08b",
+      "data_sha256": "4d252b1b5b5906cb48e4128d51333c58d2dbe7f913602d1c6225fcdab12027b2"
+    },
+    {
+      "method": "r4_b",
+      "path": "round4/fixtures/selection/r4-selection-011.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_b.py",
+      "solver_sha256": "62a62a9da50485c2d6420552dc860c225f9a20f99156acf220f55ce97ef3a08b",
+      "data_sha256": "001fd1bd4e09f79dd5147d5afd7f964657de7c663500dae7b82b375fc834e496"
+    },
+    {
+      "method": "r4_x",
+      "path": "round4/fixtures/selection/r4-selection-011.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_x.py",
+      "solver_sha256": "41f9be55b52b3c7e7ff1890ce04340a96d7fac4a835c8a241c7f22bce304eabd",
+      "data_sha256": "001fd1bd4e09f79dd5147d5afd7f964657de7c663500dae7b82b375fc834e496"
+    },
+    {
+      "method": "r4_e",
+      "path": "round4/fixtures/selection/r4-selection-011.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_e.py",
+      "solver_sha256": "3322280d83cc547176ef2228d565dd2eb9b99f0325c25c39f5822ada3eb408ad",
+      "data_sha256": "001fd1bd4e09f79dd5147d5afd7f964657de7c663500dae7b82b375fc834e496"
+    },
+    {
+      "method": "r4_a",
+      "path": "round4/fixtures/selection/r4-selection-011.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_a.py",
+      "solver_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "data_sha256": "001fd1bd4e09f79dd5147d5afd7f964657de7c663500dae7b82b375fc834e496"
+    },
+    {
+      "method": "r4_c",
+      "path": "round4/fixtures/selection/r4-selection-011.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_c.py",
+      "solver_sha256": "3a5e7d6da11db98d3db6a989ec890bd62f4ab9f41e23a5ef2537b8f4dba18ea9",
+      "data_sha256": "001fd1bd4e09f79dd5147d5afd7f964657de7c663500dae7b82b375fc834e496"
+    },
+    {
+      "method": "r4_d",
+      "path": "round4/fixtures/selection/r4-selection-011.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_d.py",
+      "solver_sha256": "c27fe1015a4971727df62c9d302d5f04bca01ae78dc818b1b4c539e96d34c950",
+      "data_sha256": "001fd1bd4e09f79dd5147d5afd7f964657de7c663500dae7b82b375fc834e496"
+    },
+    {
+      "method": "r4_f",
+      "path": "round4/fixtures/selection/r4-selection-011.json",
+      "seed": 105001,
+      "solver_path": "round4/solvers/r4_f.py",
+      "solver_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "data_sha256": "001fd1bd4e09f79dd5147d5afd7f964657de7c663500dae7b82b375fc834e496"
+    }
+  ],
+  "runner_sha256": "a96676ecaf5c39d14b9b25e7436890488273e7eab2b4860720c67c83bc539e42",
+  "harness_adapter_sha256": "3b610f9c8f829c796592da03ce12bd29ffb720661bed0eaa8f49f138a4394717",
+  "rule": "First environmentally valid attempt per job is retained, regardless of fitness/status. Invalid environmental attempts retained separately. Original limits."
+}

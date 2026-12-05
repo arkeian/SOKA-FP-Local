@@ -1,0 +1,24 @@
+{
+  "created_epoch": 1796384346.631746,
+  "cases": [
+    {
+      "role": "controller",
+      "path": "round4/fixtures/controller/r4-controller-000.json",
+      "seed": 110001,
+      "method": "r4_l"
+    },
+    {
+      "role": "controller",
+      "path": "round4/fixtures/controller/r4-controller-001.json",
+      "seed": 110001,
+      "method": "r4_l"
+    },
+    {
+      "role": "controller",
+      "path": "round4/fixtures/controller/r4-controller-002.json",
+      "seed": 110001,
+      "method": "r4_l"
+    }
+  ],
+  "rule": "First fresh controller fixture per size, seed110001, L only; fixed before pilot outcomes."
+}

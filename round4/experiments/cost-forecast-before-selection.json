@@ -1,0 +1,26 @@
+{
+  "created_epoch": 1796380518.5479865,
+  "before_selection_outcomes": true,
+  "basis": "15% over maximum observed R4 wall per size/tier, capped at90%officialwall; plus1.2s preflight. Public500/800 use600/1000 size-class proxies. Planning estimate, not runtime bound. No fitness used.",
+  "observed_size_tier_max_wall_s": {
+    "(300, 'tight')": 4.944,
+    "(1000, 'normal')": 68.102,
+    "(300, 'normal')": 19.81,
+    "(600, 'tight')": 17.458,
+    "(1000, 'tight')": 49.079,
+    "(600, 'normal')": 42.58
+  },
+  "costs": {
+    "training_remaining_s": 534.3268,
+    "selection_max8methods_s": 3666.9544,
+    "assessment_max7methods_s": 6417.1702000000005,
+    "public_pair3seeds_s": 1203.8874,
+    "causal_pair_s": 583.0889999999999,
+    "four_exact_CLI_allowance_s": 180
+  },
+  "elapsed_minutes": 57.775799775123595,
+  "estimated_timed_finish_elapsed_minutes": 267.5329297751236,
+  "packaging_reserve_minutes": 30,
+  "dispatch_cutoff_minutes": 270,
+  "max_primary_run_count": 408
+}

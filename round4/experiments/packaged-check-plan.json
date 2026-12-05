@@ -1,0 +1,90 @@
+{
+  "created_epoch": 1796391523.6279416,
+  "jobs": [
+    {
+      "role": "default",
+      "label": "tight",
+      "source": "round4/FINAL_DELIVERY/solver.py",
+      "source_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 109001,
+      "argv": [
+        "/home/fedora/Cofiles/SOKA-FP/.venv/bin/python",
+        "/home/fedora/Cofiles/SOKA-FP/soka-kit/judge.py",
+        "run",
+        "/home/fedora/Cofiles/SOKA-FP/round4/FINAL_DELIVERY/solver.py",
+        "--instance",
+        "/home/fedora/Cofiles/SOKA-FP/soka-kit/instances/P-G-T.json",
+        "--seed",
+        "109001",
+        "--sdk",
+        "/home/fedora/Cofiles/SOKA-FP/soka-kit/soka_sdk.py",
+        "--json"
+      ]
+    },
+    {
+      "role": "default",
+      "label": "largest",
+      "source": "round4/FINAL_DELIVERY/solver.py",
+      "source_sha256": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+      "path": "round4/fixtures/assessment/r4-assessment-005.json",
+      "seed": 109001,
+      "argv": [
+        "/home/fedora/Cofiles/SOKA-FP/.venv/bin/python",
+        "/home/fedora/Cofiles/SOKA-FP/soka-kit/judge.py",
+        "run",
+        "/home/fedora/Cofiles/SOKA-FP/round4/FINAL_DELIVERY/solver.py",
+        "--instance",
+        "/home/fedora/Cofiles/SOKA-FP/round4/fixtures/assessment/r4-assessment-005.json",
+        "--seed",
+        "109001",
+        "--sdk",
+        "/home/fedora/Cofiles/SOKA-FP/soka-kit/soka_sdk.py",
+        "--json"
+      ]
+    },
+    {
+      "role": "control",
+      "label": "tight",
+      "source": "round4/FINAL_DELIVERY/control.py",
+      "source_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 109001,
+      "argv": [
+        "/home/fedora/Cofiles/SOKA-FP/.venv/bin/python",
+        "/home/fedora/Cofiles/SOKA-FP/soka-kit/judge.py",
+        "run",
+        "/home/fedora/Cofiles/SOKA-FP/round4/FINAL_DELIVERY/control.py",
+        "--instance",
+        "/home/fedora/Cofiles/SOKA-FP/soka-kit/instances/P-G-T.json",
+        "--seed",
+        "109001",
+        "--sdk",
+        "/home/fedora/Cofiles/SOKA-FP/soka-kit/soka_sdk.py",
+        "--json"
+      ]
+    },
+    {
+      "role": "control",
+      "label": "largest",
+      "source": "round4/FINAL_DELIVERY/control.py",
+      "source_sha256": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+      "path": "round4/fixtures/assessment/r4-assessment-005.json",
+      "seed": 109001,
+      "argv": [
+        "/home/fedora/Cofiles/SOKA-FP/.venv/bin/python",
+        "/home/fedora/Cofiles/SOKA-FP/soka-kit/judge.py",
+        "run",
+        "/home/fedora/Cofiles/SOKA-FP/round4/FINAL_DELIVERY/control.py",
+        "--instance",
+        "/home/fedora/Cofiles/SOKA-FP/round4/fixtures/assessment/r4-assessment-005.json",
+        "--seed",
+        "109001",
+        "--sdk",
+        "/home/fedora/Cofiles/SOKA-FP/soka-kit/soka_sdk.py",
+        "--json"
+      ]
+    }
+  ],
+  "scope": "Exact selected export and independent fallback; original judge/SDK, limits unchanged; functional/resource verification, not tuning."
+}

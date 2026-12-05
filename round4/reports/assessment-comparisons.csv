@@ -1,0 +1,21 @@
+method,control,workloads,improvement_pct,low_pct,high_pct,wins,ties,losses,interval_status
+r4_a,r4_f,12,-0.0023759208246598718,-0.008921202113554294,0.0017931103212243116,1,10,1,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_a,r4_c,12,-0.6251105577357752,-1.3472959013095658,0.022739407407328643,2,2,8,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_a,r4_d,12,-0.5093994976855809,-2.499159331535417,1.0838703691356129,8,0,4,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_b,r4_a,12,-1.8827671564933368,-3.527755185664783,-0.5152971411072669,3,0,9,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_b,r4_f,12,-1.8851878103749442,-3.5290272429460385,-0.519000893391483,3,0,9,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_b,r4_c,12,-2.519647090501942,-4.1261382111731555,-1.0385192300528918,2,0,10,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_b,r4_d,12,-2.4017574606166825,-4.560921518316864,-0.3795868114137241,4,0,8,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_c,r4_a,12,0.6212272009153419,-0.022744579390379105,1.3293851493626616,8,2,2,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_c,r4_f,12,0.6188660399571,-0.02619997943927976,1.3272832667013543,8,2,2,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_c,r4_d,12,0.11499223147070081,-2.008781728739213,1.6117860494154037,9,0,3,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_d,r4_a,12,0.5068177705084387,-1.0957468484785748,2.438224218450299,4,0,8,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_d,r4_f,12,0.504453891272727,-1.1042560355822795,2.437315935132256,4,0,8,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_d,r4_c,12,-0.11512461583542688,-1.6381901700496104,1.9692243105901543,3,0,9,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_e,r4_a,12,1.0184820735866351,-1.0097270123245132,3.5355577405010346,4,0,8,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_e,r4_f,12,1.0161303510896502,-1.0147115406872447,3.5346310693555734,4,0,8,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_e,r4_c,12,0.3997381548214829,-1.532653582580588,3.0802200730833267,3,0,9,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_e,r4_d,12,0.514270718467913,-0.09880732748494214,1.2618543214970055,6,2,4,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_f,r4_a,12,0.002375864376014114,-0.0017931424742378965,0.00892040630607882,1,10,1,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_f,r4_c,12,-0.6227198415807322,-1.3451370457307525,0.026193116839233685,2,2,8,descriptive/exploratory; no multiplicity-controlled superiority claim
+r4_f,r4_d,12,-0.5070115306683887,-2.4982050857802696,1.0921954017534123,8,0,4,descriptive/exploratory; no multiplicity-controlled superiority claim

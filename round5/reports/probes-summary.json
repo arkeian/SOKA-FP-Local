@@ -1,0 +1,286 @@
+{
+  "role": "probes",
+  "runs": 10,
+  "methods": [
+    {
+      "method": "A",
+      "runs": 2,
+      "failures": 0,
+      "mean_FE_fraction": 0.6819999999999999,
+      "mean_wall_s": 36.5435,
+      "mean_child_CPU_s": 5.8947769999999995,
+      "peak_RSS_kib": 36592,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 744.7270694039826
+    },
+    {
+      "method": "F",
+      "runs": 2,
+      "failures": 0,
+      "mean_FE_fraction": 0.6863,
+      "mean_wall_s": 36.283,
+      "mean_child_CPU_s": 5.4999145,
+      "peak_RSS_kib": 36892,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 813.8308331884068
+    },
+    {
+      "method": "simcim",
+      "runs": 2,
+      "failures": 0,
+      "mean_FE_fraction": 0.67245,
+      "mean_wall_s": 36.961999999999996,
+      "mean_child_CPU_s": 8.0025055,
+      "peak_RSS_kib": 54708,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 524.7106671779233
+    },
+    {
+      "method": "sqa",
+      "runs": 2,
+      "failures": 0,
+      "mean_FE_fraction": 0.598025,
+      "mean_wall_s": 40.148,
+      "mean_child_CPU_s": 22.8580325,
+      "peak_RSS_kib": 53060,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 118.57975965341724
+    },
+    {
+      "method": "tesb",
+      "runs": 2,
+      "failures": 0,
+      "mean_FE_fraction": 0.6726,
+      "mean_wall_s": 37.226,
+      "mean_child_CPU_s": 9.28697,
+      "peak_RSS_kib": 53940,
+      "duplicate_calls": 0,
+      "invalid_calls": 0,
+      "unpaid_finals": 0,
+      "non_first_best_rounded_finals": 0,
+      "evaluations_per_child_CPU_second": 452.4618901536238
+    }
+  ],
+  "comparisons": [
+    {
+      "method": "A",
+      "control": "F",
+      "workloads": 2,
+      "improvement_pct": -0.029193456558940234,
+      "low_pct": -0.058395435696945164,
+      "high_pct": 0.0,
+      "wins": 0,
+      "ties": 1,
+      "losses": 1,
+      "per_workload": [
+        {
+          "base_id": "r5-probes-000",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r5-probes-001",
+          "log_ratio": 0.0005837839219715518,
+          "improvement_pct": -0.058395435696945164,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "F",
+      "control": "A",
+      "workloads": 2,
+      "improvement_pct": 0.029184936467196998,
+      "low_pct": 0.0,
+      "high_pct": 0.05836135532922837,
+      "wins": 1,
+      "ties": 1,
+      "losses": 0,
+      "per_workload": [
+        {
+          "base_id": "r5-probes-000",
+          "log_ratio": 0.0,
+          "improvement_pct": 0.0,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r5-probes-001",
+          "log_ratio": -0.0005837839219716153,
+          "improvement_pct": 0.05836135532922837,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "simcim",
+      "control": "A",
+      "workloads": 2,
+      "improvement_pct": -1.9819516765211542,
+      "low_pct": -2.696288787438017,
+      "high_pct": -1.2725833674379183,
+      "wins": 0,
+      "ties": 0,
+      "losses": 2,
+      "per_workload": [
+        {
+          "base_id": "r5-probes-000",
+          "log_ratio": 0.01264554073190964,
+          "improvement_pct": -1.2725833674379183,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r5-probes-001",
+          "log_ratio": 0.02660579385179015,
+          "improvement_pct": -2.696288787438017,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "simcim",
+      "control": "F",
+      "workloads": 2,
+      "improvement_pct": -2.0117237332818227,
+      "low_pct": -2.7562587327200516,
+      "high_pct": -1.2725833674379183,
+      "wins": 0,
+      "ties": 0,
+      "losses": 2,
+      "per_workload": [
+        {
+          "base_id": "r5-probes-000",
+          "log_ratio": 0.01264554073190964,
+          "improvement_pct": -1.2725833674379183,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r5-probes-001",
+          "log_ratio": 0.027189577773761867,
+          "improvement_pct": -2.7562587327200516,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "sqa",
+      "control": "A",
+      "workloads": 2,
+      "improvement_pct": -2.263808378843568,
+      "low_pct": -2.35360427321345,
+      "high_pct": -2.17409126335697,
+      "wins": 0,
+      "ties": 0,
+      "losses": 2,
+      "per_workload": [
+        {
+          "base_id": "r5-probes-000",
+          "log_ratio": 0.023263340674677446,
+          "improvement_pct": -2.35360427321345,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r5-probes-001",
+          "log_ratio": 0.021507949499106293,
+          "improvement_pct": -2.17409126335697,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "sqa",
+      "control": "F",
+      "workloads": 2,
+      "improvement_pct": -2.293662719318168,
+      "low_pct": -2.35360427321345,
+      "high_pct": -2.2337562691196133,
+      "wins": 0,
+      "ties": 0,
+      "losses": 2,
+      "per_workload": [
+        {
+          "base_id": "r5-probes-000",
+          "log_ratio": 0.023263340674677446,
+          "improvement_pct": -2.35360427321345,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r5-probes-001",
+          "log_ratio": 0.02209173342107796,
+          "improvement_pct": -2.2337562691196133,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "tesb",
+      "control": "A",
+      "workloads": 2,
+      "improvement_pct": 3.4216485254346396,
+      "low_pct": 2.7234175879442546,
+      "high_pct": 4.114867707474945,
+      "wins": 2,
+      "ties": 0,
+      "losses": 0,
+      "per_workload": [
+        {
+          "base_id": "r5-probes-000",
+          "log_ratio": -0.027611899842377576,
+          "improvement_pct": 2.7234175879442546,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r5-probes-001",
+          "log_ratio": -0.042019249563662736,
+          "improvement_pct": 4.114867707474945,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    },
+    {
+      "method": "tesb",
+      "control": "F",
+      "workloads": 2,
+      "improvement_pct": 3.3934539663515673,
+      "low_pct": 2.7234175879442546,
+      "high_pct": 4.0588751667041345,
+      "wins": 2,
+      "ties": 0,
+      "losses": 0,
+      "per_workload": [
+        {
+          "base_id": "r5-probes-000",
+          "log_ratio": -0.027611899842377576,
+          "improvement_pct": 2.7234175879442546,
+          "paired_runs": 1
+        },
+        {
+          "base_id": "r5-probes-001",
+          "log_ratio": -0.0414354656416912,
+          "improvement_pct": 4.0588751667041345,
+          "paired_runs": 1
+        }
+      ],
+      "interval_status": "descriptive/exploratory; no multiplicity-controlled superiority claim"
+    }
+  ]
+}

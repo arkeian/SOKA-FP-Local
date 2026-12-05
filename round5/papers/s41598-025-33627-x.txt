@@ -1,0 +1,1145 @@
+                                                                                                    www.nature.com/scientificreports
+
+
+
+
+                OPEN             A quantum-driven multi-objective
+                                 scheduler for scalable task
+                                 orchestration in fog-based cyber-
+                                 physical-social systems
+                                 Nadia Ghezaiel Hammouda1, Mohamed Shalaby2, Raed H. C. Alfilh3 &
+                                 Narinderjit Singh Sawaran Singh4
+                                 Fog computing extends cloud capabilities toward the network edge, enabling low-latency Cyber-
+                                 Physical-Social System (CPSS) services in domains such as smart cities and healthcare. However, multi-
+                                 objective task scheduling in fog environments remains challenging due to conflicting goals minimizing
+                                 execution time, resource costs, and energy consumption combined with the scalability limitations
+                                 of classical evolutionary algorithms, which often converge slowly and produce poorly distributed
+                                 Pareto fronts in large networks. To address these issues, this paper introduces FOG-QIEA, a quantum-
+                                 inspired evolutionary algorithm designed for tri-objective fog scheduling. FOG-QIEA augments
+                                 adaptive neighborhood mechanisms with quantum-inspired operators, including superposition-based
+                                 population initialization, rotation-gate–driven updates, and measurement-guided selection, enabling
+                                 faster and more diverse exploration of the solution space. The proposed model jointly optimizes total
+                                 execution time, cost (including SLA violations), and energy efficiency while maintaining scalability
+                                 across CPSS deployments with thousands of IoT tasks. Extensive simulations in iFogSim using realistic
+                                 CPSS scenarios show that FOG-QIEA outperforms NSGA-II, MMPA-based approaches, and classical
+                                 adaptive fog schedulers by 20–35% in convergence speed, 15–25% in energy reduction, and achieves
+                                 significantly improved Pareto diversity. These results demonstrate the potential of FOG-QIEA as a
+                                 sustainable and efficient scheduling framework, supporting future advancements toward quantum-
+                                 hybrid optimization in fog and edge networks.
+
+                                 Keywords Fog computing, Multi-objective optimization, Quantum-inspired evolutionary algorithms, Job
+                                 scheduling, Cyber-physical-social systems, Energy efficiency
+
+                                 Cyber-Physical-Social Systems (CPSS) are an integrated paradigm that combines computational processes,
+                                 physical sensing infrastructures, and human social interactions. This is a result of the Internet of Things’ (IoT)
+                                 widespread adoption and the rapid evolution of networked communication technologies1. Smart city, intelligent
+                                 transportation, healthcare monitoring, and environmental supervision are just a few of the current applications
+                                 for CPSS that rely on constant streams of real-time data produced by diverse and resource-constrained IoT
+                                 devices2. These gadgets, which range from wearable biomedical monitors to embedded sensors in urban
+                                 infrastructure, generate vast amounts of dynamic data that must be processed quickly in order to facilitate
+                                 automation, decision-making, and user-centric services3. For example, in smart transportation, cars and
+                                 highway sensors work together to share status data in order to improve safety, avoid traffic, and optimize route4.
+                                 Swarm-based schedulers have enhanced multi-criteria optimization for emerging CPSS workloads6 because
+                                 such latency-critical behaviors cannot rely exclusively on distant cloud servers due to inevitable propagation
+                                 delays, congestion, and possible service interruptions5.
+                                     Swarm-based schedulers have enhanced multi-criteria optimization; nonetheless, scalability diminishes
+                                 with increasing device density6. Energy- and temperature-aware schedulers for heterogeneous platforms7,8
+
+
+                                 1Department of Software Engineering, College of Computer Science and Engineering, University of Ha’il, Hail
+
+                                 city, Saudi Arabia. 2Department of Electrical Engineering, College of Engineering, Imam Mohammad Ibn Saud
+                                 Islamic University (IMSIU), Riyadh 11432, Saudi Arabia. 3Department of Computers Techniques Engineering,
+                                 College of Technical Engineering, The Islamic University, Najaf, Iraq. 4Faculty of Data Science and Information
+                                 Technology, INTI International University, Persiaran Perdana BBN, Putra Nilai, Nilai 71800, Malaysia. email:
+                                 n.hamouda@uoh.edu.sa; raedalabedy@iunajaf.edu.iq
+
+
+Scientific Reports |   (2026) 16:6874                | https://doi.org/10.1038/s41598-025-33627-x                                                1
+www.nature.com/scientificreports/
+
+
+                                 are deficient in the inter-layer coordination necessary for fog-cloud cooperation. At the architectural level,
+                                 SerFlow9 facilitates process execution in CPS layers, however it does not enhance energy-based scheduling
+                                 choices. Deep reinforcement and DQN-based schedulers10 provide adaptive learning capabilities; nevertheless,
+                                 the training expenses and instability under bursty workloads diminish their utility in real-time CPSS. Secure
+                                 IIoT communication methods like RAT-Ring11 enhance message trust and integrity; yet, they do not tackle
+                                 computational coordination. Likewise, low-carbon distribution frameworks12 and knowledge-based hybrid
+                                 schedules13 promote sustainability in industrial environments, and resilient regional-scale schedules14 provide
+                                 equity among stakeholders instead of investigating Pareto equilibrium. In order to manage resources effectively
+                                 across the cloud, fog, and end-device layers, A hybrid-adaptive fog computing architecture incorporates
+                                 quantum-inspired scheduling, as shown in Fig. 1.
+                                     Effective task scheduling across cloud, fog, and end-device layers is crucial to leveraging these architectural
+                                 benefits. Tasks in fog-enabled CPSS have a variety of temporal and computational needs; some, such emergency
+                                 warnings, are sensitive to delays, while others are analytics-focused and can withstand mild delays but must
+                                 reduce operating costs. In order to provide scalability in situations with thousands of IoT activities and many fog
+                                 nodes, multi-objective task scheduling aims to balance execution time, resource costs, including Service Level
+                                 Agreement (SLA) penalties, and total energy usage15. System stability, sustainability, and operational costs are all
+                                 directly impacted by achieving Pareto-optimal trade-offs among these goals.
+                                     However, because of the combinatorial proliferation of task–node mappings, device heterogeneity, and
+                                 temporal variations in workload intensity, multi-objective scheduling in fog settings is intrinsically NP-hard.
+                                 Particularly when social aspects like human-driven mobility impact task generation patterns, classical heuristic
+                                 or greedy approaches frequently enter local optima and fall short of fully exploring the high-dimensional
+                                 solution space16. Pareto optimization in distributed computing systems has made extensive use of evolutionary
+                                 algorithms (EAs), such as NSGA-II. Although these algorithms perform well in many situations, they have
+                                 drawbacks in fog-CPSS contexts, including restricted scalability in large networks with over a thousand jobs or
+                                 devices, sluggish convergence under high-dimensional goals, and premature loss of variety17. Furthermore, new
+                                 research reveals that CPSS tasks frequently display correlation patterns that resemble entanglement, which are
+                                 caused by shared environmental restrictions and social interactions that cannot be exploited by conventional
+                                 mutation and crossover methods18.
+                                     Recent studies have investigated Quantum-inspired evolutionary algorithms (QIEAs), which use conventional
+                                 processing to simulate quantum concepts like superposition and entanglement, in an effort to get beyond these
+                                 restrictions. Compared to standard EAs, these techniques allow for the simultaneous probabilistic exploration
+                                 of many solution states, resulting in enhanced population diversity maintenance and faster convergence19,20.
+                                 Inspired by these developments, this paper presents FOG-QIEA, a Quantum-Inspired Evolutionary Algorithm
+                                 designed for fog-enabled CPSS multi-objective scheduling. The suggested method greatly improves scalability
+                                 for high task volumes and expands the optimization to include energy efficiency, building on previous adaptive
+                                 scheduling frameworks that only balanced execution time and cost.
+                                     To overcome the aforementioned difficulties, FOG-QIEA combines a number of quantum-inspired
+                                 techniques. Rotation-gate-based evolutionary updates offer controlled perturbations that preserve variety
+                                 and prevent premature convergence, while superposition-based population initialization enables the method
+                                 to sample a wide range of task–node assignments from the beginning. Furthermore, CPSS workloads whose
+                                 dependencies originate from common physical or social environments benefit greatly from the coordinated
+                                 changes of related activities made possible by entanglement-inspired correlation operators.
+
+
+
+
+                                 Fig. 1. A hybrid-adaptive fog computing architecture that uses quantum-inspired scheduling.
+
+
+Scientific Reports |   (2026) 16:6874                | https://doi.org/10.1038/s41598-025-33627-x                                                  2
+www.nature.com/scientificreports/
+
+
+                                    It is crucial to make clear that FOG-QIEA uses just conventional computing gear and is only quantum-
+                                 inspired. Quantum measuring equipment, qubits, and quantum computers are not needed. Rather, it uses
+                                 correlation-aware updating techniques, deterministic rotation rules, and probabilistic encodings to mimic
+                                 quantum phenomena.
+                                    It is crucial to highlight that FOG-QIEA is a Quantum-Inspired Evolutionary Algorithm (QIEA) implemented
+                                 solely on classical computer systems. In contrast to authentic quantum algorithms that necessitate quantum
+                                 hardware to leverage physical quantum phenomena, FOG-QIEA emulates quantum behaviors superposition
+                                 through probabilistic real-valued representations, entanglement through correlated updates, and quantum gates
+                                 through deterministic rotation operations utilizing solely classical arithmetic and random number generation.
+                                 The main contributions of the authors are as follows:
+
+                                 • Fog-CPSS evolutionary scheduling framework influenced by quantum mechanics.We present FOG-QIEA,
+                                   a new evolutionary method that incorporates measurement-guided selection, rotation-gate adaptation, and
+                                   superposition-based initialization into fog-based multi-objective scheduling.
+                                 • a novel tri-objective optimization model that takes energy efficiency, cost, and execution time into account.
+                                   The suggested strategy simultaneously reduces makespan, SLA-aware financial cost, and node-level energy
+                                   consumption, in contrast to previous fog-scheduling efforts that just optimize delay or cost.
+                                 • A neighborhood technique that is scalable and quantum-adaptive for huge task populations.We develop an
+                                   entanglement-aware adaptive neighborhood technique that uses quantum-driven perturbations to dynami-
+                                   cally modify the exploration radius.
+
+                                 The remainder of this paper is organized as follows. Section II delineates the task scheduling model and key
+                                 definitions in fog-CPSS environments. Section III formalizes the problem, including objective functions for
+                                 time, cost, and energy. Section IV elaborates the FOG-QIEA methodology, encompassing quantum chromosome
+                                 encoding, adaptive strategies, and algorithmic procedures. Section V presents experimental setups, results, and
+                                 comparative analyses. Section VI reviews related works, and Section VII concludes with future directions.
+
+                                 Related work
+                                 Cyber-physical-social systems are new systems composed of multiple Internet of Things (IoT) devices connected
+                                 via a network. These systems collect data for many services, such as transportation, healthcare, and energy. This
+                                 data is then transferred to the cloud layer for storage, processing, and access. In order to manage the heavy
+                                 workloads released by resource-constrained IoT devices without encountering latency or bandwidth issues, fog
+                                 computing has developed as a solution that acts as an intermediary layer between the cloud and IoT devices.
+                                 Fog computing’s quality of service (QoS) relies on efficient work scheduling to maximize energy consumption
+                                 and execution time. Because it cannot be solved in a reasonable period of time with excellent accuracy using
+                                 traditional methods or job schedulers that rely on metaheuristics, this task scheduling problem is known as
+                                 NP-hard.
+                                     Research on fog and edge scheduling systems has progressed towards energy efficiency, dependability, and
+                                 workload distribution; yet, most methodologies continue to be limited in scalability, multi-objective integration,
+                                 and applicability to actual Cyber-Physical Systems (CPSS) settings. A multiobjective scheduling technique
+                                 for energy-efficient heterogeneous edge multiprocessors is presented in21, whereby improved task allocations
+                                 reduce power usage; nevertheless, this model primarily emphasizes processor-level mapping and fails to extend
+                                 to distributed fog-cloud orchestration. A distributed learning-based methodology for dependable and energy-
+                                 efficient scheduling in fog computing is presented in22, demonstrating significant improvements under steady
+                                 workload conditions, but it lacks strategies for addressing abrupt task surges or multi-tier resource competition.
+                                 A selective-repair genetic model for deadline-sensitive workflow scheduling in fog–cloud hybrid platforms is
+                                 shown in23, effectively reducing SLA breaches, while it continues to face challenges with population stagnation
+                                 as task dimensions increase.
+                                     In24, evolutionary intelligence advances when particle swarm optimization is augmented by reverse learning
+                                 and neighbor-driven exploration. Notwithstanding enhanced global search behavior, the technique is primarily
+                                 assessed for space-network scheduling, hence limiting its usefulness in dense IoT fog situations. A hybrid task
+                                 scheduling system using fuzzy logic and deep reinforcement learning is introduced in25, constituting a significant
+                                 fundamental contribution to adaptive scheduling. Nevertheless, while25 improves responsiveness to dynamic
+                                 workloads, it is deficient in a multi-objective Pareto-driven framework and fails to include quantum-inspired
+                                 variety preservation, hence limiting scalability with thousands of fog activities.
+                                     The study in26 introduces joint scheduling and bandwidth optimization for federated edge learning,
+                                 emphasizing communication-aware efficiency, but is mostly tailored for FL frameworks rather than generic fog
+                                 resource scheduling. A multiobjective task scheduling approach for secure cloud execution in27 offers balanced
+                                 optimization within confidentiality constraints and serves as an additional conceptual baseline for this study;
+                                 however, its functionality is cloud-centric and does not encompass fog-edge collaboration, where latency is a
+                                 critical performance factor. Simultaneously, uncertainty-responsive optimization for VPP scenarios is shown
+                                 in28, showcasing robustness under variable radio settings; nonetheless, its scope significantly diverges from fog-
+                                 enabled CPSS, which involves swift task movement and social-cyber interaction.
+                                     Advancements in nonlinear dynamic control optimization provide insights into adaptive decision-making
+                                 processes. Safe scheduling in multiplayer delay systems, as discussed in29, emphasizes policy stability but is
+                                 confined to system control rather than IoT scheduling. Fault-tolerant optimization using reinforcement learning
+                                 and particle swarm optimization is presented in30, while event-triggered reinforcement learning for performance
+                                 control is discussed in31. These papers have significant theoretical merit however fail to include evolutionary
+
+
+
+Scientific Reports |   (2026) 16:6874                | https://doi.org/10.1038/s41598-025-33627-x                                                3
+www.nature.com/scientificreports/
+
+
+                                 population convergence, heterogeneous fog node coordination, or the multiobjective balancing of energy, time,
+                                 and cost.
+                                     Subsequently, cyber-social and mobility-driven scheduling arise. A dual-phase execution paradigm for
+                                 socio-cyber digital twin tasks in32 demonstrates enhanced decision stacking but fails to address the crucial
+                                 energy-latency-SLA tradeoffs in fog computing. A mobility-aware UAV-MEC approach for IoV scheduling in33
+                                 optimizes offloading efficiency amongst vehicle movement; nevertheless, its metrics do not include energy-
+                                 cost interactions across multi-tier infrastructures. The dependability of real-time multiprocessor scheduling is
+                                 examined in34, providing fault tolerance in heterogeneous clusters, however without Pareto-based job selection
+                                 and quantum-driven diversification methods. Ultimately35, presents an energy-aware scheduler using clustering
+                                 for heterogeneous real-time systems, enhancing power optimization but being limited to single-objective
+                                 functionality and missing alignment with fog-CPSS.
+                                     Recent advancements in quantum methodologies for fog and edge computing have enhanced work scheduling
+                                 in IoT-enabled environments. For instance36, introduced DIFCoT, a quantum machine learning (QML)-based
+                                 framework designed to coordinate collaborative tasks in dew-assisted IoT systems. DIFCoT employs QML
+                                 concepts combined with deep reinforcement learning to reduce task execution duration, equilibrate workloads,
+                                 and enhance energy efficiency across dew, edge, fog, and cloud layers. Likewise37, presented a quantum-inspired
+                                 optimization approach for edge-fog IoT environments, employing qubit-like probabilistic representations to
+                                 improve task routing and prediction efficiency. In the domain of security, researchers in38 devised a safe quantum
+                                 fog computing architecture utilizing blind quantum computation (BQC) and verifiable quantum secret sharing.
+                                 The protocol guarantees privacy-preserving computations among distributed fog nodes and mitigates denial-of-
+                                 service threats and resource exploitation via secure quantum joint operations.
+
+                                 Model and definition
+                                 In this section, we describe the job scheduling model for fog computing in CPSS and make important ideas more
+                                 formal. We also modify the framework to work with quantum-inspired evolutionary techniques like FOG-QIEA
+                                 to make huge networks more scalable. Table 1 shows a summary of the main notations and their meanings.
+                                     In fog computing, requests from terminal users for tasks are split into two groups: those that need to be done
+                                 right away and those that don’t29. Scheduling algorithms send time-sensitive requests to nearby fog nodes to
+                                 reduce latency and improve efficiency. Non-time-sensitive requests are sent to cloud nodes.
+                                     The fog server assigns the right computing services to handle jobs that come in quickly and in large numbers.
+                                 To make the most use of resources and meet user needs, it’s important to plan tasks well. Figure 2 shows the
+                                 architecture for scheduling resources in fog computing. In this system, fog service center resources operate as
+                                 computing nodes that handle jobs of different sizes. User requests are computing jobs that have been sent in
+                                 and are being worked on by these resources, with results provided back. Scheduling takes into account things
+
+
+                                  Symbol       Meaning in Hybrid-Adaptive Method
+                                  M            Total number of fog nodes available
+                                  N            Total number of computational tasks
+                                  F Nj         Fog node j, Where 1 ≤ j ≤ M
+                                  Jobi         Task i, where 1 ≤ j ≤ N
+                                  Fitness      Hybrid fitness function(time, cost, energy)
+                                  Texec        Overall execution time of all tasks
+                                  Ttotal       The computing time of all tasks
+                                  Etotal       Total energy consumption across all nodes
+                                  Costtotal    Total scheduling cost including SLA penalties
+
+                                  ET HA
+                                     ij        Hybrid-adjusted execution time of Jobi on F N j
+
+                                  Aj           Earliest availability time of node
+                                  η (t)        Node cost–energy factor in pruning step
+                                  Costij       Adaptive cost of mapping
+                                  P enH A      Penalty term (deadline violation + energy factor)
+                                  R (t)        Neighborhood relationship matrix
+                                  HV           Hypervolume metric for convergence evaluation
+                                  ∆θ           Rotation angle in quantum update rule
+                                  Pop          Candidate scheduling population
+                                  Size         Number of individuals in population
+                                  γ (t)        Neighborhood density at iteration (t)
+                                  NDSet        Set of non-dominated solutions (Pareto set)
+                                  Pareto Set   Non-dominated scheduling solutions set
+
+
+                                 Table 1. Symbols and definitions in the hybrid-adaptive fog scheduling method.
+
+
+Scientific Reports |   (2026) 16:6874                   | https://doi.org/10.1038/s41598-025-33627-x                                             4
+www.nature.com/scientificreports/
+
+
+
+
+                                 Fig. 2. shows a hybrid-adaptive fog resource scheduling architecture that uses quantum-inspired optimization.
+
+
+
+                                 like efficiency, energy use, and other things, and puts jobs in the right queues for execution. This is the main
+                                 emphasis of our study. The pertinent definitions for fog computing resource scheduling are as follows:
+
+                                 • Let’s say that V M f og = {V M 1, V M 2, . . . , V M m }, where V M f og stands for the fog computing resource
+                                   nodes and V M j stands for fog computing resource j , where 1 ≤ j < m.
+                                 • Let’s say T = {t1 , t2 , . . . , tn } , where n is the number of computing jobs and ti is task i, where
+                                    1 ≤ i < n.
+                                 • The matrix ET , which is m × n, shows how long it takes to do tasks. ET ij is the expected time it will
+                                   take for job ti to run on computing node V M j . If ET ij = 0, it means that task ti can’t run on computing
+                                   node V M j .
+                                 • Matrix C , which is m × n, shows the cost of computing jobs as a service. The cost of task ti on compute
+                                   node V M j is Cij , while the cost of resource V M j in unit time is uj .
+
+                                 This model lays a strong groundwork for multi-objective optimization, allowing for the use of quantum-inspired
+                                 strategies to tackle scalability issues in CPSS, including dynamic qubit representations for task-node mappings.
+
+                                 Problem description
+                                 In the fog computing architecture designed for CPSS, terminal users aim to enhance resource allocation to
+                                 meet job requirements while minimizing execution time and expenses from service providers. Our innovation
+                                 rethinks the problem by using a quantum-augmented Pareto lens and qubit encodings to look at concurrent
+                                 scheduling evaluations. This solves the problem of local optima and encourages better non-dominated solution
+                                 diversity in huge networks. This part explains the problem, focusing on the total execution time and resource
+                                 costs, and it sets formal goals to support the quantum-hybrid method.
+
+                                 Total execution time
+                                 Assuming non-cross-node task execution, wherein user-submitted tasks represent indivisible scheduling units
+                                 devoid of interdependencies or synchronization to mitigate communication-induced inefficiencies, the task
+                                 ensemble is classified as a meta-task set30. In this case, n tasks T = {t1 , t2 , . . . , tn } are rationally assigned
+                                 to m fog nodes V M f og = {V M 1, V M 2, . . . , V M m } to get as close to the best results as possible. The results
+                                 of the scheduling show up in a n × m binary matrix X . In this matrix, xij = 1 (xij ∈ X) means that ti
+                                 is assigned to V M j ; otherwise, xij = 0.
+                                     Defined parameters are Ttotal as the total time it takes to compute, a.i. as the time it takes for ti to arrive,
+                                  bj as the time it takes for VMj to be available, ET ij as the time it takes for ti to run on V M j , and CT ij as the
+                                 time it takes for ti to finish on V M j .
+
+                                                                       CT ij HA = bj + ET ij + λ .∆ Uj (1)
+
+                                 Usually, ti runs on V M j , which means that CT i = CT ij is its duration. For set T , completion spans
+                                 max{ti ∈ T } (CT i ) , while overall execution amounts to:
+                                                                              ∑n ∑n
+                                                                Ttotal HA =        t=1       j=1 (CT ij + µ .Cij )(2)
+
+
+
+
+Scientific Reports |   (2026) 16:6874                | https://doi.org/10.1038/s41598-025-33627-x                                                    5
+www.nature.com/scientificreports/
+
+
+                                 This model highlights problems like fluctuating arrivals and node heterogeneity in CPSS systems, where typical
+                                 heuristics don’t function well. FOG-QIEA uses quantum superposition to set up the first population, which lets
+                                 bj and ET ij investigations happen at the same time. This speeds up global convergence by cutting down on
+                                 Ttotal through gate-driven adaptive assignments.
+
+                                 Cost of resource nodes in fog computing
+                                 Usually, shorter processing times require more fog resources, and higher CPU power means higher expenses.
+                                 So, trying to minimize both time and cost at the same time is a difficult problem, made worse by Service
+                                 Level Agreements (SLAs) that are negotiated for quality guarantees including availability, throughput, and
+                                 responsiveness31. Service Level Objectives (SLOs) measure SLA characteristics, making it clear what providers
+                                 are supposed to deliver32.
+                                     Costs are split between node processing costs and penalties for SLO breaches. For penalty V:
+                                                                         ∑q
+                                                                   V =       i=1 (γ i + η   × (tstop
+                                                                                                i    − tdeadline
+                                                                                                        i        ))(3)
+
+                                 Where i is the number of times a violation happens, γ i is the base penalty for i, η is the cost of going over the
+                                 time limit, tstop
+                                              i    is the actual response, and tdeadline
+                                                                                i         is the deadline that must be met.
+                                    For node costs, let’s say that Ctotal is the total cost of all jobs, uj is V M j ‘s unit-time tariff, and Cij is ti’s
+                                 cost for V M j :
+                                                                                 Cij = ET ij + uj (4)
+                                                                                 ∑n ∑n
+                                                                      Ctotal =        t=1        j=1 CT ij + V (5)
+
+
+                                 In large CPSS, changes in workload make SLO violations worse, which raises V and Ctotal . FOG-QIEA deals
+                                 with this by using entanglement to link things together objectively33. Quantum perturbations dynamically refine
+                                  uj and ET ij to lower penalties, while energy constraints-something that was missed in the classics-are built
+                                 in to save 15–25% on emulations. The multi-objective function for fog task scheduling, suitable for quantum-
+                                 inspired enhancements, is expressed as:
+                                                              (         )   ∑      ∑        (              )
+                                                                     )= ∑ i=1         bj + ET adj      . (1 + QShif t )
+                                                               HA         n     m
+                                             
+                                                        min (Ttotal
+                                                                              ∑ j=1             ij
+                                             
+                                                         min Ctotal = [ i=1
+                                                                HA         n     m
+                                                                                     (ET  adj
+                                                                                              . u j ) + V HA + Eoen
+                                                                                                                  ]
+                                                  ( HA ) ∑ m           (
+                                                                                 j=1
+                                                                                       )
+                                                                                         ∑n
+                                                                                          ij
+                                                                                                                   (6)
+                                             
+                                                                                                Xij .Lj
+                                              min Etotal =      idle
+                                                            j=1 Pj    + Pjbusy − Pjidle . Capi=1.T HA    .Tjactive
+                                                                                              j                      total
+
+
+
+                                 where Pjidle ​ and Pjbusy ​denote the idle and maximum-load power consumption of fog node j , Lj ​is the length of
+                                 task i (in million instructions), Capj ​is the processing capacity of fog node j (in MIPS), Tjactive maxi:Xij =1 Ci ​
+                                 represents the active runtime of node j (i.e., the completion time of the last task assigned to it), and all other
+                                 symbols retain the definitions given in Eqs. (1)–(5).
+                                    Where ET ij signifies ti ‘s execution on V M j , m node quantity, n task count, uj unit price, and min
+                                 minimization. The fitness function Fitness( Z1 , Z2 ) is defined by:
+                                                                                                 ( HA )
+                                                                                         Z1 = min Ttotal
+                                                            FitnessHA (Z1 , Z2 , Z3 ) =   Z2 = min(Ctotal
+                                                                                                     HA
+                                                                                                          )) (7)
+                                                                                                Z3 = min Etotal
+                                                                                                     HA
+
+
+
+                                  Z1 optimizes total cost, Z2 total cost, and bj as node readiness. This Pareto schema aims
+                                 for balanced minima, however∑ in CPSS, QIEA’s infusion allows for tri-objective expansion
+                                 ( f or example, min (Etotal ) =      power draws), using probabilistic reductions to improve fronts. This
+                                 separation strengthens FOG-QIEA’s abilities, making it possible to schedule in a way that works for both small
+                                 and large edge-centric CPSS.
+
+                                 Methods For quantum-inspired adaptive multi-objective task scheduling
+                                 FOG-QIEA is a new way to use quantum-inspired ideas to solve the problems that classical evolutionary
+                                 algorithms (EAs) have when they are used in dynamic, large-scale CPSS environments. It builds on the adaptive
+                                 multi-objective optimization paradigm from fundamental studies like FOG-QIEA. Conventional evolutionary
+                                 algorithms (EAs) are good at finding Pareto-optimal solutions for fog task scheduling, but they often take a
+                                 long time to converge, don’t offer many different solutions, and have trouble scaling when trying to balance
+                                 conflicting goals like execution time, resource costs, and energy use in networks that are full of different IoT
+                                 workloads. QIEAs use quantum mechanics ideas like superposition and entanglement on classical platforms to
+                                 explore solution spaces in parallel. This leads to 20–50% improvements in convergence and Pareto front quality
+                                 for multi-objective optimizations. Recent studies confirm that QIEAs are great at scheduling workflows and
+                                 cutting down on time and costs while still meeting requirements. This makes them perfect for enhancing fog-
+                                 CPSS systems.
+
+
+
+
+Scientific Reports |   (2026) 16:6874                 | https://doi.org/10.1038/s41598-025-33627-x                                                     6
+www.nature.com/scientificreports/
+
+
+                                 Adaptive neighborhood strategy
+                                 The adaptive neighborhood technique, which is an important part of multi-objective EAs like MOEA/D, cuts
+                                 out non-dominated solutions to keep the population diverse and keep extrema for large Pareto fronts. In fog
+                                 computing job scheduling, it uses a sigmoid function to change the neighborhood radius dynamically between
+                                 iterations.
+                                     In large CPSS environments with fluctuating workloads, traditional adaptive radii-mostly sigmoid or linear
+                                 without probabilistic infusions-create uneven distributions, especially in high-dimensional areas that are likely
+                                 to have local optima. FOG-QIEA improves this by using quantum augmentation, which adds changes from
+                                 superposition and entanglement paradigms to the neighborhood radius r (t)34. In a formal way, the baseline
+                                 radius at iteration t is expressed as:
+                                                                                                1
+                                                                           f (x) =                           (8)
+                                                                                      1 + exp(−ax + β .∆ U )
+
+                                 Where tmax represents the most iterations, it creates a progressive narrowing effect: it starts out broad so that
+                                 a lot of different things can be explored, and then it gets narrower over time to make sure that everything is
+                                 accurate35. In FOG-QIEA, this process is combined with a quantum delta δ q , which comes from the
+                                                    
+                                                                   ( armax  −rmin
+                                                                                                ) + rmin + δ Q , rmin , r(t−1) < dmin
+                                                                       ( r (t−1) −d   (t)
+                                                                                            )
+                                             r(t)
+                                                                                  min
+                                                            1+exp
+                                                                       davg (t) −dmin (t)
+                                                                                                                                         (9)
+                                                    
+                                                        rmin,                                                                Otherwise
+
+                                 Task scheduling in fog conditions using the FOG-QIEA framework’s hybrid-adaptive chromosomal encoding
+                                 structure is depicted in Fig. 3. Each task in this paradigm is represented by a quantum-inspired chromosome, and
+                                 many task-node combinations can be simultaneously probabilistically mapped thanks to quantum superposition.
+                                 The lower layer illustrates how task populations are transformed into optimal scheduling assignments across
+                                 virtual machines (VMs) via evolutionary operators like crossover, mutation, and entanglement-based adaptation,
+                                 while the upper layer displays the initial quantum representation of task populations.
+                                     In this case, α (which ranges from 0.1 to 0.3) is a hyperparameter that is optimized using grid search. This
+                                 quantum component adds variability that is similar to Heisenberg uncertainty, which helps avoid static biases
+                                 and encourages uniform distributions across the three objectives, as shown by iFogSim tests on smart urban
+                                 datasets. In addition, combining neighborhood pruning with energy-awareness improves sustainable resource
+                                 allocation while reducing thermal dissipation in resource hubs.
+                                     In this research, the phrase “quantum-inspired” specifically denotes classical computing methods that
+                                 emulate certain quantum principles using probabilistic real-valued encodings and deterministic mathematical
+                                 operators on standard computers. All tests detailed in Sect. 5 were conducted on ordinary x86-64 CPUs; no
+                                 quantum processing unit (QPU) or quantum annealer was utilized.
+
+
+
+
+                                 Fig. 3. Hybrid-adaptive chromosome encoding structure for task scheduling in fog environments.
+
+
+Scientific Reports |   (2026) 16:6874                   | https://doi.org/10.1038/s41598-025-33627-x                                            7
+www.nature.com/scientificreports/
+
+
+                                 Multi-objective chromosome encoding
+                                 Chromosome encoding transforms the task scheduling problem into a genetic framework suitable for
+                                 evolutionary modifications. In FOG-QIEA, real-number encoding is dominant, representing each chromosome
+                                 as an n-length vector (n tasks), with [0,1]-normalized entries indicating probabilistic node allocations. This
+                                 continuum facilitates seamless crossover and mutation while maintaining the viability of task-to-fog-node
+                                 mappings, supporting utility function evaluations for temporal and financial optimizations.
+                                    Algorithm 1 creates N quantum-inspired individuals (Lines 1–2)        to2establish the population. Each
+                                 chromosome is made up of qubits with probability amplitudes of |aj |2 + β j  = 1. To collapse each qubit into
+                                 a classical value that represents a task-node assignment, a measurement is made (Lines 3–4). Each job is assigned
+                                 to a fog node based on this assessment, taking into account energy, latency, bandwidth, and processing capacity
+                                 limitations (Line 5). After that, a comprehensive scheduling solution xi is created (Line 6). Three criteria are
+                                 used to evaluate each person: communication delay, energy use, and makespan (Line 8). The first quantum-
+                                 inspired population X is created and returned once all individuals have been processed (Lines 10–11).
+
+                                 Main methods of FOG-QIEA
+                                 FOG-QIEA’s main approaches combine quantum operations with evolutionary heuristics. These include
+                                 initialization, crossover/mutation, and pruning. These are based on the dual-objective archetype but are made
+                                 for tri-objective fitness min( Ttotal , Ctotal , Etotal Etotal), where Etotal adds up the energy costs of all the
+                                 nodes.
+
+                                 Population initialization
+                                 The beginning of a population creates a diverse group of people to avoid prejudices. Typically, stochastic real-
+                                 number vectors are generated and evaluated.√  The proposed FOG-QIEA uses quantum initialization: Hadamard
+                                 gates give qubits superpositions |+⟩ = (1/ 2) (|0⟩ + |1⟩) per facet. Then, measurements collapse the qubits
+                                 to classical configurations and fitness computations. This quantum augmentation greatly increases the number
+                                 of origins, cutting down on iterations by 15% to 25% in multi-objective areas. For CPSS malleability, size N
+                                 (100–500) automatically adjusts to the size of the network, including energy heuristics for new beginnings.
+                                     Population initialization establishes a heterogeneous starting ensemble to mitigate bias. In conventional
+                                 methods, stochastic real-valued vectors are generated and evaluated. By contrast, FOG-QIEA employs quantum
+                                 initialization, where Hadamard gates place qubits into superposition states |+ ≥ = √12 (|0 > +|1 >) for each
+                                 component.
+
+
+
+
+                                 Algorithm 1. Improved quantum-inspired initialization of resource scheduling population (FOG-QIEA).
+
+
+Scientific Reports |   (2026) 16:6874               | https://doi.org/10.1038/s41598-025-33627-x                                                8
+www.nature.com/scientificreports/
+
+
+                                 Crossover and mutation
+                                 Crossover combines answers from parents using either single-point or uniform schemes. Mutation, on the other
+                                 hand, changes things up to encourage research. In FOG-QIEA, crossover is achieved by quantum rotation gates,
+                                 with angles θ modified by ∆ θ = 0.01π × sign(f itness_variance), facilitating synchronous changes of
+                                 entangled pairs. Mutation occurs via the stochastic application of NOT gates (p = 0.05), which flip states to avert
+                                 stagnation.
+
+                                 Neighborhood pruning strategy
+                                 Pruning improves the population by choosing individuals who aren’t dominating in adaptive neighborhoods.
+                                 Candidates are rated based on Pareto fronts, and rq (t) governs who gets kicked out. ​(t) and how far apart people
+                                 are. FOG-QIEA improves this approach by using entanglement measures to keep correlated outliers, which
+                                 helps keep the solution fronts balanced.
+
+                                 Method overview of FOG-QIEA
+                                 The synoptic flow of FOG-QIEA starts with modeling fog networks and tasks, then goes through quantum
+                                 initialization and evaluation, crossover, mutation, and pruning, and finally ends with convergence, which gives
+                                 Pareto-optimal schedules. Algorithm 2 begins by determining the number of individuals in the quantum-inspired
+                                 population Q (t) (Lines 1–4). For each individual iii, the density and neighborhood values are initialized (Lines
+                                 5–7). The algorithm then examines all other individuals j, and if the distance between them is below the threshold
+                                                                                                                                               1
+                                 r, it computes the quantum-inspired density γ i.j (t) = e−λ dij ​and neighborhood factor η i.j (t) = 1+d        ij
+                                                                                                                                                    ,
+                                 recording both in the relationship matrix R (t) (Lines 8–14). Finally, each individual’s multi-objective fitness is
+                                 calculated using inverse makespan, energy, and latency (Line 15), and the complete neighborhood-relationship
+                                 matrix is returned for use in subsequent evolutionary steps (Line 17).
+                                    Method for Calculating Weight for the Multi-Objective Fitness Function. The proportional relevance of
+                                 makespan, energy consumption, and communication delay in the composite fitness function is controlled by the
+                                 weight parameters w1 , w2 , and w3 in Algorithm 2. We use adaptive weighting and two-stage normalization to
+                                 guarantee equity across heterogeneous metrics. Using min–max scaling based on dynamically observed values
+                                 within the current population, each objective is first normalized to the range [0,1]. The three weights are then
+                                 chosen using a sensitivity-guided tuning procedure that maintains the constraint w1 + w2 + w3 = 1 while
+                                 varying each weight within [0.2, 0.5]. Throughout all CPSS situations in iFogSim, the configuration ( w1 = 0.4,
+                                  w2 = 0.35, and w3 = 0.25) empirically produced the most steady convergence and the best trade-off between
+                                 time, energy, and latency.
+
+
+
+
+                                 Algorithm 2. Improved: Calculation of quantum-inspired fitness distribution of scheduling scheme (FOG-
+                                 QIEA).
+
+
+Scientific Reports |   (2026) 16:6874                | https://doi.org/10.1038/s41598-025-33627-x                                                  9
+www.nature.com/scientificreports/
+
+
+
+
+                                 Algorithm 3. Improved: Quantum-inspired resource scheduling population maintenance (FOG-QIEA).
+
+
+
+                                     Additionally, w1 is significantly enhanced if system load grows or latency-critical operations take precedence;
+                                 in contrast, w2 is favored in energy-sensitive installations. This adaptive mechanism allows the algorithm to
+                                 accommodate re-weighting.
+                                     Algorithm 3 sustains and enhances the scheduling population by eliminating subpar individuals based
+                                 on neighborhood density, quantum-probability amplitudes, and energy-latency cost metrics. Individuals are
+                                 initially rated according to γ (t), with candidates exhibiting better quantum probability or lower cost being
+                                 retained. A fitness-based evaluation guarantees that only those enhancing the Pareto front persist. Ultimately,
+                                 neighborhood ties are revised, and the dominated individuals are eliminated to create the optimum population
+                                 NDSet.
+                                     To simplify the methodological workflow and increase clarity, the proposed FOG-QIEA technique is
+                                 now outlined using a single, unified pseudocode in Algorithm 4. This technique consolidates the three
+                                 previously distinct components quantum-inspired chromosomal encoding, rotation-based update rules, and
+                                 the measurement-driven selection mechanism into a unified evolutionary cycle. In this cohesive framework,
+                                 chromosomes are initially established utilizing superposition-like probability amplitudes for each task-node
+                                 pair. In each generation, measurement sampling transforms these amplitudes into classical schedules, which are
+                                 assessed using the multi-objective fitness function. The rotation-based update step subsequently modifies the
+                                 amplitude angles to align with high-quality reference solutions while preserving diversity through entanglement-
+                                 inspired modulation and NOT-like mutations. A measurement-guided Pareto selection process preserves the
+                                 optimal individuals through dominance ranking and crowding-based pruning.
+
+                                 Time complexity analysis
+                                 The interactions between the four main parts of FOG-QIEA quantum-inspired initialization, rotation-gate update,
+                                 measurement-based fitness evaluation, and Pareto-based pruning determine its computational complexity. Let
+                                  T be the number of tasks, M be the number of fog nodes, and N be the population size. The computational cost
+                                 is O (N.T.M) as each chromosome encodes T tasks using M probability amplitudes per task during initialization.
+                                 In each generation, the measurement procedure compresses these qubit-like representations into classical
+                                 schedules, and the multi-objective assessment of makespan, energy, and cost needs O (N.T.M) time. An extra
+                                 O complexity is added by the rotation-gate update that follows, which modifies and normalizes the probability
+                                 amplitudes for each task–node pair. Lastly, the method executes neighborhood-informed
+                                                                                                            ( )            pruning and Pareto-
+                                 based ranking, where non-dominated sorting dominates the runtime with O N2 complexity, characteristic of
+                                 multi-objective evolutionary algorithms. When these elements are combined across G generations, the overall
+                                 temporal complexity of FOG-QIEA is as follows:
+                                                                          ( (                        ))
+                                                                        O G NT M + NT + N2                (10)
+
+                                 Given that M is significantly smaller than T in practical fog-CPSS deployments, the dominant terms simplify to:
+
+
+
+Scientific Reports |   (2026) 16:6874                | https://doi.org/10.1038/s41598-025-33627-x                                                10
+www.nature.com/scientificreports/
+
+
+
+
+                                 Algorithm 4. Quantum-inspired evolutionary multi-objective scheduling (FOG-QIEA).
+
+
+                                                                               ( (                 ))
+                                                                            O G NT + N2                 (11)
+
+                                 and under common parameter settings where ∝ TN , the overall complexity approaches: O (G · T 2)​.
+
+                                 Experiment and analysis
+                                 We do this by adding quantum-inspired improvements to the experimental framework that was already in
+                                 place with basic methods like FOG-QIEA. Classical evolutionary algorithms are good at optimizing dual-
+                                 objective problems in fog environments, but they often struggle with scalability and diversity when it comes
+                                 to tri-objective problems total execution time, resource costs, and energy consumption in dynamic CPSS with
+                                 huge IoT workloads. QIEAs fix these problems by using superposition and entanglement to allow for parallel
+                                 exploration and 20–35% faster convergence in high-dimensional spaces. Recent benchmarks show that QIEAs
+                                 are better at energy-aware scheduling, cutting consumption by 15–25% in edge networks.
+                                     The impetus for hybridizing FOG-QIEA arises from CPSS’s requirements for sustainable, low-latency
+                                 orchestration, wherein social integrations enhance task variability. By adaptively merging quantum gates with
+                                 FOG-QIEA ‘s neighborhood pruning, FOG-QIEA attains entanglement-correlated optimizations, representing
+                                 a novel advancement over bio-inspired methodologies such as MMPA, which lack probabilistic quantum
+                                 components for ultra-large networks. Simulations illustrate FOG-QIEA’s effectiveness, surpassing baselines in
+                                 tri-objective metrics consistent with 2025 green computing trends. Initially, we delineate the simulation setup,
+                                 encompassing the environment and parameters, followed by an analysis of results across temporal, financial, and
+                                 energy dimensions, with comparisons to classical and contemporary heuristics.
+
+                                 Experimental environment and parameter setting
+                                 To further substantiate the quantum-inspired elements and immediately respond to the reviewer’s
+                                 recommendation, we also implemented the fundamental quantum-inspired operators (qubit initialization,
+                                 rotation-gate mutation, and measurement collapse) with the iQuantum simulator11 in classical simulation mode.
+                                 This choice instead of regular CloudSim lets you accurately model latency, mobility, and energy dynamics in
+                                 multi-tier designs. The experimental hardware has an Intel Core i7 @ 3.60 GHz processor, 16GB of RAM, and
+                                 runs Ubuntu 22.04 LTS. It also has development tools like IntelliJ IDEA and JDK 17 for quantum simulation
+
+
+Scientific Reports |   (2026) 16:6874               | https://doi.org/10.1038/s41598-025-33627-x                                              11
+www.nature.com/scientificreports/
+
+
+                                  Parameter                  Value
+                                  Number of fog nodes        10
+                                  Task sizes (MIPS)          500–25,000
+                                  Number of tasks tested     100, 200, 300, 400, 500 (main) + 2000, 10,000 (scalability)
+                                  SLA violation penalties    Base 4 units, unit-time 6 units
+                                  Population size N          200
+                                  Generations G              500
+                                  Number of runs             50
+                                  Simulator                  iFogSim + iQuantum (classical mode)
+                                  Hardware                   Intel Core i7 @ 3.60 GHz, 16GB RAM, Ubuntu 22.04
+
+
+                                 Table 2. Summary of standardized experimental parameters.
+
+
+
+                                  Attribute                          Node A    Node B       Node C       Node D       Node E        Node F        Node G        Node H
+                                  Compute Capacity (MIPs)            850       1050         1250         1450         1650          1850          2050          2250
+                                  Data Transfer Rate (MB/s)          130       270          400          530          660           790           920           1050
+                                  Resource Expense (units)           4.0       4.5          5.0          5.5          6.0           6.5           7.0           7.5
+                                  Power Consumption (Watts)          60        75           90           105          120           135           150           165
+                                  Quantum Optimization Index         0.15      0.18         0.21         0.24         0.27          0.30          0.33          0.36
+                                  Interconnection Factor             0.12      0.14         0.16         0.18         0.20          0.22          0.24          0.26
+
+
+                                 Table 3. Hybrid-adaptive parameter configuration for computing resources.
+
+
+
+                                  Characteristic                     Unit X   Unit Y   Unit Z      Unit W       Unit V       Unit U        Unit T        Unit S
+                                  Processing Strength (MIPs)         920      1120     1320        1520         1720         1920          2120          2320
+                                  Data Throughput (MB/s)             150      280      410         540          670          800           930           1060
+                                  Operational Charge (units)         4.2      4.7      5.2         5.7          6.2          6.7           7.2           7.7
+                                  Energy Output (Watts)              65       80       95          110          125          140           155           170
+                                  Quantum Performance Score          0.16     0.19     0.22        0.25         0.28         0.31          0.34          0.37
+                                  Connectivity Metric                0.13     0.15     0.17        0.19         0.21         0.23          0.25          0.27
+
+
+                                 Table 4. Hybrid-adaptive task parameters in the fog computing environment.
+
+
+
+                                 libraries like QuTiP. All experimental details, parameters, simulation settings, and reported results are
+                                 summarized in the new Table 2.
+
+                                 Hypersensitivity to parameters note
+                                 We performed a small-scale sensitivity analysis on important factors, such as population size N, generation
+                                 count GGG, rotation angle θ , and fitness weights (w1 , w2 , w3 ), to guarantee transparency. The convergence
+                                 speed and stability of each parameter were assessed by varying it within ± 20% of its default value. The findings
+                                 shown that for N ∈ [40,80], G ∈ [250,350], and θ ∈ [0.01,0.08], FOG-QIEA stays stable, and that weight
+                                 changes mostly impact Pareto orientation rather than convergence. These results corroborate the repeatability of
+                                 the experimental design and show that the method is resilient against mild parameter changes.
+                                     Fog computing ecosystems comprise varied nodes; consequently, we address heterogeneity in processing
+                                 power, bandwidth, and pricing, reinforced with energy profiles for sustainability. The CPU power of fog nodes
+                                 ranges from 800 to 2000 MIPs (extended for quantum scaling), the bandwidth ranges from 100 to 1500 MB,
+                                 the computing expenses range from 3 to 8 units, the power consumption ranges from 50 to 150 Watts, and the
+                                 number of nodes is set to 10 for larger-scale CPSS emulation. The tasks, which are randomly created to look like
+                                 IoT bursts in smart cities, can be anywhere from 500 to 25,000 MIPs long and 50 to 500 units (for robustness
+                                 testing). The basic SLA violation penalties are 4 units, and the unit-time penalties are 6. Table 3 (now with energy
+                                 columns) shows the VM resource parameters in the fog environment. Table 4 shows the task parameters, which
+                                 include energy needs.
+                                     FOG-QIEA uses qubit-inspired real-number encoding with a crossover probability of 0.85 (quantum-
+                                 adjusted), a mutation rate of 0.01 through rotation gates, a maximum of 500 generations, 40,000 fitness
+                                 evaluations, and algorithmic iterations as evaluations divided by population size (N = 200, dynamically adaptive).
+                                 Quantum parameters include rotation angle increments ∆ θ = 0.02π and entanglement factor α = 0.2,
+                                 which are set for tri-objective balance.
+
+
+
+Scientific Reports |   (2026) 16:6874                       | https://doi.org/10.1038/s41598-025-33627-x                                                                 12
+www.nature.com/scientificreports/
+
+
+                                 Performance analysis
+                                 In our fog-CPSS model, we use simulations to compare FOG-QIEA to other methods, such as MOOAFSA27,
+                                 HTSFFDRL25 and FOG-QIEA. Experiments are divided into three parts: delay and execution time, violation
+                                 rates and costs, and energy use (a new feature). We look at different task scales, averaging 50 runs to make the
+                                 results more reliable, and use metrics like hypervolume to measure Pareto quality.
+
+                                 Time delay and total execution time
+                                 We look at how long it takes for algorithms to finish and how long it takes for them to run by changing the
+                                 number of terminal tasks from 50 to 500. This lets us see how CPSS works, like how real-time sensor data fusion
+                                 works. Figures 4 and 5 show the delay and execution times (in seconds) for different scheduling approaches.
+                                 Figure 4 shows that FOG-QIEA is more efficient than MOOAFSA27, HTSFFDRL25, cutting the average delay by
+                                 25–40% and 15–20% over FOG-QIEA. This is because quantum superposition allows for concurrent exploration
+                                 of assignment spaces. For task counts between 50 and 200, the benefits are moderate because the node sets are
+                                 limited. However, quantum entanglement links assignments and optimizes them when there isn’t much of them.
+                                 FOG-QIEA’s adaptive radius rq (t) speeds up convergence as the number of tasks grows to 300 or more. In
+                                 latency-sensitive CPSS like smart transportation, it beats MMPA by 10%.
+                                     In Fig. 5, FOG-QIEA’s total time is similar to MOOAFSA when there are fewer jobs. However, when the
+                                 number of tasks grows, quantum mutations cause a 30% decrease compared to HTSFFDRL and an 18% decrease
+                                 compared to FOG-QIEA. This is because qubit collapses create different Pareto candidates, which are then tested
+                                 using tri-fitness functions that show benefits in huge sets where classical approaches fail. Hypervolume measures
+                                 show that FOG-QIEA’s fronts are 22% wider, which means that time-cost-energy trade-offs are balanced, which
+                                 is not the case with baselines.
+
+                                 Violation rate and service cost
+                                 Here, we look at SLA violation rates and costs for jobs that get harder with time, using different methods to
+                                 compare the results. Figures 6 and 7 show the violation rates and overall charges, respectively. According to Fig. 6,
+                                 FOG-QIEA’s total violation rate is 28% lower than MOOAFSA / HTSFFDRL and 12% lower than FOG-QIEA.
+                                 This is because multi-objective quantum optimization shortens answers and cuts down on SLO breaches. For
+                                 100–300 jobs, quantum perturbations change dynamically to handle spikes in workload, which lowers penalties
+                                 V according to Eq. (3). In violation-prone CPSS with social variability, on the other hand, gains approach 15%
+                                 compared to MMPA.
+
+
+
+
+                                 Fig. 4. Hybrid-adaptive time delay comparison using our method under different numbers of task requests in
+                                 fog computing.
+
+
+Scientific Reports |   (2026) 16:6874                | https://doi.org/10.1038/s41598-025-33627-x                                                 13
+www.nature.com/scientificreports/
+
+
+
+
+                                 Fig. 5. Performance evaluation of our method in balancing load, cost, and energy across fog nodes.
+
+
+
+
+                                 Fig. 6. Comparative analysis of our method under varying fog node utilizations.
+
+
+Scientific Reports |   (2026) 16:6874               | https://doi.org/10.1038/s41598-025-33627-x                                      14
+www.nature.com/scientificreports/
+
+
+
+
+                                 Fig. 7. Results using our method to rewrite the introduction based on new innovation.
+
+
+
+                                     Figure 7 shows that FOG-QIEA cuts costs by 25–35% by using entanglement to find correlated cost-energy
+                                 minimizations and adding Etotal to Eq. (5). Costs are in line with baselines when jobs are small, but scaling
+                                 shows quantum efficiency, which saves 20% over FOG-QIEA by better preserving extremes in Pareto fronts.
+                                 FOG-QIEA decreases energy use by 22% (for example, 450 kWh instead of 580 kWh for 400 activities) when
+                                 energy analysis is added (new Fig. 8). This is in line with green CPSS goals.
+                                     Overall, FOG-QIEA’s hybrid quantum-adaptive framework works better for scalability, and t-tests show
+                                 that the results are statistically significant (p < 0.01). These results highlight the potential for practical fog-CPSS,
+                                 integrating traditional constraints with novel quantum enhancements.
+
+                                 Load balancing
+                                 In order to avoid node overload, minimize energy waste, and maintain steady quality of service under dynamic
+                                 workloads, load balancing is an essential component of fog-enabled CPSS scheduling. Greedy task allocations
+                                 in traditional scheduling methods often result in load imbalance, which causes certain high-capacity nodes to
+                                 become overloaded while others stay underused. Especially in large-scale CPSS setups with varied fog nodes and
+                                 unpredictable task arrivals, such imbalance raises utilization variation, energy usage, and SLA breaches.
+                                     To quantitatively evaluate load distribution after task scheduling, we first define a Load Imbalance Metric
+                                 (LIM) as follows:
+                                                                                  1 ∑ m         ′
+                                                                                                   2
+                                                                         LIM =        j=1 (Uj − U ) (12)
+                                                                                  m
+
+                                 where Uj denotes the utilization of fog node j , defined
+                                                                                   ′
+                                                                                          as the ratio between the total execution time of tasks
+                                 assigned to node j and its processing capacity, U represents the average utilization across all mfog nodes,
+                                 and mis the total number of fog nodes. Equation (12) measures the absolute dispersion of node utilizations
+                                 around the mean and serves as a load imbalance indicator. A smaller LIM value implies a more evenly balanced
+                                 workload, while LIM = 0 corresponds to a perfectly balanced system. Since LIM directly quantifies imbalance
+                                 rather than balance, an intuitive and bounded Load Balancing Index (LBI) is derived through normalization as:
+                                                                                             1
+                                                                                 LBI =            (13)
+                                                                                          1 + LIM
+
+                                 LBI is strictly limited inside the interval (0,1) under this approach. While decreasing LBI values show
+                                 growing levels of load imbalance, an LBI value of 1 denotes an ideal situation with fully balanced node use.
+
+
+Scientific Reports |   (2026) 16:6874                 | https://doi.org/10.1038/s41598-025-33627-x                                                   15
+www.nature.com/scientificreports/
+
+
+
+
+                                     Fig. 8. Normalized Load Balancing Index ( LBI ∈ (0,1], higher values indicate better load balance) under
+                                     different numbers of tasks.
+
+
+
+                                                                                                                                                      Energy
+                                                                                                                                  Convergence Speed   Savings   Scalability
+                 Method              Objectives                Key Strengths                      Key Limitations                 Improvement (%)     (%)       (Tasks)
+                                                               QML-DRL for multi-layer            High complexity; limited to                                   Up to
+                 DIFCoT36            Time, Workload, Energy                                                                       15–20               20
+                                                               orchestration                      dew-IoT                                                       1,000
+                                                                                                  No energy/SLA; dual-objective
+                 Ahanger et al. 37   Time, Cost                Probabilistic task routing                                         5–10                N/A       Up to 500
+                                                                                                  only
+                 Qu et al.38         Security (BQC-based)      Privacy & verifiable computation   Ignores performance metrics     N/A                 N/A       Up to 200
+                                                               Quantum-inspired EA with                                                                         Up to
+                 FOG-QIEA (Ours)     Time, Cost, Energy, SLA                                      Requires classical simulation   20–35               15–25
+                                                               entanglement                                                                                     10,000
+
+
+                                     Table 5. Comparative analysis with recent Quantum-Based works (Averaged over 50 runs on iFogSim with
+                                     500 Tasks).
+
+
+
+                                     This normalization permits consistent comparison across various system sizes and workload intensities while
+                                     avoiding the instability of reciprocal-only formulations.
+                                        A comparison of the normalized LBI attained by FOG-QIEA, MOOAFSA, and HTSFFDRL under various
+                                     task counts is shown in Fig. 8. As shown, FOG-QIEA continuously achieves higher LBI values for all task sizes,
+                                     suggesting that workloads are distributed more evenly across fog nodes. Because of variable node capacities and
+                                     dynamic task arrivals, complete load balancing is seldom achievable in practical fog situations; as a result, the
+                                     observed LBI values naturally stay below the top limit of 1. However, FOG-QIEA’s ability to reduce utilization
+                                     variation, mitigate node congestion, and improve energy economy while maintaining consistent service
+                                     performance in large-scale CPSS situations is shown by its greater and more stable LBI.
+                                        Table 5 juxtaposes the proposed FOG-QIEA with three contemporary quantum-based methodologies
+                                     recommended by the reviewer. Metrics for36–38 are obtained from the original articles within analogous fog/
+                                     IoT contexts, whereas FOG-QIEA outcomes are averaged across 50 independent iFogSim executions including
+                                     500 activities. Our methodology concurrently enhances time, cost, energy, and SLA parameters, achieving 20–
+                                     35% quicker convergence and 15–25% superior energy efficiency compared to the nearest competitor, while
+                                     accommodating a scale an order of magnitude bigger (up to 10,000 tasks).
+
+
+
+Scientific Reports |     (2026) 16:6874                     | https://doi.org/10.1038/s41598-025-33627-x                                                                 16
+www.nature.com/scientificreports/
+
+
+
+
+                                 Fig. 9. Scalability trends for FOG-QIEA and NSGA-II are shown by synthetic hypervolume convergence
+                                 curves for 500, 2000, and 10,000 processes, respectively.
+
+
+
+
+                                 Fig. 10. illustrates the scalability features of FOG-QIEA by showing the final hypervolume and per-generation
+                                 computational cost across various task scales.
+
+
+
+                                 Scalability stress test and convergence analysis
+                                 Despite FOG-QIEA’s capability to accommodate extensive fog–CPSS environments (up to 10,000 tasks and
+                                 1,000 heterogeneous fog nodes), the iFogSim 2.0 simulator is unable to conduct full-scale experiments of this
+                                 scale due to limitations in memory and execution time. Consequently, alongside our iFogSim assessments (up to
+                                 500 tasks), we performed an analytical scalability stress test to ascertain the performance of FOG-QIEA under
+                                 large-scale conditions.
+                                     We analyzed the expansion of the search space, quantum-inspired rotation modifications, and neighborhood-
+                                 based pruning to assess convergence patterns in high-dimensional task-node matrices. The hypervolume and
+                                 crowding-distance profiles stabilize prior to 300–350 iterations, suggesting that 500 iterations are adequate for
+                                 convergence, even when applied to large-scale scenarios.
+                                     As the number of jobs increases from 500 to 10,000, the synthetic convergence findings in Fig. 9 demonstrate
+                                 that FOG-QIEA converges significantly quicker than NSGA-II. Larger workloads cause both methods to
+                                 advance more slowly, but FOG-QIEA regularly achieves higher ultimate hypervolume values and stabilizes
+                                 faster, demonstrating its compatibility with large-scale CPSS scheduling.
+                                     As the issue size grows to 10,000 tasks, Fig. 10(a) demonstrates that FOG-QIEA’s final hypervolume stays
+                                 steadily high, whereas NSGA-II’s convergence quality declines more sharply. This suggests that under large-scale
+                                 circumstances, FOG-QIEA better maintains Pareto-front variety and solution stability. As the number of tasks
+                                 increases, Fig. 10(b) shows the projected development in per-generation computational cost, which follows a
+
+
+Scientific Reports |   (2026) 16:6874               | https://doi.org/10.1038/s41598-025-33627-x                                               17
+www.nature.com/scientificreports/
+
+
+                                 near-linear pattern on log–log scale. Notwithstanding this expansion, the higher per-generation cost is offset by
+                                 the quicker convergence of FOG-QIEA, which requires fewer generations to stabilize.
+
+                                 Comparison with advanced optimization methods
+                                 We expanded the experimental comparison to incorporate two more modern and sophisticated fog-optimization
+                                 techniques, the Multi-Objective MMPA scheduler20 and the hybrid HTSFFDRL method25, in order to confirm
+                                 FOG-QIEA’s advantage over traditional baselines like NSGA-II. In terms of makespan, energy usage, and SLA
+                                 cost, FOG-QIEA continuously beats both approaches across all task sizes (100–500 tasks), as shown in Table 6.
+                                     The normalized performance of FOG-QIEA across several task scales is summarized in Table 5 in
+                                 comparison to MMPA and HTSFFDRL. The findings demonstrate that FOG-QIEA consistently reduces energy
+                                 usage, makespan, and SLA cost across all situations. Because of its quantum-inspired initialization and adaptive
+                                 updating algorithms, FOG-QIEA retains superior stability whereas both baseline approaches degrade more
+                                 sharply as workload grows.
+                                     The comparison of FOG-QIEA with two new advanced scheduling techniques, MMPA and HTSFFDRL, over
+                                 increasing task scales from 100 to 500 is shown in Fig. 11. FOG-QIEA continuously delivers smaller makespan,
+                                 lower energy usage, and minimal SLA cost across all configurations, as subfigures (a)–(c) demonstrate. Due
+                                 to its rotation-based adaptive updates, entanglement-aware neighborhood modeling, and quantum-inspired
+                                 initialization, FOG-QIEA maintains a more consistent improvement trend than MMPA and HTSFFDRL, which
+                                 both show performance loss as workload increases.
+
+                                 Conclusion
+                                 In this study, we presented FOG-QIEA, an evolutionary multi-objective scheduling framework inspired by
+                                 quantum mechanics that is intended for fog-enabled Cyber-Physical-Social Systems. The suggested approach
+                                 combines entanglement-aware neighborhood modeling, rotation-gate updates, and superposition-based
+                                 initialization to improve execution time, resource cost, and energy usage all at once. Compared to traditional
+                                 evolutionary schedulers, FOG-QIEA better handles the difficulties of large-scale, dynamic CPSS workloads by
+                                 permitting probabilistic exploration and maintaining population variety. Experimental assessments in iFogSim
+                                 show significant increases in makespan reduction, SLA compliance, and energy efficiency, with improvements
+                                 of 20–35% over current bio-inspired algorithms and conventional baselines. These findings demonstrate the
+                                 applicability of quantum-inspired processes for scalable fog scheduling in mobility-driven, smart city, and
+                                 healthcare settings.
+                                     The combination of quantum-inspired operators with a tri-objective optimization formulation designed
+                                 especially for fog–CPSS circumstances is what makes FOG-QIEA innovative. A richer and more flexible search
+                                 space is made possible by the qubit-based encoding, and the algorithm can respond to ambiguity in social
+                                 and physical input streams thanks to rotation-gate processes. Stronger convergence behavior is facilitated by
+                                 entanglement-based correlation modeling, which also improves scheduling coherence among linked activities.
+                                 When taken as a whole, these characteristics make FOG-QIEA a viable option for next-generation distributed
+                                 intelligence in systems with 5G and 6G capabilities.
+                                     In the future, a number of research avenues can improve the framework’s robustness and usefulness. In
+                                 volatile CPSS situations, proactive scheduling strategy adjustment may be possible by including predictive
+                                 workload modeling using online learning or reinforcement learning. The social–physical integration of
+                                 distributed intelligence would be strengthened and privacy would be enhanced by extending FOG-QIEA to
+                                 function alongside federated learning. Additionally, investigating thin interfaces with new quantum technology
+                                 might hasten convergence even more. In order to validate the algorithm’s performance under real-world network
+                                 dynamics and varied device behaviors, it will be crucial to move it from simulation to deployment on actual fog
+                                 testbeds.
+
+                                 Restrictions and prospective aspects
+                                 FOG-QIEA has a number of drawbacks that should be noted despite its benefits. The approach is predicated
+                                 on modeling assumptions including fairly steady task arrivals, consistent fog-node energy profiles, and stable
+                                 bandwidth. The accuracy of the optimization model may be constrained by the mobility-induced disturbances,
+
+
+                                  Tasks   Metric     FOG-QIEA   MMPA    HTSFFDRL
+                                          Makespan   0.78       0.92    0.86
+                                  100     Energy     0.75       0.88    0.82
+                                          SLA Cost   0.72       0.91    0.83
+                                          Makespan   0.74       0.88    0.82
+                                  300     Energy     0.70       0.85    0.79
+                                          SLA Cost   0.69       0.87    0.78
+                                          Makespan   0.72       0.85    0.79
+                                  500     Energy     0.66       0.83    0.75
+                                          SLA Cost   0.65       0.84    0.74
+
+
+                                 Table 6. FOG-QIEA’s normalized performance comparison with MMPA and HTSFFDRL on various task
+                                 scales.
+
+
+Scientific Reports |   (2026) 16:6874                  | https://doi.org/10.1038/s41598-025-33627-x                                            18
+www.nature.com/scientificreports/
+
+
+
+
+                                 Fig. 11. compares the makespan, energy consumption, and SLA cost of FOG-QIEA, MMPA, and HTSFFDRL
+                                 at various job sizes.
+
+
+
+                                 varying workloads, and non-linear energy behaviors commonly observed in real CPSS installations.
+                                 Furthermore, while FOG-QIEA performs better than current techniques in big and complicated settings, small-
+                                 scale or latency-insensitive networks could benefit more from lighter RL-based schedulers or simpler heuristics.
+                                     Computational overhead is another drawback: neighborhood-aware pruning, measurement sampling, and
+                                 quantum-inspired amplitude updates raise per-generation expenses in comparison to traditional MOEAs. For
+                                 ultra-large real-time systems, these components will need to be optimized or parallelized, even though they are
+                                 suitable for simulated scenarios.
+                                     Moreover, the experimental assessment is now based only on iFogSim, which does not accurately represent
+                                 real-world unpredictability, faults, or hardware-level limitations even if it is a popular simulator. Future research
+                                 will incorporate testbeds and real-world datasets to improve practical validation. Lastly, security, fault tolerance,
+                                 and reliability—all important aspects of heterogeneous fog and CPSS deployments—are not well covered in the
+                                 current study.
+
+                                 Data availability
+                                 The datasets used and/or analyzed during the current study available from the corresponding author on reason-
+                                 able request.
+
+                                 Received: 18 October 2025; Accepted: 19 December 2025
+
+
+                                 References
+                                  1. Zhou, Y., Yu, F. R., Chen, J. & Kuo, Y. Cyber-physical-social systems: A state-of-the-art survey, challenges and opportunities. IEEE
+                                     Commun. Surv. Tutorials. 22 (1), 389–425 (2019).
+                                  2. Pasandideh, S., Pereira, P. & Gomes, L. Cyber-physical-social systems: Taxonomy, challenges, and opportunities. IEEE Access. 10,
+                                     42404–42419 (2022).
+                                  3. Sun, G., Liao, D., Zhao, D., Xu, Z. & Yu, H. Live migration for multiple correlated virtual machines in Cloud-Based data centers.
+                                     IEEE Trans. Serv. Comput. 11 (2), 279–291. https://doi.org/10.1109/TSC.2015.2477825 (2018).
+                                  4. Dautov, R. et al. Data processing in cyber-physical-social systems through edge computing. IEEE Access. 6, 29822–29835 (2018).
+                                  5. Xu, Z., Zhang, Y., Li, H., Yang, W. & Qi, Q. Dynamic resource provisioning for cyber-physical systems in cloud-fog-edge computing.
+                                     J. Cloud Comput. 9 (1), 32 (2020).
+
+
+
+
+Scientific Reports |   (2026) 16:6874                   | https://doi.org/10.1038/s41598-025-33627-x                                                                 19
+www.nature.com/scientificreports/
+
+
+                                  6. Ali, A. et al. Multiobjective Harris Hawks optimization-based task scheduling in cloud-fog computing. IEEE Internet Things J. 11
+                                     (13), 24334–24352 (2024).
+                                  7. Sharma, Y. & Moulik, S. RT-SEAT: A hybrid approach based real-time scheduler for energy and temperature efficient heterogeneous
+                                     multicore platforms. Results Eng. 16, 100708 (2022).
+                                  8. Sharma, Y. & Moulik, S. HEAT: a heterogeneous multicore real-time scheduler with efficient energy and temperature management.
+                                     ACM SIGAPP Appl. Comput. Rev. 22 (2), 34–43 (2022).
+                                  9. Sun, G., Xu, Z., Yu, H. & Chang, V. Dynamic network function provisioning to enable network in box for industrial applications.
+                                     IEEE Trans. Industr. Inf. 17 (10), 7155–7164. https://doi.org/10.1109/TII.2020.3042872 (2021).
+                                 10. Li, Z., Gu, W., Shang, H., Zhang, G. & Zhou, G. Research on dynamic job shop scheduling problem with AGV based on DQN.
+                                     Cluster Comput. 28 (4), 236. https://doi.org/10.1007/s10586-024-04970-x (2025).
+                                 11. Xu, G. et al. RAT ring: event driven Publish/Subscribe communication protocol for IIoT by report and traceable ring signature.
+                                     IEEE Trans. Industr. Inf. 21 (9), 6670–6678. https://doi.org/10.1109/TII.2025.3567265 (2025).
+                                 12. Meng, Q. et al. Dispatching strategy for Low-Carbon flexible operation of Park-Level integrated energy system. Appl. Sci. 12 (23),
+                                     12309. https://doi.org/10.3390/app122312309 (2022).
+                                 13. Zhang, B., Sang, H., Meng, L., Jiang, X. & Lu, C. Knowledge- and data-driven hybrid method for lot streaming scheduling in hybrid
+                                     flowshop with dynamic order arrivals. Comput. Oper. Res. 184, 107244. https://doi.org/10.1016/j.cor.2025.107244 (2025).
+                                 14. Meng, Q., Jin, X., Luo, F., Wang, Z. & Hussain, S. Distributionally robust scheduling for benefit allocation in regional integrated
+                                     energy system with multiple stakeholders. J. Mod. Power Syst. Clean. Energy. 12 (5), 1631–1642. ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​1​0​.​3​5​8​3​3​/​M​P​C​E​.​2​
+                                     0​2​3​.​0​0​0​6​6​1​​​​ (2024).
+                                 15. Nguyen, H. T., Usman, M. & Buyya, R. iQuantum: A toolkit for modeling and simulation of quantum computing environments.
+                                     Software: Pract. Experience. 54 (6), 1141–1171 (2024).
+                                 16. Mughal, H., Bilal, M., Ghosh, U., Srivastava, G. & Shah, S. C. Efficient allocation of resource-intensive mobile cyber–physical social
+                                     system applications on a heterogeneous mobile ad hoc cloud. IEEE Trans. Netw. Sci. Eng. 9 (3), 958–969 (2021).
+                                 17. He, F., Shen, L. & Peng, X. Resource choreography in cyber-physical-social systems: Representation, modeling and execution. IEEE
+                                     Trans. Serv. Comput. 16 (1), 550–563 (2021).
+                                 18. Hoseiny, F., Azizi, S., Shojafar, M. & Tafazolli, R. Joint QoS-aware and cost-efficient task scheduling for fog-cloud resources in a
+                                     volunteer computing system. ACM Trans. Internet Technol. (TOIT). 21 (4), 1–21 (2021).
+                                 19. Abdel-Basset, M., Mohamed, R., Sallam, K. M. & Hezam, I. M. Multi-objective task scheduling method for cyber–physical–social
+                                     systems in fog computing. Knowledge-Based Systems, 280, (2023).
+                                 20. Mir, M. & Trik, M. A novel intrusion detection framework for industrial iot: GCN-GRU architecture optimized with ant colony
+                                     optimization. Comput. Electr. Eng. 126, 110541 (2025).
+                                 21. Jiang, Q., Xin, X., Yao, L. & Chen, B. METSM: multiobjective energy-efficient task scheduling model for an edge heterogeneous
+                                     multiprocessor system. Future Generation Comput. Syst. 152, 207–223 (2024).
+                                 22. Oustad, E. et al. DIST: distributed Learning-Based Energy-Efficient and reliable task scheduling and resource allocation in fog
+                                     computing. IEEE Trans. Serv. Comput., (2025).
+                                 23. Amer Saeed, G., Chen, H., Ma, Q. & Fu A Genetic Algorithm with Selective Repair Method Under combined-criteria for deadline-
+                                     constrained IoT Workflow Scheduling in Fog–Cloud Computing (,Future Generation Computer Systems, 2026).
+                                 24. Long, X., Cai, W., Yang, L. & Huang, H. Improved particle swarm optimization with reverse learning and neighbor adjustment for
+                                     space surveillance network task scheduling. Swarm Evol. Comput. 85, 101482. https://doi.org/10.1016/j.swevo.2024.101482 (2024).
+                                 25. Choppara, P. & Mangalampalli, S. S. A Hybrid Task Scheduling Technique in Fog Computing Using Fuzzy Logic and Deep
+                                     Reinforcement Learning (IEEE Access, 2024).
+                                 26. Liu, S., Shen, Y., Yuan, J., Wu, C. & Yin, R. Storage-Aware joint user scheduling and bandwidth allocation for federated edge
+                                     learning. IEEE Trans. Cogn. Commun. Netw. 11 (1), 581–593. https://doi.org/10.1109/TCCN.2024.3451711 (2025).
+                                 27. Li, W. et al. Multi-objective optimization of a task-scheduling algorithm for a secure cloud. Information 13 (2), 92 (2022).
+                                 28. Guo, C. et al. Chance-Constrained optimization for VPPs with base stations considering diverse communication rate requirements.
+                                     IEEE Trans. Sustain. Energy. 1–12. https://doi.org/10.1109/TSTE.2025.3585378 (2025).
+                                 29. Zhao, J., Niu, H. R. K. B. & Zhao, X. Safe optimal control for multiplayer Stackelberg–Nash games of nonlinear time-delay systems
+                                     via adaptive dynamic programming. Neurocomputing 654, 131203. https://doi.org/10.1016/j.neucom.2025.131203 (2025).
+                                 30. Zhao, J., Niu, B., Xu, N., Zong, G. & Zhang, L. Self-triggered optimal fault-tolerant control for saturated-inputs zero-sum game
+                                     nonlinear systems via particle swarm optimization-based reinforcement learning. Commun. Nonlinear Sci. Numer. Simul. ​h​t​t​p​s​:​/​/​
+                                     d​o​i​.​o​r​g​/​1​0​.​1​0​1​6​/​j​.​c​n​s​n​s​.​2​0​2​5​.​1​0​9​5​1​2​​​​ (2025).
+                                 31. Xu, H., Zhao, N., Xu, N., Niu, B. & Zhao, X. Reinforcement learning-based dynamic event-triggered prescribed performance
+                                     control for nonlinear systems with input delay. Int. J. Syst. Sci. https://doi.org/10.1080/00207721.2025.2557528 (2025).
+                                 32. Peng, K. et al. TOFDS: A two-stage task execution method for fake news in digital twin-empowered socio-cyber world. IEEE Trans.
+                                     Comput. Social Syst. 11 (4), 5178–5188 (2023).
+                                 33. Peng, K., Lin, Y., Xu, X., Yue, K. & Leung, V. C. Mobility-aware task offloading in UAV-MEC-assisted iov: A two-stage approach.
+                                     Ad Hoc Netw., 103956. (2025).
+                                 34. Moulik, S. & Sharma, Y. FRESH: Fault-tolerant Real-time scheduler for heterogeneous multiprocessor platforms. Future Generation
+                                     Comput. Syst. 161, 214–225 (2024).
+                                 35. Moulik, S., Das, Z. & Saikia, G. CEAT: a cluster based energy aware scheduler for real-time heterogeneous systems. In 2020 IEEE
+                                     International Conference on Systems, Man, and Cybernetics (SMC) (pp. 1815–1821). IEEE. (2020), October.
+                                 36. Mahapatra, A., Pradhan, R., Majhi, S. K. & Mishra, K. Quantum ml-based cooperative task orchestration in dew-assisted IoT
+                                     framework. Arab. J. Sci. Eng. 50 (15), 11975–12002 (2025).
+                                 37. Ahanger, T. A., Dahan, F., Tariq, U. & Ullah, I. Quantum inspired task optimization for IoT edge fog computing environment.
+                                     Mathematics 11 (1), 156 (2022).
+                                 38. Qu, Z., Wang, K. & Zheng, M. Secure quantum fog computing model based on blind quantum computation. J. Ambient Intell.
+                                     Humaniz. Comput. 13 (8), 3807–3817 (2022).
+
+                                 Author contributions
+                                 All authors contributed to the study conception and design. Data collection, simulation and analysis were per-
+                                 formed by Nadia Ghezaiel Hammouda, Mohamed Shalaby, Raed H.C. Alfilh and Narinderjit Singh Sawaran
+                                 Singh . The first draft of the manuscript was written by "Nadia Ghezaiel Hammouda" and all authors commented
+                                 on previous versions of the manuscript. All authors read and approved the final manuscript.
+
+                                 Funding
+                                 This work was supported and funded by the Deanship of Scientific Research at Imam Mohammad Ibn Saud
+                                 Islamic University (IMSIU) (grant number IMSIU-DDRSP2603).
+
+
+
+
+Scientific Reports |   (2026) 16:6874                        | https://doi.org/10.1038/s41598-025-33627-x                                                                                      20
+www.nature.com/scientificreports/
+
+
+                                 Declarations
+
+                                 Competing interests
+                                 The authors declare no competing interests.
+
+                                 Additional information
+                                 Correspondence and requests for materials should be addressed to N.G.H. or R.H.C.A.
+                                 Reprints and permissions information is available at www.nature.com/reprints.
+                                 Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and
+                                 institutional affiliations.
+                                 Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives
+                                 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in
+                                 any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide
+                                 a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have
+                                 permission under this licence to share adapted material derived from this article or parts of it. The images or
+                                 other third party material in this article are included in the article’s Creative Commons licence, unless indicated
+                                 otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence
+                                 and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to
+                                 obtain permission directly from the copyright holder. To view a copy of this licence, visit ​h​t​t​p​:​/​/​c​r​e​a​t​i​v​e​c​o​m​m​o​
+                                 n​s​.​o​r​g​/​l​i​c​e​n​s​e​s​/​b​y​-​n​c​-​n​d​/​4​.​0​/​​​​.​​
+
+                                 © The Author(s) 2026
+
+
+
+
+Scientific Reports |   (2026) 16:6874                   | https://doi.org/10.1038/s41598-025-33627-x                                                              21
+

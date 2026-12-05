@@ -1,0 +1,9 @@
+{
+  "epoch": 1796403390.1028154,
+  "fixture": "four-spin periodic Trotter ring,PT1,Jperp1; all16states exact transition matrices",
+  "parallel_stationarity_residual": 0.03268121224332303,
+  "checkerboard_reference_stationarity_residual": 1.1102230246251565e-16,
+  "sqa_current_port_eligible": false,
+  "reason": "All adjacent replicas flipped in parallel violates Boltzmann stationarity. Existing SQA results are engineering diagnostics only; not valid SQA scheduling efficacy.",
+  "correct_reference": "Even/odd replica sub-sweeps preserve stationary measure. No corrected SQA scheduling source is promoted in this round."
+}

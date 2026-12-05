@@ -1,0 +1,29 @@
+{
+  "created_epoch": 1796384278.7116902,
+  "trigger": "All six eligible new core/priority candidates failed original selection gates; winnerA remains frozen.",
+  "main_selection_sha256": "eef83eede114980e4739de9037ea9d0808070e18fad0ce9823bd1bc3fd29b238",
+  "method": "QSNS + Late Acceptance",
+  "history_length": 50,
+  "acceptance": "Best paid candidate per batch; accept<=current or<history[index]; overwrite history with resulting current.",
+  "archive": "First strict rounded best over every paid candidate; independent of current acceptance.",
+  "controls": [
+    "r4_a",
+    "r4_f"
+  ],
+  "fresh_bases": 12,
+  "seeds": [
+    110001
+  ],
+  "runs": 36,
+  "purpose": "Bounded priority7 diagnostic with matched engine and original control; no parameter tuning or main deployment reselection.",
+  "analysis": "All12base paired log ratios and workload bootstrap; report gains/losses and worse/neutral acceptances.",
+  "limits_and_power": "Same original limits, serial optimizer, first environment-valid retention.",
+  "exclusions": [
+    "ALNS",
+    "NN",
+    "Bayes",
+    "MILP",
+    "instance-family routing"
+  ],
+  "execution_order": "After all committed main optimizer stages; before independent verification/packaging."
+}

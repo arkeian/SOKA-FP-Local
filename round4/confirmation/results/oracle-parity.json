@@ -1,0 +1,1085 @@
+{
+  "cases": [
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-000.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 1.3322676295501878e-14,
+      "fast_detail_difference": 1.3322676295501878e-14,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-000.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 1.3322676295501878e-14,
+      "fast_detail_difference": 1.3322676295501878e-14,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-000.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 8.43769498715119e-15,
+      "fast_detail_difference": 8.43769498715119e-15,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-000.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 8.881784197001252e-15,
+      "fast_detail_difference": 8.881784197001252e-15,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-000.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 8.881784197001252e-16,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-000.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 8.881784197001252e-16,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-001.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-001.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-001.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 3.552713678800501e-15,
+      "fast_detail_difference": 3.552713678800501e-15,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-001.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 1.3322676295501878e-15,
+      "fast_detail_difference": 1.3322676295501878e-15,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-001.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 8.881784197001252e-16,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-001.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 8.881784197001252e-16,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-002.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-002.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-002.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-002.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-002.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-002.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-003.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 1.0547118733938987e-15,
+      "fast_detail_difference": 1.0547118733938987e-15,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-003.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-003.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 1.0547118733938987e-15,
+      "fast_detail_difference": 1.0547118733938987e-15,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-003.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-003.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-003.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 9.992007221626409e-16,
+      "fast_detail_difference": 9.992007221626409e-16,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-004.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-004.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-004.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-004.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-004.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-004.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-005.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 2.6645352591003757e-15,
+      "fast_detail_difference": 2.6645352591003757e-15,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-005.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 2.6645352591003757e-15,
+      "fast_detail_difference": 2.6645352591003757e-15,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-005.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 8.881784197001252e-16,
+      "fast_detail_difference": 8.881784197001252e-16,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-005.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 4.440892098500626e-16,
+      "fast_detail_difference": 4.440892098500626e-16,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-005.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-005.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-006.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-006.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-006.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-006.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-006.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-006.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-007.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 3.885780586188048e-16,
+      "fast_detail_difference": 3.885780586188048e-16,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-007.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-007.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-007.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-007.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 7.216449660063518e-16,
+      "fast_detail_difference": 7.216449660063518e-16,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-007.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 7.216449660063518e-16,
+      "fast_detail_difference": 7.216449660063518e-16,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-008.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-008.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 4.440892098500626e-16,
+      "fast_detail_difference": 4.440892098500626e-16,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-008.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-008.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 1.9984014443252818e-15,
+      "fast_detail_difference": 1.9984014443252818e-15,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-008.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 2.220446049250313e-16,
+      "fast_detail_difference": 2.220446049250313e-16,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-008.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 1.9984014443252818e-15,
+      "fast_detail_difference": 1.9984014443252818e-15,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-009.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-009.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-009.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-009.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-009.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-009.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-010.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 1.7763568394002505e-15,
+      "fast_detail_difference": 1.7763568394002505e-15,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-010.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 1.7763568394002505e-15,
+      "fast_detail_difference": 1.7763568394002505e-15,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-010.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 2.3092638912203256e-14,
+      "fast_detail_difference": 2.3092638912203256e-14,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-010.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 6.128431095930864e-14,
+      "fast_detail_difference": 6.128431095930864e-14,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-010.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 6.128431095930864e-14,
+      "fast_detail_difference": 6.128431095930864e-14,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-010.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 9.769962616701378e-15,
+      "fast_detail_difference": 9.769962616701378e-15,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-011.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-011.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-011.json",
+      "seed": 111001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_f",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-011.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_a",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-011.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "validation",
+      "method": "r4_l",
+      "path": "round4/confirmation/fixtures/validation/r4-confirmation-validation-011.json",
+      "seed": 111002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 112001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 112001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 112002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 112002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 112003,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-G-N.json",
+      "seed": 112003,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 112001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 112001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 112002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 112002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 112003,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-G-T.json",
+      "seed": 112003,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 112001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 112001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 112002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 112002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 112003,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-R-N.json",
+      "seed": 112003,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 112001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 112001,
+      "feasible": true,
+      "saved_difference": 1.5543122344752192e-15,
+      "fast_detail_difference": 1.5543122344752192e-15,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 112002,
+      "feasible": true,
+      "saved_difference": 4.440892098500626e-16,
+      "fast_detail_difference": 4.440892098500626e-16,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 112002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 112003,
+      "feasible": true,
+      "saved_difference": 1.9984014443252818e-15,
+      "fast_detail_difference": 1.9984014443252818e-15,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-R-T.json",
+      "seed": 112003,
+      "feasible": true,
+      "saved_difference": 4.440892098500626e-16,
+      "fast_detail_difference": 4.440892098500626e-16,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 112001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 112001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 112002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 112002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 112003,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-N.json",
+      "seed": 112003,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 112001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 112001,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 112002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 112002,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_l",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 112003,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    },
+    {
+      "role": "public",
+      "method": "r4_a",
+      "path": "soka-kit/instances/P-S-T.json",
+      "seed": 112003,
+      "feasible": true,
+      "saved_difference": 0.0,
+      "fast_detail_difference": 0.0,
+      "late_count_equal": true
+    }
+  ],
+  "total": 108
+}

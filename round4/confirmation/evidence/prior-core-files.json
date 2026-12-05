@@ -1,0 +1,9 @@
+{
+  "README.md": "dedc8bd435ff69d9939afb6b67b2d8d465a405b25f38bb0d184a9f5f6b18cc85",
+  "solver.py": "8bc70821c3e4c2cae5c7aaade772e64e855c4c1b3d9148edb5fca46564087133",
+  "fallback_solver.py": "30c08427ca5e5c5b3e6111feaea975e179fca82c1eeb00982b1812f26548772c",
+  "candidate_solver.py": "d33ec163f4f38e644892d2f0bff668966b09c2dc19999c7e386fa639104e5bbc",
+  ".gitignore": "4a474530fc1042791465c9cb7001dfcee5552585d37cc593f2ee808af9b66e3a",
+  "tools/verify_handoff.py": "3824ac6394386b8e8baf409d057a8b4e45897618b6b13ec3f22c07203580d642",
+  "evidence/handoff-manifest.json": "6e698facaa77d80a13292efe11bb44b3e6fa1a259ab954affd41753cf50d697f"
+}
