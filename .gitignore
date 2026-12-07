@@ -28,5 +28,22 @@
 *.pyo
 Journals/.*.crdownload*
 
+# File sensitif / berpotensi leak (berlaku di root maupun subdirektori).
+.env
+**/.env
+.env.*
+**/.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*secret*
+*credential*
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db
+
 # Snapshot historis memiliki .gitignore sendiri; staging lengkap memakai:
 # git add -f round5/control round4/evidence/prior-handoff round4/confirmation/evidence/prior-core
