@@ -2,10 +2,12 @@
 /*
 !/.gitignore
 !/README.md
+!/README_GBO_SA.md
 !/CONTEXT.MD
 !/context_full.md
 !/SOKA_*.md
 !/solver.py
+!/gbo_sa_solver.py
 !/fallback_solver.py
 !/requirements.txt
 !/round4/
