@@ -3,11 +3,13 @@
 !/.gitignore
 !/README.md
 !/README_GBO_SA.md
+!/README_EVOLUSI_ALGORITMA.md
 !/CONTEXT.MD
 !/context_full.md
 !/SOKA_*.md
 !/solver.py
 !/gbo_sa_solver.py
+!/gbo_dlns_solver.py
 !/fallback_solver.py
 !/requirements.txt
 !/round4/
