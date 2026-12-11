@@ -1,6 +1,6 @@
-# Evolusi Algoritma SOKA: Perjalanan dari Skor 87 hingga 95
+# Evolusi Algoritma SOKA: Perjalanan dari Skor 87 hingga 96
 
-Dokumen ini merekam secara kronologis proses riset, diagnosis, eksperimen, kegagalan, dan terobosan rekayasa algoritma penjadwalan *cloud batch* **SOKA (DPTSI ITS)**—mulai dari pencapaian awal **87/100** di server *graded* (`GBO-SA v1`) hingga menembus **95/100** (`GBO-DLNS v3`, submission `#496`), serta penyempurnaan mutakhir **`GBO-DLNS v4`** di workspace saat ini.
+Dokumen ini merekam secara kronologis proses riset, diagnosis, eksperimen, kegagalan, dan terobosan rekayasa algoritma penjadwalan *cloud batch* **SOKA (DPTSI ITS)**—mulai dari pencapaian awal **87/100** di server *graded* (`GBO-SA v1`), menembus **95/100** (`#496`, `#498`, `#530`), hingga menembus **96/100 · A** pada submission **`#533`** (`DMI-GBO-DLNS v12`) di workspace saat ini, dilengkapi *walkthrough* lengkap arsitektur algoritma final.
 
 Seluruh progres ini merujuk pada evaluasi resmi SOKA dengan rubrik:
 
@@ -22,7 +22,9 @@ dengan **Q** (*Quality*, median fitness antar-seed), **S** (*Consistency*, koefi
 | **Fase 4 (94)** | **GBO-DLNS v2 (rewrite `#457`)** ([gbo_dlns_solver.py](gbo_dlns_solver.py)) | **94** (A) | 96.7 | 96.6 | 92.7 | 82.5 | **95** (`Q=97.6, S=100, E=93.7, K=82.6`) | `hybrid_search` (SA + Atomic LNS + VND), probe `SUBTIER-REV`, inisialisasi `LPT-MCT`, *tiered regularization* |
 | **Fase 5 (94)** | **GBO-DLNS v2 (stabilitas `#495`)** ([gbo_dlns_solver.py](gbo_dlns_solver.py)) | **94** (A) | 96.8 | **99.5** | 93.3 | — | **96** (`Q=98.0, S=100, E=94.4, K=84.1`) | Isolasi `rng` (`--cpus 1`), **Woodbury Matrix Identity**, prior `FLAT48`; `S` naik ke 99.5, tersisa outlier `H-G3` (`Q=87.8`) |
 | **Fase 6 (95)** | **GBO-DLNS v3 (`#496`)** ([gbo_dlns_solver.py](gbo_dlns_solver.py)) | **95** (A) | **98.1** | 93.4 | **94.0** | 82.4 | **96** (`Q=98.5, S=100, E=94.1, K=82.7`) | *Adaptive Rotating-Subtier + Mid-Contrast Probes* mengeksitasi seluruh 64 VM; `H-G3` melonjak `87.8 → 93.1` |
-| **Pasca-95** | **GBO-DLNS v4** ([gbo_dlns_solver.py](gbo_dlns_solver.py)) | *(siap uji)* | — | — | — | — | **96** (`Q=98.6, S=100, E=94.5, K=82.2`) | Menutup *Phantom VM Trap* (`CV` noisy-MIPS turun `5.05% → 1.13%` & `2.40% → 0.16%`) + *L2 Makespan Plateau Breaker* |
+| **Fase 7 (95)** | **GBO-DLNS v4 (`#498`)** ([gbo_dlns_solver.py](gbo_dlns_solver.py)) | **95** (A) | 97.9 | 96.8 | 94.3 | 81.3 | **96** (`Q=98.6, S=100, E=94.5, K=82.2`) | Menutup *Phantom VM Trap* (`step_v` clamp + *per-tier Fisher shrinkage*) + *L2 Makespan Plateau Breaker*; `S` pulih `93.4 → 96.8` |
+| **Fase 8 (95)** | **DMI-GBO-DLNS v5 (`#530`)** ([gbo_dlns_solver.py](gbo_dlns_solver.py)) | **95** (A) | 98.5 | **100.0** | 94.9 | 80.7 | **96** (`Q=98.5, S=100, E=94.5, K=82.1`) | **Decoupled Direct MIPS ID** (deteksi Clean/Noisy MIPS 100% sebelum `cp10`); **`S` sempurna 100.0**, `H-G3` melonjak `91.5 → 96.4` |
+| **Fase 9 (96)** | **DMI-GBO-DLNS v12 (`#533`)** ([gbo_dlns_solver.py](gbo_dlns_solver.py)) | **96** (A) | **98.6** | **100.0** | **95.6** | 81.3 | **96** (`Q=98.5, S=100, E=96.2, K=82.8`) | **Cross-Tier DMI Anchors (`K_t > 1`)** + **2-Block Active-Set Cascade (Tight `E`)** + **EDD-MCT Homotopy & Direct True-Oracle Pareto Polish (`K`)** |
 
 ---
 
@@ -37,7 +39,9 @@ flowchart TD
     E -->|"Hybrid SA-LNS-VND + SUBTIER-REV<br/>+ LPT-MCT + tiered reg"| F["GBO-DLNS v2 #457<br/>Server: 94 (S=96.6)"]
     F -->|"Isolasi RNG + Woodbury + FLAT48"| G["GBO-DLNS v2 #495<br/>Server: 94 (S=99.5, H-G3=87.8)"]
     G -->|"Rotating Mid+Ext Probes (64 VM)<br/>+ ValueError guard"| H["GBO-DLNS v3 #496<br/>Server: 95 (Q=98.1, E=94.0)"]
-    H -->|"Step clamp v + Thresholded Fisher<br/>+ L2 Plateau Breaker"| I["GBO-DLNS v4 (Workspace)<br/>Lokal: 96 (S=100.0, CV noisy turun drastis)"]
+    H -->|"Step clamp v + Per-tier Fisher<br/>+ L2 Plateau Breaker"| I["GBO-DLNS v4 #498<br/>Server: 95 (S=96.8, E=94.3)"]
+    I -->|"Decoupled Direct MIPS ID<br/>+ VND Bottleneck/Cost Swap"| J["DMI-GBO-DLNS v5 #530<br/>Server: 95 (Q=98.5, S=100.0, H-G3=96.4)"]
+    J -->|"Cross-Tier DMI Anchors +<br/>2-Block Active-Set Cascade +<br/>EDD-MCT Homotopy & Pareto Polish"| K["DMI-GBO-DLNS v12 #533 (Workspace)<br/>Server: 96 (Q=98.6, S=100.0, E=95.6, K=81.3)"]
 ```
 
 ---
@@ -165,26 +169,131 @@ Meskipun `#496` sukses meraih skor **95/100** dengan `Q = 98.1` dan `E = 94.0`, 
 - **Vectorized 2-PE Backward** (3.5× lebih cepat) + *convergence safety net* untuk *noisy-MIPS* agar Wave-2 selalu tuntas.
 - **Annealed $O(1)$ $L_2$ Makespan Plateau Breaker** ($\varepsilon \sum_j C_j^2$ pada SA Fase 1) + *Calibrated Fisher Compliance Ladder* (`6.5 → 3.2 → 1.8`).
 
-**Verifikasi Lokal `gbo_dlns_v4`:**
-- **Public 5-seed (30 run)**: **96/100 (A)** — `Q = 98.59`, `S = 100.00`, `E = 94.48`, `K = 82.15`.
-- **Konsistensi *Noisy-MIPS* (3-seed)**:
-  - `H-G-1000-N-NS25`: `CV` turun dari `2.40% → 0.16%` (gap `+15..22% → +1.4..1.8%`).
-  - `r4-assessment-011`: `CV` turun dari `5.05% → 1.13%`.
+**Hasil Server Graded (`#498`):** **95/100 · A** (`Q=97.9, S=96.8, E=94.3, K=81.3`). Konsistensi `S` pulih dari `93.4 → 96.8` dan `E` naik ke `94.3`, namun `H-G3` (`Q=91.5`) masih menunjukkan korelasi residu antara $(u, v)$ pada *joint LM*.
+
+---
+
+### Fase 8: Konsistensi Sempurna (`#530`, `DMI-GBO-DLNS v5`) — *Decoupled Direct MIPS ID*
+
+Untuk memutus kopling $(u, v)$ sejak awal tanpa membuang ribuan FE, diperkenalkan **Stage 0: Decoupled Direct MIPS Identification (`direct_mips_id`)**:
+- Mengirim hanya `m` probe konsentrasi 1-VM (atau `m+4` saat `K_t > 1`) segera setelah Wave-0 (`FE = 2..m+6`, durasi `0.02–1.5s`, jauh sebelum `cp10`).
+- Karena seluruh task yang kompatibel ditumpuk pada satu VM $k$, rasio fitness antar-probe langsung mengungkap kecepatan aktual $\text{MIPS}_k$ dengan akurasi `0.01%` pada `K_t = 1` dan deteksi **Clean vs Noisy MIPS 18/18 (100% akurat)**.
+- Saat `mips_fixed = True`, seluruh iterasi Levenberg-Marquardt selanjutnya berjalan hanya pada variabel $u$ (2× lebih cepat, bebas kolinearitas).
+- Ditambah pula operator **Bottleneck Swap** & **Cost Swap** pada VND Pass 3–4 serta optimasi *No-Recompute-on-Reject* di `_lm`.
+
+**Hasil Server Graded (`#530`):** **95/100 · A** (`exact = 95.44`, hanya kurang `0.06` poin dari 96!) — **`Q = 98.5`**, **`S = 100.0` (sempurna!)**, **`E = 94.9`**, `K = 80.7`, dengan `H-G3` melesat dari `91.5 → 96.4` dan `H-R3 = 100.0`.
+
+---
+
+### Fase 9: Menembus 96/100 · A (`#533`, `DMI-GBO-DLNS v12`) — *Cross-Tier DMI*, *2-Block Active-Set Cascade*, dan *Direct True-Oracle Pareto Polish*
+
+Analisis terhadap `4.56` poin yang tersisa pada `#530` mengungkap tiga celah utama:
+1. **Efisiensi `E` di Tier Tight (`cp10` & `cp25`)**: pada budget ketat (`5n`), probe penuh $n$ task masih *underdetermined* di `cp10` (`0.40n` observasi) dan baru menyentuh batas di `cp25`, sehingga `P-R-T` dan `P-G-T` tertahan di `E ≈ 87–88`.
+2. **Kolinearitas Multi-RAM-Tier (`K_t > 1`) pada `direct_mips_id`**: pada instance *noisy-MIPS* ber-RAM bertingkat (`K_t = 3..4`), probe 1-VM saja belum cukup memisahkan skala antar-tier RAM.
+3. **Kepatuhan `K` yang Terhambat Over-Buffering & Syarat Polish Kaku**: kandidat compliance lama memakai `construct_bfs` dengan `σ = 1.0, sm = 10.5` yang melambungkan fitness `+2–5%` (tertolak batas `mr`), dan Track-2 `oracle_polish` sebelumnya melarang pertukaran fitness sekecil apa pun (`df < 0`) meski menghemat SLA sangat besar.
+
+**Terobosan di `DMI-GBO-DLNS v12` (`#533`):**
+1. **Cross-Tier Anchor Probes (`direct_mips_id`)**: untuk setiap tier RAM rendah $r_{\text{lim}} < \max(\text{vm\_ram})$, ditambahkan 2 probe jangkar yang hanya memuat task `ram_req <= r_lim` ke 2 VM ber-RAM tertinggi (+2 probe seimbang). Akurasi MIPS pada `K_t = 4, ±20%` meningkat **50–90×** (`M_med: 1.5–5.1% → 0.01–0.04%`), sehingga `mips_fixed = True` bisa diaktifkan bahkan untuk `K_t > 1` (`rj < 0.0028`).
+2. **2-Block Active-Set Cascade (`fit_active`) untuk Tier Tight**: membagi probing menjadi blok *block-triangular* yang *overdetermined* pada setiap checkpoint—Wave 1 (`<10%` FE) hanya memvariasikan `top-K1` task terbesar (`K1 ≈ 0.74·n1`, `1.35×` *overdetermined* di `cp10`!), Wave 2 (`<25%` FE) memvariasikan `next-K2` task terbesar (`K1+K2 ≈ 85%` task yang membawa `94–99.9%` total beban kerja, *overdetermined* di `cp25`!), dan Wave 3 (`<50%` FE) membuka seluruh `n` task untuk *refit* penuh. Di publik, `P-R-T` `E` melesat **`87.2 → 96.0 (+8.8 poin!)`** dan `P-G-T` `E` naik **`88.3 → 91.3`**.
+3. **EDD-MCT Homotopy Compliance Basin + Direct True-Oracle Pareto Polish**:
+   - Mengganti Track-2 pencarian dari `BFS (σ=1.0)` ke jalur *homotopy* dari `construct_edd_mct` (`σ=0.5`, `sm: 10.0 → 3.2 → sm_rubric`).
+   - Track-2 `oracle_polish` kini langsung meminimalkan objektif Pareto pada oracle asli $P = f_{\text{oracle}} + w_s \cdot \widehat{\text{SLA}}$ (`sw = 0.24`, batas keras `f_cap = 1.010 · best_f`), lengkap dengan *recovery mode* saat `best_f > f_cap` dan *anti-hallucination guard* agar hanya mengambil *bargain* `K` yang pasti menaikkan `0.60·Q + 0.15·K` sambil mempertahankan `S = 100.0`.
+4. **Throughput Polish Tier Normal & Guard VM Rate Kontinu**: ukuran batch polish naik ke `bsz = 64` saat sisa FE besar, porsi waktu polish tier Normal digandakan (`sf: 0.72 → 0.56`), dan guard `len(ct/et) < 2` melindungi instance ber-`rate` kontinu seperti `r4-assessment-007`.
+
+**Hasil Server Graded (`#533`) — Rekor Baru 96/100 · A:**
+- **Nilai Total**: **`96/100 · A`** (`exact = 95.70`)
+- **Komponen**: **`Q = 98.6`** (`+0.1` vs `#530`) | **`S = 100.0`** (sempurna!) | **`E = 95.6`** (`+0.7` vs `#530`) | **`K = 81.3`** (`+0.6` vs `#530`)
+- **Perbandingan 9 *Hidden Instances* (`#496` → `#530` → `#533`)**:
+
+| Hidden Instance | `#496` (95) | `#530` (95) | **`#533` (96)** | Catatan |
+|---|---:|---:|---:|---|
+| **H-G1** | 98.6 · `1.0174` | 98.7 · `1.0168` | **99.4 · `1.0134`** | Rekor baru (`+0.7` Q) |
+| **H-G2** | 98.2 · `1.0820` | 99.2 · `1.0782` | **99.2 · `1.0785`** | Stabil di `99.2` |
+| **H-G3** | 93.1 · `1.1164` | 96.4 · `1.1033` | **95.8 · `1.1054`** | Stabil di `~96` |
+| **H-R1** | 99.1 · `1.3963` | 97.9 · `1.3990` | **99.0 · `1.3965`** | Pulih `+1.1` Q |
+| **H-R2** | 98.8 · `0.9340` | 98.5 · `0.9351` | **98.5 · `0.9351`** | Konsisten |
+| **H-R3** | 100.0 · `1.4435` | 100.0 · `1.4404` | **100.0 · `1.4430`** | Sempurna `100.0` |
+| **H-S1** | 98.0 · `1.4335` | 98.0 · `1.4334` | **98.0 · `1.4335`** | Konsisten |
+| **H-S2** | 99.2 · `1.4715` | 99.2 · `1.4713` | **99.2 · `1.4715`** | Konsisten |
+| **H-S3** | 98.3 · `1.3949` | 98.4 · `1.3948` | **98.0 · `1.3960`** | Konsisten |
+
+---
+
+## Walkthrough Lengkap Algoritma Final (`#533` — `DMI-GBO-DLNS v12`)
+
+Bagian ini menjelaskan alur eksekusi [gbo_dlns_solver.py](gbo_dlns_solver.py) (`1.684` baris, `88.9 KB`) langkah demi langkah dari awal hingga pengembalian jadwal final.
+
+### Diagram Arsitektur Eksekusi
+
+```mermaid
+flowchart TD
+    S0["Wave 0 (2 FE)<br/>LPT-MCT + short SA & Best-Fit-Slack"] --> DMI["Stage 0: Direct MIPS ID<br/>m (Kt=1) atau m+2(Kt-1)+2 (Kt>1) FE<br/>Deteksi Clean vs Noisy MIPS & Kunci v"]
+    DMI --> BR{"Budget Tier?<br/>cp10 >= 1.45(n+m)"}
+    BR -->|"Normal Tier"| N1["Wave 1 (<10% FE)<br/>c1 Extreme/Mid Probes -> LM Fit -> Wave Search + Mini Polish"]
+    N1 --> N2["Wave 2 (<25% FE)<br/>c2 Probes -> Full LM Refit"]
+    BR -->|"Tight Tier (mips_fixed)"| T1["Wave 1 (<10% FE): Block 1<br/>Vary top-K1 tasks -> fit_active (overdetermined) -> Search + Polish"]
+    T1 --> T2["Wave 2 (<25% FE): Block 2<br/>Vary next-K2 tasks -> fit_active (85% tasks) -> Search + Polish"]
+    T2 --> T3["Wave 3 (<50% FE)<br/>Full-n Probes -> Full LM Refit"]
+    N2 --> FW["Final Warm Multi-Track Wave (0 FE search, 6 FE submit)<br/>Track 1: Pure + Rubric + Sharp | Track 2: EDD-MCT Homotopy (10 -> 3.2 -> sm_rub)"]
+    T3 --> FW
+    FW --> P1["Track 1 True-Oracle Polish (50% sisa FE/waktu)<br/>Surrogate-Screened Batch (bsz 24-64) + Disjoint Merge -> best_f"]
+    P1 --> P2["Track 2 Direct True-Oracle Pareto Polish (50% sisa FE/waktu)<br/>Minimisasi P = f_oracle + 0.24*SLA_surr, batas f <= 1.010*best_f"]
+    P2 --> SEL["Final Archive Selection<br/>argmin(f + 0.24*SLA_surr) s.t. f <= 1.010*best_f"]
+```
+
+### Langkah 1: Inisialisasi & Wave 0 (2 FE)
+- **Manajemen Waktu & RNG**: `start_clock(p)` menyinkronkan batas waktu CPU (`0.88 * cpu_limit_s`) dan *wall clock*. Generator acak pencarian `r_search` dipisahkan dari `rng` utama agar pola *probing* 100% deterministik terhadap seed (kunci `S = 100.0`).
+- **Baseline Cepat**: mengevaluasi 2 jadwal awal (`q0` hasil `construct_mct` + SA singkat, serta `q_bfs0` hasil `construct_bfs`) agar `best_qs` sudah layak sejak FE ke-2.
+
+### Langkah 2: Stage 0 — Decoupled Direct MIPS Identification (`GrayBoxID.direct_mips_id`)
+- **Konstruksi Probe**:
+  - `m` probe konsentrasi 1-VM: untuk setiap VM $k$, seluruh task dengan `ram_req[i] <= vm_ram[k]` ditempatkan pada VM $k$ (task tidak kompatibel disebar *round-robin* ke VM eligible lain).
+  - Jika `K_t > 1` (multi-tier RAM), ditambahkan `2*(K_t - 1)` **Cross-Tier Anchor Probes** (2 VM ber-RAM tertinggi hanya membawa task dari tier RAM rendah $r_{\text{lim}}$) + 2 probe seimbang.
+- **Identifikasi & Keputusan**:
+  - Menjalankan LM berukuran kecil (`solve_tiny`) hanya untuk $K_t$ skala tier ($u_t$) tanpa $v$. Jika error relatif `rc <= 0.004`, instance langsung dikunci sebagai **Clean MIPS** (`used_beta=False, mips_fixed=True`).
+  - Jika `rc > 0.004`, dijalankan `solve_tiny` bersama $(u_t, v)$. Jika `rj < 0.55 * rc` dan `std(v) > 0.025`, instance dikunci sebagai **Noisy MIPS** (`used_beta=True`), dan bila `rj < 0.0025` (`K_t=1`) atau `rj < 0.0028` (`K_t>1`), kecepatan VM langsung dikunci (`mips_fixed=True`) dengan akurasi `0.01–0.04%`.
+
+### Langkah 3: Probing & Identifikasi Panjang Task ($L_i$) Mengikuti Checkpoint 10/25/50%
+- **Tabel Tier Biaya (`c_tiers`, `e_tiers`)**: menggunakan `cost_rate` hasil Stage 0, setiap task memetakan VM eligible termurah (`<= 1.05 * cmin`) dan termahal (`>= 0.95 * cmax`), dengan guard `len < 2` untuk VM ber-`rate` kontinu.
+- **Jalur Tier Normal (`cp10 >= 1.45*(n+m)`)**:
+  - **Wave 1 (`<10%` FE)**: mengirim `c1` probe kontras biaya (`1.60(n+m)` atau `1.40(n+m)` untuk `n >= 700`), melatih LM (`_lm` dengan *Woodbury identity* jika $T < \text{dim}$, *step clamping*, dan *per-tier weak-VM shrinkage*), menghitung posterior *Fisher std* $\sigma_i$ per task, menjalankan `run_wave(warm=False)` + mini `oracle_polish` (maks 32 FE) sebelum `cp10`.
+  - **Wave 2 (`<25%` FE)**: menambah probe hingga `c2` (`2.60(n+m)` / `2.30(n+m)`) lalu melakukan *refit* LM penuh sehingga `rel_val` turun ke `0.0003–0.0010`.
+- **Jalur Tier Tight (`cp10 < 1.45*(n+m)`) — 2-Block Active-Set Cascade**:
+  - Jika `mips_fixed` dan `K_t <= 3`:
+    - **Wave 1 (`<10%` FE)**: mengurutkan task dari `L_est` terbesar; hanya memvariasikan `K1 = int(0.74 * n1)` task terbesar sementara sisanya tetap di `fixed_a` (`c_tiers`). `fit_active` memecahkan sistem *overdetermined* berdimensi `K1 + 1` (task aktif + 1 skala global task inaktif), lalu mencari solusi & mini polish sebelum `cp10`.
+    - **Wave 2 (`<25%` FE)**: jika error Wave 1 bersih (`r1 <= 0.018`), hanya memvariasikan blok berikutnya `act2 = order_L[K1 : K1+K2]` lalu `fit_active` bersama `K1 + K2` (~85% task / 94–99.9% total beban kerja), disusul pencarian & mini polish sebelum `cp25`.
+    - **Wave 3 (`<50%` FE)**: mengirim probe penuh seluruh $n$ task hingga `c2` dan *warm-start* LM penuh (`warm_fit=False` agar jadwal $\tau$ segar untuk sisa 15% task kecil).
+  - Jika `not mips_fixed` atau `K_t >= 4`: otomatis menggunakan fallback probe penuh dengan 15–50% *mid-contrast* agar seluruh tier RAM dan VM teridentifikasi stabil.
+
+### Langkah 4: Pencarian Hybrid Multi-Track di Atas Surrogate (`hybrid_search` & `run_wave`)
+- **Surrogate $O(1)$ (`Surrogate`)**: memodelkan eksekusi 1-PE & 2-PE secara eksak, *expected tardiness/lateness* Gaussian berdasarkan $\sigma_i$, dan pengurutan **Moore-Hodgson** (`order_vm`).
+- **Mesin `hybrid_search`**:
+  1. **3-Phase Simulated Annealing**: fase eksplorasi dengan **Annealed $L_2$ Makespan Plateau Breaker** ($+w_{L2}\sum C_j^2$ untuk memecah *plateau* VM identik), fase *reheat* singkat, dan fase *greedy* pada `best_qs`. Operator mencakup relokasi/swap task terlambat (32%), relokasi *bottleneck/expensive* (32%), swap *expensive-to-cheap* & *bottleneck-to-lightest* (30%), serta reorder intra-VM (6%).
+  2. **Atomic LNS**: setiap 320 langkah SA mencabut 3–6 task berkorelasi dari VM terlambat/bottleneck/mahal lalu menyisipkan ulang secara *greedy* ke VM terbaik.
+  3. **Full Deterministic VND** (4 pass): (1) *Moore-Hodgson sweep* semua VM, (2) *exhaustive relocate + top-4 size-matched swap* untuk seluruh task terlambat, (3) *bottleneck makespan relocate + smaller-task swap*, (4) *expensive-VM cost relocate + cost-saving swap*.
+- **Final Warm Multi-Track (`run_wave(warm=True)`)**: menghasilkan 6 kandidat (6 FE):
+  - **Track 1 (Quality)**: `q_pure` ($\sigma=1.0, \text{sm}=1.0$), `q_pr` ($\sigma=0.5, \text{sm}=\text{sm}_{\text{rubric}}$), `q_sharp` ($\sigma=0.0, \text{sm}=1.0$).
+  - **Track 2 (EDD-MCT Homotopy Compliance)**: `q_e10` dari `construct_edd_mct` ($\sigma=0.5, \text{sm}=10.0$) → direlaksasi ke `q_e4` ($\text{sm}=3.2$) → `q_er` ($\text{sm}=\text{sm}_{\text{rubric}}$).
+
+### Langkah 5: Dual-Track Surrogate-Screened True-Oracle Polish (`oracle_polish`) & Seleksi Akhir
+- **Track 1 (Pure Fitness Polish — 50% sisa FE/waktu)**: dari `best_qs`, setiap iterasi membangkitkan `pool_sz` kandidat gerakan (relokasi, *size-matched swap*, reorder), menyaringnya via surrogate $O(1)$, lalu mengirim `bsz` (24–64) kandidat teratas ke `evaluate()`. Semua gerakan membaik pada VM yang saling *disjoint* digabung dan diuji 1 FE tambahan (*disjoint move merging*) untuk mempercepat konvergensi.
+- **Track 2 (Direct True-Oracle Pareto Polish — 50% sisa FE/waktu)**: memilih *seed* terbaik dari `archive` dengan kredit potensi polish (`sw_seed = 1.45 * sw`), lalu meminimalkan langsung $P = f_{\text{oracle}} + 0.24 \cdot \widehat{\text{SLA}}$ (dengan `sla_sig = 0.50`) di bawah batas keras `f_cap = 1.010 * best_f`. Bila *seed* mulai di atas `f_cap`, mode *recovery* (`lp_cur = 0.12`) terlebih dahulu menarik fitness masuk ke `<= f_cap` sebelum menuruni front Pareto.
+- **Seleksi Akhir**: dari seluruh jadwal terverifikasi di `archive`, dipilih jadwal dengan nilai $f_{\text{oracle}} + 0.24 \cdot \widehat{\text{SLA}}$ terkecil yang memenuhi $f_{\text{oracle}} \le 1.010 \cdot \text{best\_f}$.
 
 ---
 
 ## Pelajaran Utama & Batas Teoretis
 
-1. **Identifikasi Sistem (*Gray-Box*) adalah Pengungkit Terbesar**: beralih dari optimasi *black-box*/nominal ke rekonstruksi analitik $(L, \text{MIPS})$ melompatkan performa dari ~75 ke rentang 92–95.
-2. **Desain Probe Menentukan Akurasi di Bawah Pembulatan 4 Digit**: probe yang terlalu ekstrem memicu penalti atau *makespan* raksasa yang menghapus sinyal gradien; sebaliknya, probe yang terlalu sempit (hanya beberapa VM tetap) membuat VM lain buta pada *noisy-MIPS*. Rotasi *mid-contrast* + *extreme-contrast* memecahkan kedua masalah sekaligus.
-3. **Stabilitas *Single-Core* Membutuhkan Disiplin RNG & Kompleksitas**: isolasi `rng`, identitas Woodbury ($O(T^3)$), dan pembatasan langkah Newton (`v` clamp) adalah pembeda antara `S = 93–96` dan `S ≈ 100`.
-4. **Batas Teoretis (*True-Oracle Pareto Ceiling*)**: pengujian dengan oracle sejati (mengetahui $L_{\text{true}}$ dan $\text{MIPS}_{\text{true}}$ secara eksak) pada 6 instance publik menunjukkan puncak `Q ≈ 99.17` dan `K ≈ 85.00` (batas atas nilai sekitar **96.6/100**), karena jangkar fitness optimal (`A3`) dan kepatuhan SLA optimal (`Rbest`) secara fisik saling bertentangan pada instance dengan deadline ketat.
+1. **Identifikasi Sistem (*Gray-Box*) & Pemisahan MIPS adalah Pengungkit Terbesar**: beralih dari optimasi nominal ke rekonstruksi analitik $(L, \text{MIPS})$ melompatkan skor dari 75 → 92–95, dan memisahkan identifikasi MIPS via *Direct MIPS ID + Cross-Tier Anchors* membawa `S` ke **100.0** dan skor total ke **96/100**.
+2. **Desain Probe Menentukan Efisiensi `E` & Presisi 4 Digit**: *2-Block Active-Set Cascade* mengubah sistem *underdetermined* pada `cp10`/`cp25` tier Tight menjadi *overdetermined* untuk task-task dominan, menaikkan `E` publik hingga `+8.8` poin pada `P-R-T` dan `E` server ke `95.6`.
+3. **Stabilitas *Single-Core* Membutuhkan Disiplin RNG, Kompleksitas, dan Batas Pareto**: isolasi `rng`, identitas Woodbury ($O(T^3)$), *v-step clamping*, serta batas Pareto ketat (`mr = 1.010`) menjaga `CV < 0.5%` (`S = 100.0` di server).
+4. **Batas Teoretis (*True-Oracle Pareto Ceiling*)**: pengujian dengan oracle sejati (mengetahui $L_{\text{true}}$ dan $\text{MIPS}_{\text{true}}$ secara eksak) pada 6 instance publik menunjukkan puncak `Q ≈ 99.2` dan `K ≈ 85.0` (batas atas nilai sekitar **96.6/100**), karena jangkar fitness optimal (`A3`) dan kepatuhan SLA optimal (`Rbest`) secara fisik saling bertentangan pada instance dengan deadline ketat.
 
 ---
 
 ## Berkas Terkait & Cara Menjalankan
 
-- [gbo_dlns_solver.py](gbo_dlns_solver.py) — Solver utama terbaru (`GBO-DLNS v4`, penerus langsung dari `#496` skor 95).
+- [gbo_dlns_solver.py](gbo_dlns_solver.py) — Solver utama terbaru (**`DMI-GBO-DLNS v12`**, submission `#533`, skor server **96/100 · A**).
 - [gbo_sa_solver.py](gbo_sa_solver.py) — Solver generasi pertama–ketiga (`GBO-SA v1–v3`, skor server 87 → 92).
 - [README_GBO_SA.md](README_GBO_SA.md) — Dokumentasi teknis khusus `GBO-SA v2`.
 - [solver.py](solver.py) — Baseline QSNS Round 4 (tetap utuh sesuai manifest handoff).
