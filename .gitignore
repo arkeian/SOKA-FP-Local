@@ -11,6 +11,7 @@
 !/gbo_sa_solver.py
 !/gbo_dlns_solver.py
 !/fallback_solver.py
+!/soka_alns_solver.py
 !/requirements.txt
 !/round4/
 !/round4/**

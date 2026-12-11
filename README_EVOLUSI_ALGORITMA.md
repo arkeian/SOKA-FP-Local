@@ -25,6 +25,7 @@ dengan **Q** (*Quality*, median fitness antar-seed), **S** (*Consistency*, koefi
 | **Fase 7 (95)** | **GBO-DLNS v4 (`#498`)** ([gbo_dlns_solver.py](gbo_dlns_solver.py)) | **95** (A) | 97.9 | 96.8 | 94.3 | 81.3 | **96** (`Q=98.6, S=100, E=94.5, K=82.2`) | Menutup *Phantom VM Trap* (`step_v` clamp + *per-tier Fisher shrinkage*) + *L2 Makespan Plateau Breaker*; `S` pulih `93.4 → 96.8` |
 | **Fase 8 (95)** | **DMI-GBO-DLNS v5 (`#530`)** ([gbo_dlns_solver.py](gbo_dlns_solver.py)) | **95** (A) | 98.5 | **100.0** | 94.9 | 80.7 | **96** (`Q=98.5, S=100, E=94.5, K=82.1`) | **Decoupled Direct MIPS ID** (deteksi Clean/Noisy MIPS 100% sebelum `cp10`); **`S` sempurna 100.0**, `H-G3` melonjak `91.5 → 96.4` |
 | **Fase 9 (96)** | **DMI-GBO-DLNS v12 (`#533`)** ([gbo_dlns_solver.py](gbo_dlns_solver.py)) | **96** (A) | **98.6** | **100.0** | **95.6** | 81.3 | **96** (`Q=98.5, S=100, E=96.2, K=82.8`) | **Cross-Tier DMI Anchors (`K_t > 1`)** + **2-Block Active-Set Cascade (Tight `E`)** + **EDD-MCT Homotopy & Direct True-Oracle Pareto Polish (`K`)** |
+| **Fase 10 (Pasca-96)** | **SOKA-ALNS v3** ([soka_alns_solver.py](soka_alns_solver.py)) | *(siap uji)* | — | — | — | — | **96** (`Q=98.8, S=100, E=96.3, K=82.1`, *exact* `96.06`) | Arsitektur ringkas (`1.212` baris, -28%): **2-Stage Fast DMI** (8 FE), **Unified LM**, **`cmct`**, **2-for-1 & 3-Cycle Ejection**, serta *O(\|q_j\|) array-patched* True-Oracle Polish |
 
 ---
 
@@ -41,7 +42,8 @@ flowchart TD
     G -->|"Rotating Mid+Ext Probes (64 VM)<br/>+ ValueError guard"| H["GBO-DLNS v3 #496<br/>Server: 95 (Q=98.1, E=94.0)"]
     H -->|"Step clamp v + Per-tier Fisher<br/>+ L2 Plateau Breaker"| I["GBO-DLNS v4 #498<br/>Server: 95 (S=96.8, E=94.3)"]
     I -->|"Decoupled Direct MIPS ID<br/>+ VND Bottleneck/Cost Swap"| J["DMI-GBO-DLNS v5 #530<br/>Server: 95 (Q=98.5, S=100.0, H-G3=96.4)"]
-    J -->|"Cross-Tier DMI Anchors +<br/>2-Block Active-Set Cascade +<br/>EDD-MCT Homotopy & Pareto Polish"| K["DMI-GBO-DLNS v12 #533 (Workspace)<br/>Server: 96 (Q=98.6, S=100.0, E=95.6, K=81.3)"]
+    J -->|"Cross-Tier DMI Anchors +<br/>2-Block Active-Set Cascade +<br/>EDD-MCT Homotopy & Pareto Polish"| K["DMI-GBO-DLNS v12 #533<br/>Server: 96 (Q=98.6, S=100.0, E=95.6, K=81.3)"]
+    K -->|"2-Stage Fast DMI (8 FE) + Unified LM +<br/>cmct + 2-for-1 & 3-Cycle Ejection +<br/>O(|q_j|) Incremental Polish (1.212 baris)"| L["SOKA-ALNS v3 (Workspace)<br/>Lokal: 96 (Q=98.84, S=100.0, E=96.30)"]
 ```
 
 ---
@@ -282,6 +284,28 @@ flowchart TD
 
 ---
 
+### Fase 10 (Pasca-96): `SOKA-ALNS v3` ([soka_alns_solver.py](soka_alns_solver.py)) — Arsitektur Ringkas, *Ejection Chains*, dan *Incremental Oracle Polish*
+
+Untuk melampaui `#533` sekaligus memangkas kompleksitas kode (`gbo_dlns_solver.py` telah mencapai 1.684 baris), dibangun solver baru di [soka_alns_solver.py](soka_alns_solver.py) (`1.212` baris, `75 KB` — **472 baris / 28% lebih ringkas**) dengan lima penyempurnaan utama:
+
+1. **2-Stage Fast Direct MIPS ID (8 FE Screen)**: alih-alih langsung mengirim `m` probe untuk semua VM, Stage 0a mengirim hanya **8 FE** (*diverse-VM*) untuk skrining *Clean vs Noisy MIPS* (`< 10 ms`). Jika *Clean*, identifikasi VM langsung selesai (menghemat **12–56 FE** sebelum `cp10`); jika *Noisy*, barulah Stage 0b melengkapi sisa VM + *Cross-Tier Anchor Probes*.
+2. **Unified Log-Space LM Engine**: menyatukan solver LM penuh dan *2-Block Active-Set Cascade* ke dalam satu fungsi `_lm`, menghapus duplikasi kode tanpa kehilangan akurasi.
+3. **Konstruktor `cmct` (Joint Cost+Makespan+SLA)**: kami sempat menguji relaksasi LP global via `scipy.optimize.linprog` (HiGHS) yang mencapai `Q=99.7, K=85.8` pada `P-G-N` di uji coba, namun impor `scipy.optimize` memakan *virtual address space* `> 512 MB` sehingga memicu `MemoryError` pada batas RAM `512 MB` di sandbox. Dependensi `scipy` dicabut total (kembali ke `stdlib + numpy` `< 100 MB` RAM) dan diganti konstruktor ringan `cmct` yang meminimalkan makespan, cost, dan lateness secara simultan dalam `~2 ms`.
+4. **Hybrid ALNS-Ejection Search (`alns_search`)**: menambahkan dua operator baru di atas `FastModel`:
+   - **2-for-1 Bin-Packing Swap** (`1 task besar ↔ 2 task kecil`) untuk memecah *plateau* makespan dan cost.
+   - **3-VM Cyclic Ejection Shift** (`j → k → l → j`) untuk merelokasi task kritis sambil menjaga keseimbangan beban (*DI*).
+5. **Fast Incremental True-Oracle Pareto Polish (`fast_oracle_polish`)**: mengganti rekonstruksi array penuh $O(n)$ per kandidat dengan *array patching* $O(|q_j|)$, menambahkan **2-for-1 swap langsung pada oracle asli**, dan menaikkan batch adaptif hingga `bsz = 80`.
+
+**Verifikasi Terukur `SOKA-ALNS v3`:**
+- **Benchmark Publik (6 Instance × 5 Seed = 30 Run)**: **96/100 (A)** (`exact = 96.06`, melampaui `#533 = 95.95`) — **`Q = 98.84`** (`+0.32` vs `#533`; `P-R-T = 100.0`, `P-G-N = 99.1`, `P-S-T = 99.0`), **`S = 100.00`** (6/6 sempurna), **`E = 96.30`** (`+0.15` vs `#533`), `K = 82.06`.
+- **Stress-Test 14 Kasus *Hidden-Like* & *Noisy-MIPS* Multi-Tier (14/14 OK)**:
+  - `H-G-1000-N-NS25` (`n=1000, ±25%`): gap `+0.23%`, `g10 = +2.16%`.
+  - `H-G-1000-T-NS25` (`n=1000, tight, ±25%`): gap `+0.28%`, `g10 = +5.11%`.
+  - `r4-assessment-004` (`n=1000, Kt=4, tight, ±20%`): gap `-2.19%`, `g10 = +5.17%`.
+  - `r4-assessment-011` (`n=600, Kt=4, normal, ±20%`): gap `-0.31%`, `g10 = +0.44%`.
+
+---
+
 ## Pelajaran Utama & Batas Teoretis
 
 1. **Identifikasi Sistem (*Gray-Box*) & Pemisahan MIPS adalah Pengungkit Terbesar**: beralih dari optimasi nominal ke rekonstruksi analitik $(L, \text{MIPS})$ melompatkan skor dari 75 → 92–95, dan memisahkan identifikasi MIPS via *Direct MIPS ID + Cross-Tier Anchors* membawa `S` ke **100.0** dan skor total ke **96/100**.
@@ -293,7 +317,8 @@ flowchart TD
 
 ## Berkas Terkait & Cara Menjalankan
 
-- [gbo_dlns_solver.py](gbo_dlns_solver.py) — Solver utama terbaru (**`DMI-GBO-DLNS v12`**, submission `#533`, skor server **96/100 · A**).
+- [soka_alns_solver.py](soka_alns_solver.py) — Solver terbaru (**`SOKA-ALNS v3`**, `1.212` baris, lokal `Q=98.84, S=100.0, E=96.30`, siap uji server).
+- [gbo_dlns_solver.py](gbo_dlns_solver.py) — Solver utama terverifikasi server (**`DMI-GBO-DLNS v12`**, submission `#533`, skor server **96/100 · A**).
 - [gbo_sa_solver.py](gbo_sa_solver.py) — Solver generasi pertama–ketiga (`GBO-SA v1–v3`, skor server 87 → 92).
 - [README_GBO_SA.md](README_GBO_SA.md) — Dokumentasi teknis khusus `GBO-SA v2`.
 - [solver.py](solver.py) — Baseline QSNS Round 4 (tetap utuh sesuai manifest handoff).
