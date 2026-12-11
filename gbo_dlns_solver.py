@@ -260,8 +260,22 @@ def construct_mct(mdl):
     return qs
 
 
+def construct_edd_mct(mdl):
+    """Fastest-Fit EDD constructor + Moore-Hodgson: launches directly into the high-Compliance K basin."""
+    qs, free, dl = [[] for _ in range(mdl.m)], [[0.0] * c for c in mdl.pes], mdl.dl
+    order = sorted(range(mdl.n), key=lambda x: (dl[x] if dl is not None else x, mdl.L[x]))
+    for i in order:
+        bj, bc, bf = -1, 0, 1e300
+        for j in mdl.eligible[i]:
+            c = 0 if (len(free[j]) == 1 or free[j][0] <= free[j][1]) else 1
+            fin = free[j][c] + mdl.et[j][i]
+            if fin < bf: bf, bj, bc = fin, j, c
+        free[bj][bc] += mdl.et[bj][i]; qs[bj].append(i)
+    return [mdl.order_vm(j, q)[0] for j, q in enumerate(qs)]
+
+
 class GrayBoxID:
-    """Log-space Levenberg-Marquardt Joint (L, MIPS) Identifier + Calibrated Fisher Sigma."""
+    """Decoupled Direct MIPS + Log-space LM Identifier + Calibrated Fisher Sigma."""
     def __init__(self, p):
         self.n, self.m = p.n, p.m
         self.L_est = np.array(p.est_length, float)
@@ -279,21 +293,13 @@ class GrayBoxID:
         self.multi_vms = set(int(j) for j in np.flatnonzero(self.pes > 1))
         self.hist, self.u, self.v = [], np.zeros(self.n), np.zeros(self.m)
         self.s0, self.init, self.over_init, self.locked, self.used_beta = 1.0, False, False, False, False
+        self.mips_fixed, self.warm_fit, self.K_t = False, False, 1
         self.val_rmse, self.rel_val, self.val_s0_rel = math.inf, 1.0, 1.0
         self.sig_vec, self._diag_u = np.full(self.n, 0.35), None
-        le_log = np.log(np.maximum(self.L_est, 1.0))
-        self.z = (le_log - float(np.mean(le_log))) / max(float(np.std(le_log)), 1e-6)
         self.u_prior = np.zeros(self.n)
         self.dbg = None
 
-    def _init_prior(self, obs, allow_slope=False):
-        sub = obs[::max(1, len(obs) // 48)]
-        f0 = [self._eval_grad(np.ones(self.n), np.ones(self.m), o, 15.0, False)[0] for o in sub]
-        ys_sub = [o[14] for o in sub]
-        self.s0 = float(np.clip(np.median(ys_sub) / max(np.median(f0), 1e-6), 0.12, 4.0))
-        self.u_prior = np.full(self.n, math.log(self.s0))
-
-    def add_obs(self, assign, prio, y):
+    def _pack_obs(self, assign, prio, y):
         a = np.asarray(assign, np.int64)
         pr = np.arange(self.n, dtype=float) if prio is None else np.asarray(prio, float)
         order = np.lexsort((self.ids, pr, a)); a_s = a[order]
@@ -302,9 +308,150 @@ class GrayBoxID:
         seg_vm, seg_id = a_s[starts], np.cumsum(ns) - 1
         vspan = {j: (s0, s1) for s0, s1, j in zip(starts.tolist(), ends.tolist(), seg_vm.tolist())}
         msegs = [(s0, s1, j) for j, (s0, s1) in vspan.items() if j in self.multi_vms]
-        self.hist.append((order, a_s, starts, ends, seg_vm, seg_id, vspan, msegs, self.inv_mips[a_s],
-                          self.rate[a_s], self.inv_pes[a_s], self.pes[a_s] == 1,
-                          None if self.dl is None else self.dl[order], self.L_est[order], float(y)))
+        return (order, a_s, starts, ends, seg_vm, seg_id, vspan, msegs, self.inv_mips[a_s],
+                self.rate[a_s], self.inv_pes[a_s], self.pes[a_s] == 1,
+                None if self.dl is None else self.dl[order], self.L_est[order], float(y))
+
+    def _init_prior(self, obs):
+        sub = obs[::max(1, len(obs) // 48)]
+        bv = np.exp(self.v)
+        f0 = [self._eval_grad(np.ones(self.n), bv, o, 15.0, False)[0] for o in sub]
+        ys_sub = [o[14] for o in sub]
+        self.s0 = float(np.clip(np.median(ys_sub) / max(np.median(f0), 1e-6), 0.12, 4.0))
+        self.u_prior = np.full(self.n, math.log(self.s0))
+
+    def add_obs(self, assign, prio, y):
+        self.hist.append(self._pack_obs(assign, prio, y))
+
+    def direct_mips_id(self, p, evaluate, stop_t):
+        """Spend m (Kt=1) or m+2*(Kt-1)+2 (Kt>1) concentration + cross-tier anchor probes to solve VM MIPS."""
+        n, m = self.n, self.m
+        ram_req, vm_ram = p.ram_req, p.ram
+        tier_map, t_tier = {}, np.zeros(n, dtype=np.int64)
+        for i in range(n):
+            mr = min(vm_ram[j] for j in range(m) if vm_ram[j] >= ram_req[i])
+            if mr not in tier_map: tier_map[mr] = len(tier_map)
+            t_tier[i] = tier_map[mr]
+        K_t = len(tier_map)
+        self.K_t = K_t
+        max_ram = max(vm_ram)
+        lower_rams = sorted(r for r in tier_map if r < max_ram)[:5]
+        need_fe = m + (2 * len(lower_rams) + 2 if K_t > 1 else 0)
+        if evaluate.remaining < need_fe + 20:
+            return False
+        pr = [-float(d) for d in p.deadline] if p.deadline is not None else list(range(n))
+        elig_lists = [p.eligible_vms(i) for i in range(n)]
+        probes = []
+        for k in range(m):
+            a = [0] * n; bg = 0
+            for i in range(n):
+                if ram_req[i] <= vm_ram[k]:
+                    a[i] = k
+                else:
+                    el = [j for j in elig_lists[i] if j != k]
+                    a[i] = el[bg % len(el)] if el else elig_lists[i][0]
+                    bg += 1
+            probes.append((a, pr))
+        if K_t > 1:
+            top_vms = [j for j in range(m) if vm_ram[j] == max_ram]
+            anchor_vms = top_vms[:2] if len(top_vms) >= 2 else top_vms
+            for r_lim in lower_rams:
+                for ka in anchor_vms:
+                    a = [0] * n; bg = 0
+                    for i in range(n):
+                        if ram_req[i] <= r_lim:
+                            a[i] = ka
+                        else:
+                            el = [j for j in elig_lists[i] if j != ka]
+                            a[i] = el[bg % len(el)] if el else elig_lists[i][0]
+                            bg += 1
+                    probes.append((a, pr))
+            for e in range(2):
+                a = [elig_lists[i][(i + e * 7) % len(elig_lists[i])] for i in range(n)]
+                probes.append((a, pr))
+        obs = [self._pack_obs(a, pr_i, res.fitness)
+               for (a, pr_i), res in zip(probes, evaluate(probes))
+               if res.feasible and res.fitness is not None]
+        T = len(obs)
+        if T < m:
+            return False
+        ys = np.array([o[14] for o in obs]); ym = max(0.20, float(np.median(ys)))
+        f0 = np.array([self._eval_grad(np.ones(n), np.ones(m), o, 5.0, False)[0] for o in obs])
+        s_init = float(np.clip(np.median(ys) / max(np.median(f0), 1e-6), 0.12, 4.0))
+
+        def solve_tiny(fit_v, u_t0, v0, iters):
+            dim = K_t + (m if fit_v else 0)
+            ut, v = u_t0.copy(), v0.copy()
+            J, res = np.empty((T, dim)), np.empty(T)
+            damp, rmse = 0.02, math.inf
+            for it in range(iters):
+                if clock() >= stop_t: break
+                a, b, tau = np.exp(ut[t_tier]), np.exp(v), max(2.2, 16.0 * (0.60 ** it))
+                for ti, o in enumerate(obs):
+                    Fh, gu, gv = self._eval_grad(a, b, o, tau, True, fit_v)
+                    J[ti, :K_t] = np.bincount(t_tier, weights=gu, minlength=K_t)
+                    if fit_v: J[ti, K_t:] = gv
+                    res[ti] = o[14] - Fh
+                rmse = float(np.sqrt(np.mean(res * res)))
+                if rmse < 0.0003 * ym: break
+                JTJ, JTr = J.T @ J, J.T @ res
+                diag = np.diag(JTJ).copy()
+                pd = np.full(dim, 1e-5 * ym * ym)
+                if fit_v: pd[K_t:] = 1e-4 * ym * ym
+                td = np.zeros(dim)
+                if fit_v: td[K_t:] = v
+                try:
+                    step = np.linalg.solve(JTJ + np.diag(damp * diag + pd), JTr - pd * td)
+                except np.linalg.LinAlgError:
+                    damp = min(10.0, damp * 5.0); continue
+                step[:K_t] = np.clip(step[:K_t], -0.8, 0.8)
+                if fit_v: step[K_t:] = np.clip(step[K_t:], -0.35, 0.35)
+                br, bu, bv, acc = rmse, ut, v, False
+                for lr in (1.0, 0.5, 0.25):
+                    utn = np.clip(ut + lr * step[:K_t], math.log(0.05), math.log(15.0))
+                    if fit_v:
+                        vn = np.clip(v + lr * step[K_t:], math.log(0.55), math.log(1.85))
+                        vm = float(np.mean(vn)); vn -= vm; utn = np.clip(utn + vm, math.log(0.05), math.log(15.0))
+                    else: vn = v
+                    an, bn = np.exp(utn[t_tier]), np.exp(vn)
+                    rn = math.sqrt(sum((o[14] - self._eval_grad(an, bn, o, 5.0, False)[0]) ** 2 for o in obs) / T)
+                    if rn < br:
+                        br, bu, bv, acc = rn, utn, vn, True
+                        if lr == 1.0 and rn < rmse * 0.85: break
+                if acc: ut, v = bu, bv; damp = max(1e-5, damp * 0.5)
+                else: damp = min(10.0, damp * 5.0)
+            return ut, v, rmse / ym
+
+        ut0 = np.full(K_t, math.log(s_init))
+        ut_c, _, rc = solve_tiny(False, ut0, np.zeros(m), 10)
+        if rc <= 0.004:
+            self.s0 = math.exp(float(np.median(ut_c)))
+            self.u_prior = np.full(n, math.log(self.s0))
+            self.u[:], self.v[:] = self.u_prior.copy(), 0.0
+            self.locked, self.used_beta, self.mips_fixed = True, False, True
+            self.dbg = ('dmi_clean', round(rc, 5), K_t)
+            return True
+        ut_j, v_j, rj = solve_tiny(True, ut_c, np.zeros(m), 16)
+        std_v = float(np.std(v_j))
+        use_v = (rc > 0.008 and rj < rc * 0.55 and std_v > 0.025)
+        self.locked = True
+        if use_v:
+            self.used_beta = True
+            self.mips_fixed = (rj < (0.0025 if K_t == 1 else 0.0028))
+            self.v = v_j.copy() if self.mips_fixed else np.clip(v_j, math.log(0.65), math.log(1.55))
+            vm = float(np.mean(self.v)); self.v -= vm
+            self.s0 = math.exp(float(np.median(ut_j)) + vm)
+            self.u_prior = np.full(n, math.log(self.s0))
+            self.u[:] = self.u_prior.copy()
+            self.dbg = ('dmi_noisy', round(rc, 4), round(rj, 4), round(std_v, 4), int(self.mips_fixed))
+        else:
+            self.used_beta, self.mips_fixed = False, True
+            self.v[:] = 0.0
+            self.s0 = math.exp(float(np.median(ut_c)))
+            self.u_prior = np.full(n, math.log(self.s0))
+            self.u[:] = self.u_prior.copy()
+            self.dbg = ('dmi_clean2', round(rc, 4), round(rj, 4), round(std_v, 4))
+        return True
 
     def _eval_grad(self, alpha, beta, obs, tau, grad=True, fit_b=False):
         order, a_s, starts, ends, seg_vm, seg_id, vspan, msegs, im_s, rt_s, ip_s, is1, dl_s, Le_s, _ = obs
@@ -460,13 +607,18 @@ class GrayBoxID:
                 if damp >= 8.0: break
             if not accepted and damp >= 8.0: break
         if fit_b and diag_v is not None:
-            med_dv = float(np.median(diag_v))
-            if med_dv > 1e-12:
-                thr_dv = 0.02 * med_dv
-                weak = diag_v < thr_dv
+            # Per-cost-rate-tier weak-VM check so valid SMALL VMs (naturally lower rate^2) are never shrunk
+            cr = self.rate * self.inv_mips
+            for c_val in np.unique(np.round(cr, 7)):
+                mask = np.abs(cr - c_val) < 1e-7
+                if not np.any(mask): continue
+                t_med = float(np.median(diag_v[mask]))
+                if t_med <= 1e-12: continue
+                thr_dv = 0.015 * t_med
+                weak = mask & (diag_v < thr_dv)
                 if np.any(weak):
                     v = np.where(weak, v * (diag_v / thr_dv), v)
-                    vm = float(np.mean(v)); v -= vm; u = np.clip(u + vm, ulo, uhi)
+            vm = float(np.mean(v)); v -= vm; u = np.clip(u + vm, ulo, uhi)
         if diag_u is not None: self._diag_u = diag_u
         return u, v, rmse
 
@@ -477,25 +629,42 @@ class GrayBoxID:
         ys = np.array([o[14] for o in obs]); ym = max(0.20, float(np.median(ys)))
         is_over = len(obs) >= self.n
         if not self.init:
-            self._init_prior(obs, allow_slope=(not is_over))
-            self.u[:], self.v[:], self.init = self.u_prior.copy(), 0.0, True
+            self._init_prior(obs)
+            self.u[:], self.init = self.u_prior.copy(), True
+            if not self.locked: self.v[:] = 0.0
             if is_over: self.over_init = True
         elif is_over and not self.over_init:
-            self._init_prior(obs, allow_slope=False)
-            self.u[:], self.v[:], self.over_init = self.u_prior.copy(), 0.0, True
+            self._init_prior(obs)
+            self.u[:], self.over_init = self.u_prior.copy(), True
+            if not self.locked: self.v[:] = 0.0
+            self.warm_fit = False
         nv = min(28, max(10, len(obs) // 20)); tr_o, va_o = obs[:-nv], obs[-nv:]
-        vz = np.zeros(self.m)
-        self.val_s0_rel = self._rmse(self.u_prior, vz, va_o) / ym
-        if self.locked and allow_beta:
-            t_mid = clock() + max(0.2, stop_t - clock()) * 0.72
-            u_tr, v_tr, _ = self._lm(tr_o, self.u, self.v, self.used_beta, max(3, max_iters - 2), t_mid, ym, 0.010, 2)
+        self.val_s0_rel = self._rmse(self.u_prior, self.v, va_o) / ym
+        if self.mips_fixed:
+            # MIPS already solved to ~0.01% (or confirmed Clean) by Direct MIPS ID -> fast u-only LM!
+            d0, to0 = (0.010, 2) if self.warm_fit else (0.024, 0)
+            t_mid = clock() + max(0.2, stop_t - clock()) * 0.74
+            u_tr, v_tr, _ = self._lm(tr_o, self.u, self.v, False, max_iters, t_mid, ym, d0, to0)
             vr = self._rmse(u_tr, v_tr, va_o)
-            if clock() < stop_t - 0.10:
-                u_tr, v_tr, _ = self._lm(obs, u_tr, v_tr, self.used_beta, 3, stop_t, ym, 0.006, 6)
-            self.u, self.v = u_tr, v_tr
+            if is_over and clock() < stop_t - 0.10:
+                u_tr, v_tr, _ = self._lm(obs, u_tr, v_tr, False, 3, stop_t, ym, 0.006, 6)
+            self.u, self.v, self.warm_fit = u_tr, v_tr, True
+            if math.isfinite(vr):
+                self.val_rmse, self.rel_val = vr, vr / ym
+        elif self.locked:
+            # Multi-RAM-tier Noisy MIPS warm-started by Direct MIPS ID
+            do_b = allow_beta and len(tr_o) >= int(0.95 * (self.n + self.m))
+            d0, to0 = (0.010, 2) if self.warm_fit else (0.024, 0)
+            t_mid = clock() + max(0.2, stop_t - clock()) * 0.74
+            u_tr, v_tr, _ = self._lm(tr_o, self.u, self.v, do_b, max_iters, t_mid, ym, d0, to0)
+            vr = self._rmse(u_tr, v_tr, va_o)
+            if is_over and clock() < stop_t - 0.10:
+                u_tr, v_tr, _ = self._lm(obs, u_tr, v_tr, do_b, 3, stop_t, ym, 0.006, 6)
+            self.u, self.v, self.warm_fit = u_tr, v_tr, True
             if math.isfinite(vr):
                 self.val_rmse, self.rel_val = vr, vr / ym
         else:
+            vz = np.zeros(self.m)
             can_b = allow_beta and len(tr_o) >= int(0.95 * (self.n + self.m))
             si = 4 if can_b else max_iters
             t_sc = clock() + max(0.2, stop_t - clock()) * (0.36 if can_b else 1.0)
@@ -508,7 +677,6 @@ class GrayBoxID:
                 else:
                     u2, v2, _ = self._lm(tr_o, self.u_prior, vz, True, 4, clock() + (stop_t - clock()) * 0.48, ym)
                     v2r = self._rmse(u2, v2, va_o); v2s = float(np.std(v2))
-                    self.dbg = (round(v2r / max(v1r, 1e-12), 3), round(v2s, 4), round(v1r / ym, 4))
                     if v2r < v1r * 0.80 and v2s > 0.032:
                         u2, v2, _ = self._lm(tr_o, u2, v2, True, max_iters, stop_t - 0.12, ym, 0.012, 4)
                         bu, bv, bval, ub = u2, v2, self._rmse(u2, v2, va_o), True
@@ -527,6 +695,92 @@ class GrayBoxID:
                 rs = np.minimum(rs, 0.09)
             self.sig_vec = rs
         return self.L_est * np.exp(self.u), self.mips_nom / np.exp(self.v)
+
+    def fit_active(self, act_idx, u_init, u_inact0, stop_t, iters=14, ru_val=4e-5):
+        """Overdetermined active-set LM for Tight-tier Block-Triangular probing (mips_fixed)."""
+        obs = self.hist
+        T, n = len(obs), self.n
+        if T < 16:
+            return u_init.copy(), u_inact0, 1.0, np.full(n, 0.30)
+        ys = np.array([o[14] for o in obs]); ym = max(0.20, float(np.median(ys)))
+        act_idx = np.asarray(act_idx, dtype=np.int64)
+        k_act = len(act_idx)
+        inact_mask = np.ones(n, bool); inact_mask[act_idx] = False
+        has_inact = bool(np.any(inact_mask))
+        dim = k_act + (1 if has_inact else 0)
+        ut = np.empty(dim)
+        ut[:k_act] = u_init[act_idx]
+        if has_inact: ut[-1] = float(u_inact0)
+        J, res = np.empty((T, dim)), np.empty(T)
+        b1 = np.exp(self.v)
+        sub = obs if T <= 180 else obs[::max(1, T // 64)]
+        ulo, uhi = math.log(0.05), math.log(15.0)
+        damp, rmse, prev_rmse, stall, diag_a = 0.02, math.inf, math.inf, 0, None
+        for it in range(iters):
+            if clock() >= stop_t: break
+            uf = np.full(n, ut[-1] if has_inact else 0.0)
+            uf[act_idx] = ut[:k_act]
+            a1, tau = np.exp(uf), max(2.2, 16.0 * (0.60 ** it))
+            for ti, o in enumerate(obs):
+                Fh, gu, _ = self._eval_grad(a1, b1, o, tau, True, False)
+                J[ti, :k_act] = gu[act_idx]
+                if has_inact: J[ti, -1] = float(np.sum(gu[inact_mask]))
+                res[ti] = o[14] - Fh
+            rmse = float(np.sqrt(np.mean(res * res)))
+            if rmse < 0.0004 * ym:
+                diag_a = np.sum(J[:, :k_act] ** 2, axis=0)
+                break
+            if it >= 4 and prev_rmse < math.inf and (prev_rmse - rmse) < 0.0025 * prev_rmse:
+                stall += 1
+                if stall >= 2:
+                    diag_a = np.sum(J[:, :k_act] ** 2, axis=0)
+                    break
+            else:
+                stall = 0
+            prev_rmse = rmse
+            JTJ, JTr = J.T @ J, J.T @ res
+            diag = np.diag(JTJ).copy(); diag_a = diag[:k_act].copy()
+            pd = np.full(dim, ru_val * ym * ym)
+            td = ut - float(np.median(ut[:k_act]))
+            if has_inact: td[-1] = ut[-1] - float(u_inact0)
+            rhs = JTr - pd * td
+            sr0 = math.sqrt(sum((o[14] - self._eval_grad(a1, b1, o, 5.0, False)[0]) ** 2 for o in sub) / len(sub))
+            accepted = False
+            for _retry in range(3):
+                if clock() >= stop_t: break
+                try:
+                    step = np.linalg.solve(JTJ + np.diag(damp * diag + pd), rhs)
+                except np.linalg.LinAlgError:
+                    damp = min(8.0, damp * 4.0); continue
+                step = np.clip(step, -1.0, 1.0)
+                br, bu, blr = sr0, ut, 0.0
+                for lr in (1.0, 0.5, 0.25):
+                    utn = np.clip(ut + lr * step, ulo, uhi)
+                    ufn = np.full(n, utn[-1] if has_inact else 0.0); ufn[act_idx] = utn[:k_act]
+                    an = np.exp(ufn)
+                    rn = math.sqrt(sum((o[14] - self._eval_grad(an, b1, o, 5.0, False)[0]) ** 2 for o in sub) / len(sub))
+                    if rn < br:
+                        br, bu, blr = rn, utn, lr
+                        if lr == 1.0 and rn < sr0 * 0.88: break
+                if blr > 0.0:
+                    ut, accepted = bu, True
+                    if blr >= 0.5: damp = max(1e-4, damp * 0.55)
+                    break
+                damp = min(8.0, damp * 4.0)
+                if damp >= 8.0: break
+            if not accepted and damp >= 8.0: break
+        uf = np.full(n, ut[-1] if has_inact else 0.0)
+        uf[act_idx] = ut[:k_act]
+        sig = np.full(n, 0.26)
+        if diag_a is not None:
+            sy = max(rmse, 0.0006 * ym)
+            sig[act_idx] = np.clip(1.25 / np.sqrt(np.maximum(diag_a, 0.0) / (sy * sy) + 1.0 / 0.09), 0.015, 0.14)
+        else:
+            sig[act_idx] = 0.05
+        self.u = uf.copy()
+        self.sig_vec = sig
+        self.val_rmse, self.rel_val = rmse, rmse / ym
+        return uf, (float(ut[-1]) if has_inact else float(u_inact0)), rmse / ym, sig
 
 
 def _extrema(stats, m):
@@ -891,11 +1145,13 @@ def hybrid_search(mdl: Surrogate, stop_t: float, rng, init_qs=None, t0_fac=0.005
     return [list(q) for q in qs], cur_f
 
 
-def oracle_polish(p, mdl, best_qs, best_f, evaluate, rng, stop_t, max_fe=None, sla_focus=False, sla_sig=None):
-    """Surrogate-Screened True-Oracle Batch Polish with Disjoint Move Merging & O(1) Compliance."""
+def oracle_polish(p, mdl, best_qs, best_f, evaluate, rng, stop_t, max_fe=None, sla_focus=False, sla_sig=None, sw_pol=0.0, max_f_cap=None):
+    """Surrogate-Screened True-Oracle Batch Polish with Disjoint Move Merging & Direct Pareto Compliance."""
     n, m, dl, L, elig, esets = p.n, p.m, mdl.dl, mdl.L, mdl.eligible, mdl.elig_sets
     inv_m = 1.0 / m
-    sig_p = (1.0 if sla_sig is None else float(sla_sig)) if sla_focus else 0.0
+    sig_p = (0.50 if sla_sig is None else float(sla_sig)) if sla_focus else 0.0
+    sw_p = float(sw_pol) if sw_pol > 0.0 else 0.26
+    f_cap = best_f if max_f_cap is None else float(max_f_cap)
     mdl.set_mode(sig_p, 1.0)
     cur_st = [mdl.vm_stats(j, best_qs[j]) for j in range(m)]
     sc, sl, stard, slate, sresp = (sum(s[k] for s in cur_st) for k in (1, 2, 3, 4, 5))
@@ -903,8 +1159,14 @@ def oracle_polish(p, mdl, best_qs, best_f, evaluate, rng, stop_t, max_fe=None, s
     mmk, mcr = top[0][0] + 1e-9, max(mdl.cost_rate) + 1e-9
     v_out = [1.0 + 3.0 * (cur_st[j][0] / mmk) + 1.5 * (mdl.cost_rate[j] / mcr) + 4.0 * cur_st[j][4] for j in range(m)]
     v_in = [1.0 + 3.0 * (1.0 - cur_st[j][0] / mmk) + 2.0 * (1.0 - mdl.cost_rate[j] / mcr) for j in range(m)]
-    fw, lp, fe0 = [x * x for x in mdl.mips], (0.45 if sla_focus else 0.24), evaluate.used
-    cur_sla = (stard / n / mdl.Mn + slate / n) if (sla_focus and dl is not None) else 0.0
+    fw, lp, fe0 = [x * x for x in mdl.mips], (0.52 if sla_focus else 0.24), evaluate.used
+
+    def _sla_pen(M, c_, td_, lt_):
+        s_ = (td_ / n / mdl.Mn + lt_ / n) if dl is not None else 0.0
+        p_ = (max(0.0, M - mdl.D) / mdl.D if mdl.D else 0.0) + (max(0.0, c_ - mdl.Cmax) / mdl.Cmax if mdl.Cmax else 0.0)
+        return s_ + mdl.base_lam * p_
+
+    cur_sla = _sla_pen(top[0][0], sc, stard, slate) if sla_focus else 0.0
 
     def cur_f_eval():
         di = (top[6][0] - top[3][0]) / (sl * inv_m) if sl > 0.0 else 0.0
@@ -922,7 +1184,7 @@ def oracle_polish(p, mdl, best_qs, best_f, evaluate, rng, stop_t, max_fe=None, s
         cur_st = [mdl.vm_stats(j, best_qs[j]) for j in range(m)]
         sc, sl, stard, slate, sresp = (sum(s[k] for s in cur_st) for k in (1, 2, 3, 4, 5))
         top = _extrema(cur_st, m)
-        cur_sla = (stard / n / mdl.Mn + slate / n) if (sla_focus and dl is not None) else 0.0
+        cur_sla = _sla_pen(top[0][0], sc, stard, slate) if sla_focus else 0.0
         cur_sf = cur_f_eval()
 
     def surr_score(ch):
@@ -944,20 +1206,24 @@ def oracle_polish(p, mdl, best_qs, best_f, evaluate, rng, stop_t, max_fe=None, s
         if mdl.wR: f += mdl.wR * rp_
         if mdl.D and M > mdl.D: f += mdl.lam * (M - mdl.D) / mdl.D
         if mdl.Cmax and c_ > mdl.Cmax: f += mdl.lam * (c_ - mdl.Cmax) / mdl.Cmax
-        nsla = (td_ / n / mdl.Mn + lt_ / n) if dl is not None else 0.0
-        return (f + 0.30 * nsla) if sla_focus else f, nsla, f
+        nsla = _sla_pen(M, c_, td_, lt_) if sla_focus else 0.0
+        if sla_focus:
+            w_cur = (0.12 * sw_p) if best_f > f_cap else sw_p
+            return f + w_cur * nsla, nsla, f
+        return f, nsla, f
 
     while evaluate.remaining > 0 and clock() < stop_t:
         rem = evaluate.remaining if max_fe is None else min(evaluate.remaining, max_fe - (evaluate.used - fe0))
-        bsz = min(rem, 48 if rem > 256 else (24 if rem > 48 else rem))
+        bsz = min(rem, 64 if rem > 600 else (48 if rem > 256 else (24 if rem > 48 else rem)))
         if bsz <= 0: break
         late = mdl.find_late(best_qs, cur_st)
-        pool_sz = bsz * 2 if (clock() < stop_t - 0.15 and m <= 64) else bsz
+        lp_cur = (0.12 if best_f > f_cap else lp) if sla_focus else lp
+        pool_sz = (int(bsz * 1.65) if bsz >= 64 else bsz * 2) if (clock() < stop_t - 0.15 and m <= 64) else bsz
         pool, seen, att = [], set(), 0
         while len(pool) < pool_sz and att < pool_sz * 5:
             att += 1; r = rng.random()
-            if (late and r < lp) or r < 0.56:
-                is_late = bool(late and r < lp)
+            if (late and r < lp_cur) or r < 0.56:
+                is_late = bool(late and r < lp_cur)
                 if is_late:
                     j, x, i = rng.choice(late); ws = fw
                     if x >= len(best_qs[j]) or best_qs[j][x] != i: continue
@@ -1020,14 +1286,23 @@ def oracle_polish(p, mdl, best_qs, best_f, evaluate, rng, stop_t, max_fe=None, s
         moves = [(mv, ns_v, sf_v) for _, ns_v, sf_v, mv in chosen]
         sols = [queues_to_sol([mv[2].get(v, best_qs[v]) for v in range(m)], n) for mv, _, _ in moves]
         imp = []
+        cur_P = best_f + sw_p * cur_sla
         for (mv, ns, sf_v), res in zip(moves, evaluate(sols)):
             if not res.feasible or res.fitness is None: continue
-            df, vms = best_f - res.fitness, mv[1]
+            rf, vms = res.fitness, mv[1]
+            df = best_f - rf
             if sla_focus:
-                if (df > 0.0 and ns <= cur_sla * 1.02 + 0.0012) or (df == 0.0 and ns < cur_sla - 0.0003 and sf_v <= cur_sf + 0.0004):
-                    imp.append((df + 0.30 * (cur_sla - ns), mv, res.fitness, ns))
+                nP = rf + sw_p * ns
+                if best_f > f_cap:
+                    if df > 0.0 and (ns <= cur_sla + 0.004 or nP < cur_P - 1e-6):
+                        imp.append((df + sw_p * (cur_sla - ns), mv, rf, ns))
+                elif rf <= f_cap and nP < cur_P - 1e-6:
+                    if df >= 0.0 or (ns < cur_sla - 0.0004 and sf_v <= cur_sf + (rf - best_f) + 0.0025):
+                        imp.append((cur_P - nP, mv, rf, ns))
+                        v_out[vms[0]] = min(50.0, v_out[vms[0]] * 1.40 + 0.8)
+                        if len(vms) == 2: v_in[vms[1]] = min(50.0, v_in[vms[1]] * 1.40 + 0.8)
             elif df > 0.0:
-                imp.append((df, mv, res.fitness, ns))
+                imp.append((df, mv, rf, ns))
                 v_out[vms[0]] = min(50.0, v_out[vms[0]] * 1.45 + 1.0)
                 if len(vms) == 2: v_in[vms[1]] = min(50.0, v_in[vms[1]] * 1.45 + 1.0)
             elif df < -0.002 and len(vms) == 2:
@@ -1044,7 +1319,10 @@ def oracle_polish(p, mdl, best_qs, best_f, evaluate, rng, stop_t, max_fe=None, s
                 if rm.feasible and rm.fitness is not None:
                     if sla_focus:
                         _, ms, msf = surr_score(merged)
-                        if (rm.fitness < bsf and ms <= cur_sla * 1.02 + 0.0012) or (rm.fitness == bsf and ms < bsla - 0.0002 and msf <= cur_sf + 0.0004):
+                        mP, bP = rm.fitness + sw_p * ms, bsf + sw_p * bsla
+                        ok_m = (best_f > f_cap and rm.fitness < bsf and (ms <= bsla + 0.003 or mP < bP - 1e-6)) or (
+                            rm.fitness <= f_cap and mP < bP - 1e-6 and (rm.fitness <= best_f or (ms < cur_sla - 0.0004 and msf <= cur_sf + (rm.fitness - best_f) + 0.0025)))
+                        if ok_m:
                             best_qs, best_f = qm, rm.fitness
                             resync(); continue
                     elif rm.fitness < bsf:
@@ -1070,17 +1348,24 @@ def solve(p, evaluate, rng):
     best_qs, best_f = [list(q) for q in init_c[bi]], init_r[bi].fitness
     archive = [(r.fitness, mdl.expected_sla(q), [list(x) for x in q]) for q, r in zip(init_c, init_r) if r.feasible and r.fitness is not None]
 
-    # Precompute static probe tables (nominal cost_rate) for RNG-isolated Adaptive Rotating Probes
-    nom_cr = [p.rate[j] / p.mips[j] for j in range(m)]
-    by_cr = sorted(range(m), key=lambda j: (nom_cr[j], j))
+    # Stage 0: Decoupled Direct MIPS Identification (with Cross-Tier Anchors when Kt>1)
+    if ident.direct_mips_id(p, evaluate, min(stop * 0.16, clock() + 3.5)):
+        mdl.set_params(ident.L_est * ident.s0, ident.mips_nom / np.exp(ident.v), 0.25, 1.0)
+
+    # Precompute probe tables using identified cost_rate (after Direct MIPS ID)
+    cr_now = list(mdl.cost_rate)
+    by_cr = sorted(range(m), key=lambda j: (cr_now[j], j))
     mid_v = max(1, m // 2)
     low_vms, high_vms = by_cr[:mid_v], by_cr[mid_v:]
     c_tiers, e_tiers, lo_el, hi_el = [], [], [], []
     for i in range(n):
-        el = sorted(mdl.eligible[i], key=lambda j: (nom_cr[j], j))
-        cmin, cmax = nom_cr[el[0]], nom_cr[el[-1]]
-        c_tiers.append([j for j in el if nom_cr[j] <= cmin * 1.05])
-        e_tiers.append([j for j in el if nom_cr[j] >= cmax * 0.95])
+        el = sorted(mdl.eligible[i], key=lambda j: (cr_now[j], j))
+        cmin, cmax = cr_now[el[0]], cr_now[el[-1]]
+        min_t = min(len(el), max(2, len(el) // 16))
+        ct = [j for j in el if cr_now[j] <= cmin * 1.05]
+        et = [j for j in el if cr_now[j] >= cmax * 0.95]
+        c_tiers.append(ct if len(ct) >= 2 else el[:min_t])
+        e_tiers.append(et if len(et) >= 2 else el[-min_t:])
         h = max(1, len(el) // 2)
         lo_el.append(el[:h]); hi_el.append(el[h:] if len(el) > h else el)
     probe_pr = [-d for d in p.deadline] if p.deadline is not None else list(range(n))
@@ -1090,13 +1375,19 @@ def solve(p, evaluate, rng):
         nonlocal probe_idx, ext_idx, mid_idx
         k = min(k, evaluate.remaining)
         if k <= 0: return
-        clean_mode = pure_L or (ident.locked and not ident.used_beta)
-        noisy_locked = ident.locked and ident.used_beta
+        # When mips_fixed (Clean MIPS or Kt=1 exact Noisy MIPS): 100% pure extreme cost-contrast for ultra-sharp L_i!
+        # When multi-tier Noisy MIPS (not mips_fixed): 50/50 extreme + mid-contrast rotating across ALL VMs!
+        pure_mode = pure_L or ident.mips_fixed
+        noisy_free = ident.locked and ident.used_beta and not ident.mips_fixed
         probes = []
         for _ in range(k):
             t = probe_idx; probe_idx += 1
-            mod = t % 20
-            is_mid = (mod in (3, 10, 17)) if clean_mode else ((mod & 1) == 1 if noisy_locked else (mod % 3 == 1))
+            if pure_mode:
+                is_mid = (ident.K_t > 1 and (t % 20) in (3, 10, 17))
+            elif noisy_free:
+                is_mid = ((t & 1) == 1)
+            else:
+                is_mid = ((t % 3) == 1)
             if not is_mid:
                 rot = ext_idx; ext_idx += 1
                 a = []
@@ -1131,7 +1422,7 @@ def solve(p, evaluate, rng):
         if not math.isfinite(ident.rel_val):
             return
         if ident.rel_val > 0.14 or (len(ident.hist) < n and ident.rel_val > ident.val_s0_rel * 0.92):
-            mdl.set_params(ident.L_est * np.exp(ident.u_prior), ident.mips_nom, 0.25, 1.0)
+            mdl.set_params(ident.L_est * np.exp(ident.u_prior), ident.mips_nom / np.exp(ident.v), 0.25, 1.0)
         else:
             mdl.set_params(Lh, mh, ident.sig_vec, 1.0)
 
@@ -1179,111 +1470,212 @@ def solve(p, evaluate, rng):
                 mdl.set_mode(0.0, 1.0, lm); q2, _ = hybrid_search(mdl, min(stop, clock() + tot_t * 0.45), r_search, q1, t0_fac=0.0015)
                 cands.extend([q1, q2])
             else:
-                # Track 1+2: Deep Bayesian & Sharp Pure Fitness (pushes Q -> 99-100!)
+                sm_rub = 1.0 + 0.32 / max(mdl.base_wSl * n, 0.05)
+                # Track 1: Deep Bayesian + Rubric Homotopy + Sharp Pure Fitness (pushes Q -> 99.5-100!)
                 mdl.set_mode(1.0, 1.0, lm)
-                q_pure, _ = hybrid_search(mdl, min(stop, clock() + tot_t * 0.40), r_search, seed_qs, t0_fac=t0_w)
+                q_pure, _ = hybrid_search(mdl, min(stop, clock() + tot_t * 0.30), r_search, seed_qs, t0_fac=t0_w)
+                mdl.set_mode(0.5, sm_rub, lm)
+                q_pr, _ = hybrid_search(mdl, min(stop, clock() + tot_t * 0.14), r_search, q_pure, t0_fac=0.0022, do_vnd=True)
                 mdl.set_mode(0.0, 1.0, lm)
-                q_sharp, _ = hybrid_search(mdl, min(stop, clock() + tot_t * 0.18), r_search, q_pure, t0_fac=0.0016)
-                cands.extend([q_pure, q_sharp])
-                # Track 3: Calibrated Fisher 3-Stage Compliance Ladder (pushes K up reliably on estimated L_hat!)
-                mdl.set_mode(1.0, 6.5, lm)
-                q_c1, _ = hybrid_search(mdl, min(stop, clock() + tot_t * 0.18), r_search, q_pure, t0_fac=0.0028, do_vnd=True)
-                mdl.set_mode(1.0, 3.2, lm)
-                q_c2, _ = hybrid_search(mdl, min(stop, clock() + tot_t * 0.14), r_search, q_c1, t0_fac=0.0018, do_vnd=True)
-                mdl.set_mode(1.0, 1.8, lm)
-                q_c3, _ = hybrid_search(mdl, min(stop, clock() + tot_t * 0.10), r_search, q_c2, t0_fac=0.0012, do_vnd=True)
-                cands.extend([q_c1, q_c2, q_c3])
+                q_sharp, _ = hybrid_search(mdl, min(stop, clock() + tot_t * 0.12), r_search, q_pure, t0_fac=0.0016)
+                cands.extend([q_pure, q_pr, q_sharp])
+                # Track 2: EDD-MCT Homotopy Low-SLA Basin (sm=10 -> sm=3.2 -> sm_rubric with sigma=0.5!)
+                mdl.set_mode(0.5, 10.0, lm)
+                q_e10, _ = hybrid_search(mdl, min(stop, clock() + tot_t * 0.16), r_search, construct_edd_mct(mdl), t0_fac=0.0052, do_vnd=True)
+                mdl.set_mode(0.5, max(3.2, sm_rub * 1.50), lm)
+                q_e4, _ = hybrid_search(mdl, min(stop, clock() + tot_t * 0.14), r_search, q_e10, t0_fac=0.0026, do_vnd=True)
+                mdl.set_mode(0.5, sm_rub, lm)
+                q_er, _ = hybrid_search(mdl, min(stop, clock() + tot_t * 0.14), r_search, q_e4, t0_fac=0.0022, do_vnd=True)
+                cands.extend([q_e10, q_e4, q_er])
         submit(cands)
 
     cp10, cp25, cp50 = math.ceil(0.10 * budget), math.ceil(0.25 * budget), math.ceil(0.50 * budget)
     if cp10 >= int(1.45 * (n + m)):
         c1 = int(1.60 * (n + m)) if n < 700 else int(1.40 * (n + m))
         run_probes(min(c1, cp10 - evaluate.used - 10))
-        fit_upd(min(stop * 0.30, 12.0 if n >= 700 else 8.8), 12, c1, True)
+        fit_upd(min(stop * 0.28, 10.5 if n >= 700 else 7.8), 12, c1, True)
         run_wave(min(stop * 0.19, 6.8), False)
         fe_left10 = min(32, cp10 - evaluate.used)
         if fe_left10 > 0 and clock() < stop * 0.55:
             best_qs, best_f = oracle_polish(p, mdl, best_qs, best_f, evaluate, r_search, min(stop * 0.55, clock() + 0.50), fe_left10, False)
             archive.append((best_f, mdl.expected_sla(best_qs), [list(x) for x in best_qs]))
-        # Adaptive c2: 1.90*(n+m) for n>=700 Noisy-MIPS (fast full convergence!), 2.30*(n+m) for Clean-MIPS!
-        c2 = int(2.60 * (n + m)) if n < 700 else int((1.90 if ident.used_beta else 2.30) * (n + m))
+        noisy_free = ident.used_beta and not ident.mips_fixed
+        c2 = int(2.60 * (n + m)) if n < 700 else int((1.90 if noisy_free else 2.30) * (n + m))
         run_probes(min(max(0, c2 - len(ident.hist)), cp25 - evaluate.used - 6))
-        t_w2 = min(stop * 0.30, 11.5 if n >= 700 else 6.8) if ident.used_beta else min(stop * 0.22, 8.2 if n >= 700 else 5.5)
-        fit_upd(t_w2, 14 if ident.used_beta else 10, c2, True)
+        t_w2 = min(stop * 0.28, 11.0 if n >= 700 else 6.8) if noisy_free else min(stop * 0.20, 7.5 if n >= 700 else 5.2)
+        fit_upd(t_w2, 14 if noisy_free else 10, c2, True)
     else:
         c1, c2 = (int(1.45 * (n + m)), int(1.90 * (n + m))) if n < 700 else (int(1.30 * (n + m)), int(1.55 * (n + m)))
-        # Wave 1 (before 10%): clean u-only ID + LPT-MCT anchor + search + mini True-Oracle Polish!
-        pol10 = min(20, max(8, int(0.08 * cp10)))
-        run_probes(max(0, cp10 - evaluate.used - pol10 - 4), pure_L=True)
-        fit_upd(min(stop * 0.14, 3.8 if n >= 700 else 2.8), 9, None, False)
-        lm, tw1 = (2.0 if (mdl.D or mdl.Cmax) else 1.0), min(stop * 0.13, 2.5)
-        qm1 = construct_mct(mdl)
-        mdl.set_mode(1.0, 1.2, lm)
-        qr, _ = hybrid_search(mdl, min(stop, clock() + tw1 * 0.58), r_search, qm1, t0_fac=0.0052)
-        mdl.set_mode(0.0, 1.0, lm)
-        qs1, _ = hybrid_search(mdl, min(stop, clock() + tw1 * 0.42), r_search, qr, t0_fac=0.0022)
-        submit([qm1, qr, qs1])
-        fe_left10 = cp10 - evaluate.used
-        if fe_left10 > 0 and clock() < stop * 0.40:
-            best_qs, best_f = oracle_polish(p, mdl, best_qs, best_f, evaluate, r_search, min(stop * 0.40, clock() + 0.65), fe_left10, False)
-            archive.append((best_f, mdl.expected_sla(best_qs), [list(x) for x in best_qs]))
+        lm = 2.0 if (mdl.D or mdl.Cmax) else 1.0
+        if ident.mips_fixed and n >= 80 and ident.K_t <= 3:
+            # 2-Block Active-Set Cascade: overdetermined top-K1 at cp10 + next-K2 at cp25 -> huge E gain!
+            order_L = np.argsort(-ident.L_est)
+            fixed_a = [c_tiers[i][i % len(c_tiers[i])] for i in range(n)]
 
-        # Wave 2 (before 25%): overdetermined Joint (L, MIPS) + warm/fresh search + mini True-Oracle Polish!
-        pol25 = min(44, max(16, int(0.12 * (cp25 - cp10))))
-        run_probes(max(0, cp25 - evaluate.used - pol25 - 4))
-        fit_upd(min(stop * 0.25, 9.2 if n >= 700 else 5.5), 12, c1, True)
-        tw2 = min(stop * 0.16, 3.6)
-        qm2 = construct_mct(mdl)
-        mdl.set_mode(1.0, 1.0, lm)
-        qa2, _ = hybrid_search(mdl, min(stop, clock() + tw2 * 0.48), r_search, qm2, t0_fac=0.0050)
-        qb2, _ = hybrid_search(mdl, min(stop, clock() + tw2 * 0.30), r_search, best_qs, t0_fac=0.0025)
-        mdl.set_mode(1.0, 2.4, lm)
-        qc2, _ = hybrid_search(mdl, min(stop, clock() + tw2 * 0.22), r_search, construct_bfs(mdl), t0_fac=0.0040)
-        submit([qm2, qa2, qb2, qc2])
-        fe_left25 = cp25 - evaluate.used
-        if fe_left25 > 0 and clock() < stop * 0.65:
-            best_qs, best_f = oracle_polish(p, mdl, best_qs, best_f, evaluate, r_search, min(stop * 0.65, clock() + 0.90), fe_left25, False)
-            archive.append((best_f, mdl.expected_sla(best_qs), [list(x) for x in best_qs]))
+            def run_block_probes(k, act_set):
+                k = min(k, evaluate.remaining)
+                if k <= 0: return
+                probes = []
+                for rot in range(k):
+                    a = list(fixed_a)
+                    for i in act_set:
+                        if rng.random() < 0.5:
+                            ct = c_tiers[i]; wc = min(2, len(ct)); o = rot % len(ct)
+                            a[i] = ct[(o + rng.randrange(wc)) % len(ct)]
+                        else:
+                            et = e_tiers[i]; a[i] = et[rot % len(et)]
+                    probes.append((a, probe_pr))
+                for (a, pr_i), res in zip(probes, evaluate(probes)):
+                    if res.feasible and res.fitness is not None: ident.add_obs(a, pr_i, res.fitness)
 
-        # Wave 3 (before 50%): ultra-sharp refit
-        run_probes(max(0, min(c2 - len(ident.hist), cp50 - evaluate.used - 6)))
-        fit_upd(min(stop * 0.20, 7.8 if n >= 700 else 4.5), 11 if ident.used_beta else 9, c2, True)
+            # Wave 1 (before 10%): overdetermined top-K1 largest tasks!
+            pol10 = min(10, max(6, int(0.04 * cp10)))
+            n1 = max(0, cp10 - evaluate.used - pol10 - 4)
+            K1 = min(n, max(20, int(0.74 * n1)))
+            act1 = order_L[:K1]
+            run_block_probes(n1, set(act1.tolist()))
+            u1, u_in1, r1, sig1 = ident.fit_active(act1, ident.u_prior, math.log(ident.s0),
+                                                   min(stop * 0.25, clock() + (3.6 if n >= 700 else 2.6)), 14, 5e-5)
+            mdl.set_params(ident.L_est * np.exp(u1), ident.mips_nom / np.exp(ident.v), sig1, 1.0)
+            tw1 = min(stop * 0.13, 2.5)
+            qm1 = construct_mct(mdl)
+            mdl.set_mode(1.0, 1.2, lm)
+            qr, _ = hybrid_search(mdl, min(stop, clock() + tw1 * 0.58), r_search, qm1, t0_fac=0.0052)
+            mdl.set_mode(0.0, 1.0, lm)
+            qs1, _ = hybrid_search(mdl, min(stop, clock() + tw1 * 0.42), r_search, qr, t0_fac=0.0022)
+            submit([qm1, qr, qs1])
+            fe_left10 = cp10 - evaluate.used
+            if fe_left10 > 0 and clock() < stop * 0.40:
+                best_qs, best_f = oracle_polish(p, mdl, best_qs, best_f, evaluate, r_search, min(stop * 0.40, clock() + 0.50), fe_left10, False)
+                archive.append((best_f, mdl.expected_sla(best_qs), [list(x) for x in best_qs]))
 
-    # Noisy-MIPS convergence safety net: finish LM if still above 0.0035 rel_val (crushes seed variance!)
-    if ident.used_beta and ident.rel_val > 0.0035 and clock() < stop * 0.66:
+            # Wave 2 (before 25%): continue Block 2 if Wave 1 fit was clean (r1 <= 0.018), else full-n probes
+            avail25 = max(0, cp25 - evaluate.used - 4)
+            pol25 = min(14, max(6, int(0.04 * (cp25 - cp10)))) if avail25 > 16 else 0
+            n2 = max(0, avail25 - pol25)
+            if r1 <= 0.018:
+                K2 = min(n - K1, max(20, int(0.74 * n2)))
+                act2 = order_L[K1:K1 + K2]
+                run_block_probes(n2, set(act2.tolist()))
+                act12 = order_L[:K1 + K2]
+                u2, _, _, sig2 = ident.fit_active(act12, u1, u_in1,
+                                                  min(stop * 0.52, clock() + (7.5 if n >= 700 else 4.8)), 14, 3e-5)
+                mdl.set_params(ident.L_est * np.exp(u2), ident.mips_nom / np.exp(ident.v), sig2, 1.0)
+                ident.u = u2.copy(); ident.init = True; ident.over_init = True; ident.warm_fit = False
+            else:
+                ident.init = False; ident.over_init = False; ident.warm_fit = False
+                run_probes(n2)
+                fit_upd(min(stop * 0.24, 8.8 if n >= 700 else 5.2), 12, c1, True)
+            tw2 = min(stop * 0.15, 3.4)
+            qm2 = construct_mct(mdl)
+            mdl.set_mode(1.0, 1.0, lm)
+            qa2, _ = hybrid_search(mdl, min(stop, clock() + tw2 * 0.45), r_search, qm2, t0_fac=0.0050)
+            mdl.set_mode(0.0, 1.0, lm)
+            qb2, _ = hybrid_search(mdl, min(stop, clock() + tw2 * 0.30), r_search, qa2, t0_fac=0.0020)
+            mdl.set_mode(0.5, 2.2, lm)
+            qc2, _ = hybrid_search(mdl, min(stop, clock() + tw2 * 0.25), r_search, construct_edd_mct(mdl), t0_fac=0.0042)
+            submit([qm2, qa2, qb2, qc2])
+            fe_left25 = cp25 - evaluate.used
+            if fe_left25 > 0 and clock() < stop * 0.66:
+                best_qs, best_f = oracle_polish(p, mdl, best_qs, best_f, evaluate, r_search, min(stop * 0.66, clock() + 0.60), fe_left25, False)
+                archive.append((best_f, mdl.expected_sla(best_qs), [list(x) for x in best_qs]))
+
+            # Wave 3 (before 50%): remaining full-n probes solve bottom 15% + refine all!
+            run_probes(max(0, min(c2 - len(ident.hist), cp50 - evaluate.used - 6)))
+            fit_upd(min(stop * 0.20, 7.6 if n >= 700 else 4.6), 12, c2, True)
+            if ident.rel_val > 0.012 and clock() < stop * 0.68:
+                ident.u = ident.u_prior.copy(); ident.warm_fit = False
+                fit_upd(min(stop * 0.14, 4.5), 10, c2, True)
+        else:
+            # Multi-tier noisy-MIPS fallback (v free): full-n probes for complete VM diversity
+            pol10 = min(10, max(6, int(0.04 * cp10)))
+            run_probes(max(0, cp10 - evaluate.used - pol10 - 4), pure_L=True)
+            fit_upd(min(stop * 0.14, 3.8 if n >= 700 else 2.8), 9, None, False)
+            tw1 = min(stop * 0.13, 2.5)
+            qm1 = construct_mct(mdl)
+            mdl.set_mode(1.0, 1.2, lm)
+            qr, _ = hybrid_search(mdl, min(stop, clock() + tw1 * 0.58), r_search, qm1, t0_fac=0.0052)
+            mdl.set_mode(0.0, 1.0, lm)
+            qs1, _ = hybrid_search(mdl, min(stop, clock() + tw1 * 0.42), r_search, qr, t0_fac=0.0022)
+            submit([qm1, qr, qs1])
+            fe_left10 = cp10 - evaluate.used
+            if fe_left10 > 0 and clock() < stop * 0.40:
+                best_qs, best_f = oracle_polish(p, mdl, best_qs, best_f, evaluate, r_search, min(stop * 0.40, clock() + 0.50), fe_left10, False)
+                archive.append((best_f, mdl.expected_sla(best_qs), [list(x) for x in best_qs]))
+
+            avail25 = max(0, cp25 - evaluate.used - 4)
+            pol25_cap = min(20, max(6, int(0.05 * (cp25 - cp10))))
+            need_over = max(0, int(1.13 * n) - len(ident.hist))
+            pol25 = min(pol25_cap, max(6, avail25 - need_over)) if avail25 > 12 else 0
+            run_probes(max(0, avail25 - pol25))
+            fit_upd(min(stop * 0.24, 8.8 if n >= 700 else 5.2), 12, c1, True)
+            tw2 = min(stop * 0.16, 3.6)
+            qm2 = construct_mct(mdl)
+            mdl.set_mode(1.0, 1.0, lm)
+            qa2, _ = hybrid_search(mdl, min(stop, clock() + tw2 * 0.48), r_search, qm2, t0_fac=0.0050)
+            qb2, _ = hybrid_search(mdl, min(stop, clock() + tw2 * 0.30), r_search, best_qs, t0_fac=0.0025)
+            mdl.set_mode(0.5, 2.2, lm)
+            qc2, _ = hybrid_search(mdl, min(stop, clock() + tw2 * 0.22), r_search, construct_edd_mct(mdl), t0_fac=0.0042)
+            submit([qm2, qa2, qb2, qc2])
+            fe_left25 = cp25 - evaluate.used
+            if fe_left25 > 0 and clock() < stop * 0.65:
+                best_qs, best_f = oracle_polish(p, mdl, best_qs, best_f, evaluate, r_search, min(stop * 0.65, clock() + 0.65), fe_left25, False)
+                archive.append((best_f, mdl.expected_sla(best_qs), [list(x) for x in best_qs]))
+
+            run_probes(max(0, min(c2 - len(ident.hist), cp50 - evaluate.used - 6)))
+            fit_upd(min(stop * 0.18, 7.2 if n >= 700 else 4.2), 11 if (ident.used_beta and not ident.mips_fixed) else 9, c2, True)
+
+    # Multi-tier noisy-MIPS convergence safety net
+    if ident.used_beta and not ident.mips_fixed and ident.rel_val > 0.0035 and clock() < stop * 0.66:
         fit_upd(min(stop * 0.14, 4.5), 6, len(ident.hist), True)
 
-    sf = 0.72 if ident.rel_val < 0.008 else (0.58 if ident.rel_val < 0.025 else 0.42)
+    if ident.rel_val < 0.008:
+        sf = 0.56 if evaluate.remaining > 1500 else 0.70
+    else:
+        sf = 0.58 if ident.rel_val < 0.025 else 0.42
     run_wave(max(0.5, stop - clock()) * sf, True)
 
-    # Dual-Track Surrogate-Screened True-Oracle Polish + Consistency-Safe Pareto Selection
-    archive = [(rf, mdl.expected_sla(q), q) for rf, _, q in archive]
-    comp = None
-    if mdl.dl is not None and ident.rel_val < 0.06:
-        bs_base = mdl.expected_sla(best_qs)
-        bc_sc = best_f + 0.55 * bs_base
-        for rf, rs, q in archive:
-            if rf <= best_f * 1.010 and rs < bs_base * 0.92:
-                sc_c = rf + 0.55 * rs
-                if sc_c < bc_sc: bc_sc, comp = sc_c, (rf, rs, q)
+    # Dual-Track Surrogate-Screened True-Oracle Polish + Direct True-Oracle Pareto Compliance Polish
+    sla_sig = 0.50 if ident.rel_val < 0.02 else 0.85
     rt, rfe = max(0.0, stop - clock()), evaluate.remaining
-    if comp is not None and rt > 0.6 and rfe > 80:
-        best_qs, best_f = oracle_polish(p, mdl, best_qs, best_f, evaluate, r_search, clock() + rt * 0.55, int(rfe * 0.55), False)
-        archive.append((best_f, mdl.expected_sla(best_qs), [list(x) for x in best_qs]))
-        c_qs, c_f = oracle_polish(p, mdl, [list(x) for x in comp[2]], comp[0], evaluate, r_search, stop, None, True, 0.0 if ident.rel_val < 0.004 else 1.0)
-        archive.append((c_f, mdl.expected_sla(c_qs), [list(x) for x in c_qs]))
-        if c_f < best_f: best_f, best_qs = c_f, c_qs
+    do_pareto = (mdl.dl is not None and ident.rel_val < 0.05 and rt > 0.50 and rfe > 40)
+    if do_pareto:
+        best_qs, best_f = oracle_polish(p, mdl, best_qs, best_f, evaluate, r_search, clock() + rt * 0.50, int(rfe * 0.50), False)
+        archive.append((best_f, mdl.expected_sla(best_qs, sla_sig), [list(x) for x in best_qs]))
     else:
         best_qs, best_f = oracle_polish(p, mdl, best_qs, best_f, evaluate, r_search, stop, None, False)
-        archive.append((best_f, mdl.expected_sla(best_qs), [list(x) for x in best_qs]))
+        archive.append((best_f, mdl.expected_sla(best_qs, sla_sig), [list(x) for x in best_qs]))
 
-    sw, mr = (0.54, 1.0058) if ident.rel_val < 0.04 else (0.25, 1.0030)
-    final_qs, bpx = best_qs, best_f + sw * mdl.expected_sla(best_qs)
+    archive = [(rf, mdl.expected_sla(q, sla_sig), q) for rf, _, q in archive]
+    sw = 0.24 if ident.rel_val < 0.02 else (0.16 if ident.rel_val < 0.05 else 0.10)
+    mr = 1.010 if ident.rel_val < 0.02 else (1.005 if ident.rel_val < 0.05 else 1.003)
+    f_cap = best_f * mr
+
+    if do_pareto and clock() < stop - 0.15 and evaluate.remaining > 12:
+        # Credit unpolished low-SLA basins so Track 2 polishes them before fair final comparison at slope sw!
+        bs_base = mdl.expected_sla(best_qs, sla_sig)
+        sw_seed = sw * 1.45
+        p_seed = (best_f, bs_base, best_qs)
+        b_sc = best_f + sw_seed * bs_base
+        for rf, rs, q in archive:
+            if rf <= best_f * 1.028 and (rf <= f_cap or rs < bs_base * 0.80):
+                sc_c = rf + sw_seed * rs
+                if sc_c < b_sc - 1e-6:
+                    b_sc, p_seed = sc_c, (rf, rs, q)
+        c_qs, c_f = oracle_polish(p, mdl, [list(x) for x in p_seed[2]], p_seed[0], evaluate, r_search,
+                                  stop, None, True, sla_sig, sw, f_cap)
+        archive.append((c_f, mdl.expected_sla(c_qs, sla_sig), [list(x) for x in c_qs]))
+        if c_f < best_f:
+            best_f, best_qs = c_f, c_qs
+            f_cap = best_f * mr
+
+    final_qs, bpx = best_qs, best_f + sw * mdl.expected_sla(best_qs, sla_sig)
     for rf, rs, q in archive:
-        if rf <= best_f * mr and rf + sw * rs < bpx - 1e-6: bpx, final_qs = rf + sw * rs, q
+        if rf <= f_cap and rf + sw * rs < bpx - 1e-6:
+            bpx, final_qs = rf + sw * rs, q
 
-    print(json.dumps({'method': 'gbo_dlns_v4', 'FE': evaluate.used, 'obs': len(ident.hist),
-                      'rel_val': round(ident.rel_val, 4), 'sig_m': mdl.default_sig, 'used_beta': ident.used_beta,
+    print(json.dumps({'method': 'dmi_gbo_dlns_v12', 'FE': evaluate.used, 'obs': len(ident.hist),
+                      'rel_val': round(ident.rel_val, 4), 'used_beta': ident.used_beta, 'mips_fixed': ident.mips_fixed,
                       'best_f': best_f, 'cpu_s': round(time.process_time(), 2)}), file=sys.stderr, flush=True)
     return queues_to_sol(final_qs, n)
 
